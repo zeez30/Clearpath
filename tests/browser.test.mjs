@@ -73,11 +73,14 @@ test('welcome, import and About present research, format and privacy guidance', 
   try {
     await page.goto(origin);
     await page.getByRole('region', {name:'Reading workspace'}).getByText(/has not been clinically evaluated/).waitFor();
-    const sidebar = page.getByRole('complementary', {name:'Document navigation'});
-    const picker = sidebar.getByRole('group', {name:'Document import'});
+    assert.equal(await page.getByRole('complementary', {name:'Document navigation'}).count(), 0);
+    const welcome = page.getByRole('region', {name:'Reading workspace'});
+    await welcome.getByRole('heading', {name:'Open a document'}).waitFor();
+    const picker = welcome.getByRole('group', {name:'Document import'});
     assert.match(await picker.getAttribute('aria-describedby'), /^import-guidance$/);
-    await sidebar.getByText(/Scanned PDFs are not currently supported/).waitFor();
-    await sidebar.getByText(/process documents in your browser without uploading/).waitFor();
+    await welcome.getByText(/Scanned PDFs are not currently supported/).waitFor();
+    await welcome.getByText(/process documents in your browser without uploading/).waitFor();
+    await page.getByRole('button', {name:'About Clearpath'}).press('Enter');
     const about = page.getByRole('region', {name:'About Clearpath'});
     await about.getByText(/MEng Software Engineering research project/).waitFor();
     await about.getByText(/Participant studies have yet to establish/).waitFor();
@@ -107,6 +110,10 @@ test('flagged warning stays above the scrolling list and entries still focus the
     await panel.getByRole('button', {name:/Jump to source/}).last().press('Enter');
     const source = page.locator('.reader-content .text-block:focus');
     assert.equal(await source.count(), 1);
+    assert.equal(await flagButton.getAttribute('aria-expanded'), 'true');
+    await flagButton.press('Enter');
+    assert.equal(await flagButton.getAttribute('aria-expanded'), 'false');
+    await warning.waitFor({state:'hidden'});
     await flagButton.press('Enter');
     await warning.waitFor();
     await page.getByRole('button', {name:/^Outline/}).press('Enter');
@@ -117,6 +124,37 @@ test('flagged warning stays above the scrolling list and entries still focus the
     await flagButton.press('Enter');
     await warning.waitFor();
     await panel.getByText('No possible deadlines or requirements detected.').waitFor();
+  } finally { await page.close(); }
+});
+
+test('desktop outline and reading settings can be opened and closed independently', async () => {
+  const page = await browser.newPage({viewport:{width:1280,height:800}});
+  try {
+    await page.goto(origin);
+    await page.getByRole('button', {name:'Open sample document'}).press('Enter');
+    const outline = page.getByRole('button', {name:'Outline',exact:true});
+    const settings = page.getByRole('button', {name:'Reading settings',exact:true});
+    const reader = page.getByRole('region', {name:'Reading document'});
+    const navigation = page.getByRole('complementary', {name:'Document navigation'});
+    const controls = page.getByRole('region', {name:'Reading settings'});
+    assert.equal(await outline.getAttribute('aria-expanded'), 'false');
+    assert.equal(await settings.getAttribute('aria-expanded'), 'false');
+    const initial = await reader.boundingBox();
+    await outline.press('Enter');
+    const sidebar = await navigation.boundingBox();
+    const withOutline = await reader.boundingBox();
+    assert.ok(sidebar.x + sidebar.width < withOutline.x);
+    assert.ok(withOutline.width < initial.width);
+    await settings.press('Enter');
+    await controls.getByRole('slider', {name:'Text size',exact:true}).waitFor();
+    await outline.press('Enter');
+    await navigation.waitFor({state:'hidden'});
+    assert.equal(await settings.getAttribute('aria-expanded'), 'true');
+    await settings.press('Enter');
+    await controls.waitFor({state:'hidden'});
+    assert.equal((await reader.boundingBox()).width, initial.width);
+    await page.getByRole('button', {name:'Clear',exact:true}).press('Enter');
+    assert.equal(await page.evaluate(() => document.activeElement?.textContent), 'Open a document');
   } finally { await page.close(); }
 });
 
@@ -200,8 +238,8 @@ test('opening a sample or clearing the reader supersedes a pending import', asyn
       await page.getByRole('button', { name: 'Reading document...' }).waitFor();
       await action.click();
       await page.evaluate(() => window.finishImport('Stale document text.'));
-      await page.getByRole('button', { name: 'Choose document' }).waitFor();
-      const expected = action === sample ? 'Sample assessment brief (fictional)' : 'Read clearly. Find what matters.';
+      await page.getByRole('button', { name: action === sample ? 'Open another' : 'Choose document' }).waitFor();
+      const expected = action === sample ? 'Sample assessment brief (fictional)' : 'Open a document';
       await page.getByRole('heading', { name: expected }).waitFor();
       assert.equal(await page.getByText('Stale document text.').count(), 0);
     }
@@ -215,13 +253,15 @@ test('keyboard outline navigation focuses the source without adding paragraph ta
   try {
     await page.goto(origin);
     await page.getByRole('button', { name: 'Open sample document' }).click();
+    await page.getByRole('button', { name: 'Reading settings' }).press('Enter');
     await page.getByRole('button', { name: 'Guided', exact: true }).click();
+    await page.getByRole('button', { name: 'Outline', exact: true }).press('Enter');
     await page.getByRole('button', { name: 'Overview', exact: true }).press('Enter');
     const reader = page.getByRole('region', { name: 'Reading document' });
     assert.equal(await reader.getByRole('heading', { name: 'Overview' }).evaluate(el => el === document.activeElement), true);
     assert.equal(await reader.locator('.text-block[tabindex="0"]').count(), 0);
     await page.getByRole('checkbox', { name: /Show outline/ }).uncheck();
-    assert.equal(await page.getByRole('button', { name: /^Flagged/, pressed: true }).count(), 1);
+    assert.equal(await page.getByRole('button', { name: /^Flagged/ }).getAttribute('aria-expanded'), 'true');
   } finally {
     await page.close();
   }

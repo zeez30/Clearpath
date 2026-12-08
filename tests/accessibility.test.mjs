@@ -47,6 +47,10 @@ async function scan(page, name, runOnly = standard) {
     nodes:rule.nodes.map(node => ({target:node.target, detail:node.failureSummary}))})), []);
 }
 
+async function openSettings(page) {
+  await page.getByRole('button',{name:'Reading settings',exact:true}).press('Enter');
+}
+
 async function sample(page) {
   await page.goto(origin);
   await page.getByRole('button',{name:'Open sample document'}).click();
@@ -88,12 +92,17 @@ for (const state of [
     try {
       if (state.profile) {
         await sample(page);
+        await openSettings(page);
         await page.getByRole('button',{name:state.profile,exact:true}).click();
         if (state.flags) await page.getByRole('button',{name:/^Flagged/}).click();
       } else {
         await page.goto(origin);
       }
       await scan(page,state.name);
+      if (!state.profile) {
+        await page.getByRole('button',{name:'About Clearpath'}).press('Enter');
+        await scan(page,'desktop-about-open');
+      }
     } finally { await page.close(); }
   });
 }
@@ -103,6 +112,7 @@ for (const theme of ['Warm paper','White','Dark','High contrast']) {
     const page = await browser.newPage({viewport:{width:1440,height:900}});
     try {
       await sample(page);
+      await openSettings(page);
       await page.getByRole('button',{name:'Guided',exact:true}).click();
       await page.getByRole('combobox',{name:'Background'}).selectOption({label:theme});
       await page.getByRole('combobox',{name:'Font family'}).selectOption({label:'Open Sans'});
@@ -172,12 +182,14 @@ test('keyboard skip link, outline jump and settings show visible focus', async (
     await page.keyboard.press('Enter');
     assert.equal(await page.evaluate(() => document.activeElement.id),'main-content');
     await page.getByRole('button',{name:'Open sample document'}).press('Enter');
+    await page.getByRole('button',{name:'Outline',exact:true}).press('Enter');
     await page.getByRole('button',{name:'Overview',exact:true}).press('Enter');
     await focused(page.getByRole('region',{name:'Reading document'}).getByRole('heading',{name:'Overview'}));
     const filter = page.getByRole('button',{name:/^Outline/});
     await filter.focus();
     await page.keyboard.press('Tab');
     await focused(page.getByRole('button',{name:/^Flagged/}));
+    await openSettings(page);
     const setting = page.getByRole('checkbox',{name:/Paragraph focus/});
     await setting.press('Space');
     assert.equal(await setting.isChecked(),true);
@@ -200,9 +212,9 @@ test('icon and switch colours remain distinguishable in enabled states', async (
         rgb(getComputedStyle(element)[config.background])];
     },{foreground,background,pseudo});
     const ratios = {};
-    for (const selector of ['.source-icon','.upload-symbol','.welcome .button.primary']) {
-      ratios[selector] = contrast(...await check(selector,'color','backgroundColor',null));
-    }
+    ratios['primary upload action'] = contrast(...await check('.welcome .button.primary','color','backgroundColor',null));
+    await page.getByRole('button',{name:'Open sample document'}).press('Enter');
+    await openSettings(page);
     const setting = page.getByRole('checkbox',{name:/Paragraph focus/});
     for (const checked of [false,true]) {
       await setting.setChecked(checked);
@@ -217,6 +229,7 @@ test('forced colours preserve focus, flag markers and switch state', async () =>
   const page = await browser.newPage({forcedColors:'active',colorScheme:'dark'});
   try {
     await sample(page);
+    await openSettings(page);
     const setting = page.getByRole('checkbox',{name:/Paragraph focus/});
     const thumb = () => setting.evaluate(element => {
       const style = getComputedStyle(element,'::after');
@@ -268,7 +281,9 @@ for (const zoom of [2,4]) {
         * { line-height: 1.5 !important; letter-spacing: .12em !important; word-spacing: .16em !important; }
         p { margin-bottom: 2em !important; }
       `});
+      await openSettings(page);
       await page.getByRole('button',{name:'Guided',exact:true}).click();
+      await page.getByRole('button',{name:'Outline',exact:true}).press('Enter');
       await page.getByRole('button',{name:'Overview',exact:true}).press('Enter');
       await focused(page.getByRole('region',{name:'Reading document'}).getByRole('heading',{name:'Overview'}));
       const sizes = await page.evaluate(() => {

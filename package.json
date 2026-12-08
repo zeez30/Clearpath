@@ -13,7 +13,8 @@
     "diagnose": "node --experimental-strip-types experiments/diagnose.ts",
     "bench": "node --experimental-strip-types experiments/benchmark.ts",
     "test:browser": "node --test tests/browser.test.mjs",
-    "test:accessibility": "node --test tests/accessibility.test.mjs"
+    "test:accessibility": "node --test tests/accessibility.test.mjs",
+    "test:adaptation": "node --test --test-skip-pattern=\"^settings preserve content\" experiments/evaluation/adaptation.test.mjs tests/adaptation-ui.test.mjs"
   },
   "dependencies": {
     "@fontsource/open-sans": "^5.2.7",

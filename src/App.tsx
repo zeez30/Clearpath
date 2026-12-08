@@ -1,4 +1,4 @@
-import { useMemo, useRef, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import type { ChangeEvent, CSSProperties, DragEvent } from 'react';
 import { analyseDocument, getEffectiveSettings, suggestAdaptation } from './core/adaptation.ts';
 import { getDemoDocument } from './core/document.ts';
@@ -29,7 +29,7 @@ function Switch({label,description,checked,onChange}: {label:string;description?
 }
 
 
-function FilePicker({onFile,busy}: {onFile:(file:File)=>void;busy:boolean}) {
+function FilePicker({onFile,busy,compact = false}: {onFile:(file:File)=>void;busy:boolean;compact?:boolean}) {
   const inputRef = useRef<HTMLInputElement>(null);
   const [dragging,setDragging] = useState(false);
   const onDrop = (event:DragEvent<HTMLDivElement>) => {
@@ -41,13 +41,11 @@ function FilePicker({onFile,busy}: {onFile:(file:File)=>void;busy:boolean}) {
       aria-label="Choose a text, Word or PDF document" onChange={(event:ChangeEvent<HTMLInputElement>)=>{
         const file=event.target.files?.[0]; if(file) onFile(file); event.target.value='';
       }}/>
-    <div role="group" aria-label="Document import" aria-describedby="import-guidance" className={`upload-zone ${dragging?'dragging':''}`}
+    <div role="group" aria-label="Document import" aria-describedby={compact ? undefined : "import-guidance"} className={`${compact ? "compact-import" : "upload-zone"} ${dragging?'dragging':''}`}
       onDragOver={event=>{event.preventDefault();setDragging(true)}} onDragLeave={()=>setDragging(false)} onDrop={onDrop}>
-      <div className="upload-symbol" aria-hidden="true">↑</div>
-      <strong>Drop a document here</strong>
-      <span>TXT, DOCX or text-based PDF · maximum 12 MB</span>
-      <button className="button primary" type="button" disabled={busy} onClick={()=>inputRef.current?.click()}>
-        {busy?'Reading document...':'Choose document'}
+      {!compact && <><strong>Drop a document here</strong><span>TXT, DOCX or text-based PDF · up to 12 MB</span></>}
+      <button className={compact ? "button" : "button primary"} type="button" disabled={busy} onClick={()=>inputRef.current?.click()}>
+        {busy ? 'Reading document...' : compact ? 'Open another' : 'Choose document'}
       </button>
     </div>
   </>;
@@ -97,6 +95,13 @@ function Reader({document,analysis,settings,focusId,onFocus}: {
 
 function formatError(error:unknown):string {return error instanceof Error ? error.message : 'Something went wrong while reading the document.';}
 
+function DocumentGuidance() {
+  return <div className="import-notes">
+        <p id="import-guidance" className="document-guidance">Clearpath supports TXT, DOCX and text-based PDF files. Complex layouts, tables and multi-column PDFs may not display correctly. Scanned PDFs are not currently supported.</p>
+        <p className="document-guidance">Clearpath is designed to process documents in your browser without uploading their contents to an application server or saving them to an account.</p>
+  </div>;
+}
+
 export default function App() {
   const importVersion = useRef(0);
   const [activeDoc,setActiveDoc] = useState<ReadingDocument|null>(null);
@@ -105,7 +110,17 @@ export default function App() {
   const [focusId,setFocusId] = useState<string|null>(null);
   const [busy,setBusy] = useState(false);
   const [error,setError] = useState('');
-  const [panel,setPanel] = useState<'outline'|'signals'>('outline');
+  const [panel,setPanel] = useState<'outline'|'signals'|null>(null);
+  const [settingsOpen,setSettingsOpen] = useState(false);
+  const [aboutOpen,setAboutOpen] = useState(false);
+  const headingRef = useRef<HTMLHeadingElement>(null);
+  const moveToHeading = useRef(false);
+  useEffect(() => {
+    if (moveToHeading.current) {
+      headingRef.current?.focus();
+      moveToHeading.current = false;
+    }
+  }, [activeDoc]);
   const analysis=useMemo(()=>activeDoc?analyseDocument(activeDoc):null,[activeDoc]);
   const suggested=useMemo(()=>analysis?suggestAdaptation(analysis):null,[analysis]);
   const settings=useMemo(()=>getEffectiveSettings(profile,overrides),[profile,overrides]);
@@ -115,7 +130,8 @@ export default function App() {
   const openDocument=(doc:ReadingDocument)=>{
     importVersion.current++;
     setBusy(false);
-    setActiveDoc(doc); setProfile('standard'); setOverrides({}); setFocusId(null);setError('');setPanel('outline');
+    setActiveDoc(doc); setProfile('standard'); setOverrides({}); setFocusId(null);setError('');setPanel(null);
+    moveToHeading.current = true;
   };
   const openFile=async(file:File)=>{
     const version = ++importVersion.current;
@@ -130,36 +146,85 @@ export default function App() {
       }
     }
   };
-  const closeDocument=()=>{importVersion.current++;setBusy(false);setActiveDoc(null);setOverrides({});setProfile('standard');setFocusId(null);setError('');};
+  const closeDocument=()=>{moveToHeading.current = true;setSettingsOpen(false);setPanel(null);importVersion.current++;setBusy(false);setActiveDoc(null);setOverrides({});setProfile('standard');setFocusId(null);setError('');};
   const jumpTo=(id:string)=>{setFocusId(id);jumpToBlock(id);};
-  const visiblePanel = settings.showOutline ? panel : 'signals';
   const headings=activeDoc?.blocks.filter(block=>block.kind==='heading') ?? [];
+  const showError = error && <div role="alert" className="error-banner"><strong>Couldn't open the document.</strong><p>{error}</p></div>;
+  const openSample = () => openDocument(getDemoDocument());
+  const togglePanel = (next: 'outline' | 'signals') => setPanel(current => current === next ? null : next);
   return <div className="app-shell">
     <a className="skip-link" href="#main-content">Skip to reader</a>
     <header className="app-header">
-      <div className="brand"><div className="brand-mark" aria-hidden="true">C</div><div><strong>Clearpath</strong><small>Document-aware reading</small></div></div>
-      <span className="header-privacy"><span className="privacy-dot" aria-hidden="true"/> Browser-based processing</span>
+      <strong className="brand">Clearpath</strong>
+      <button className="text-button" type="button" aria-expanded={aboutOpen} aria-controls="project-information"
+        onClick={()=>setAboutOpen(!aboutOpen)}>About Clearpath</button>
     </header>
-    <main id="main-content" tabIndex={-1} className={`layout ${activeDoc?'has-document':'empty-document'}`}>
-      <aside className="left-pane" aria-label="Document navigation">
-        <div className="pane-heading"><div><span className="eyebrow">WORKSPACE</span><h2>Document</h2></div>
-          {activeDoc && <button className="text-button" type="button" onClick={closeDocument}>Clear</button>}</div>
-        <div className="source-card">
-          <span className="source-icon" aria-hidden="true">▤</span>
-          <div className="source-text"><strong title={activeDoc?.name}>{activeDoc?.name ?? 'No document opened'}</strong>
-            <span>{activeDoc ? `${activeDoc.format.toUpperCase()} · ${analysis?.words.toLocaleString()} words` : 'No account needed'}</span></div>
-        </div>
+    <div id="project-information" className="project-information" hidden={!aboutOpen}>
+        <section className="about-note" aria-labelledby="about-clearpath">
+          <h3 id="about-clearpath">About Clearpath</h3>
+          <p>Clearpath is an MEng Software Engineering research project. It explores how a reading interface can use rules based on a document's structure to suggest settings you can adjust, such as text size and spacing.</p>
+          <p>Participant studies have yet to establish its accessibility or usability benefits. Clearpath is still under development and may contain errors. Always check the original document.</p>
+        </section>
+      {activeDoc && <DocumentGuidance/>}
+    </div>
+    <main id="main-content" tabIndex={-1} className={activeDoc ? 'document-workspace' : 'welcome'}>
+      {!activeDoc || !analysis ? <section aria-label="Reading workspace">
+        <h1 ref={headingRef} tabIndex={-1}>Open a document</h1>
+        {showError}
         <FilePicker onFile={openFile} busy={busy}/>
-        <p id="import-guidance" className="document-guidance">Clearpath supports TXT, DOCX and text-based PDF files. Complex layouts, tables and multi-column PDFs may not display correctly. Scanned PDFs are not currently supported.</p>
-        <p className="document-guidance">Clearpath is designed to process documents in your browser without uploading their contents to an application server or saving them to an account.</p>
-        <button className="button subtle full-width" type="button" onClick={()=>openDocument(getDemoDocument())}>Open sample document</button>
-        {activeDoc && analysis && <>
-          <div className="section-heading"><h3>Explore document</h3></div>
-          <div className="tab-bar" role="group" aria-label="Document tools">
-            {settings.showOutline && <button type="button" aria-pressed={visiblePanel==='outline'} className={visiblePanel==='outline'?'active':''} onClick={()=>setPanel('outline')}>Outline <span>{headings.length}</span></button>}
-            <button type="button" aria-pressed={visiblePanel==='signals'} className={visiblePanel==='signals'?'active':''} onClick={()=>setPanel('signals')}>Flagged <span>{analysis.signals.length}</span></button>
+        <button className="text-button sample-action" type="button" onClick={openSample}>Open sample document</button>
+        <DocumentGuidance/>
+        <p className="welcome-footnote">Clearpath is a research prototype designed to explore accessible reading interfaces. It has not been clinically evaluated or proven to improve reading performance for people with dyslexia.</p>
+      </section> : <>
+        <div className="document-toolbar">
+          <div className="document-heading">
+            <h1 ref={headingRef} tabIndex={-1}>{activeDoc.name}</h1>
+            <p className="document-stats">{activeDoc.format.toUpperCase()} · {analysis?.words.toLocaleString()} words</p>
           </div>
-          {visiblePanel==='outline' ? <nav className="outline-list" aria-label="Document headings">
+          <div className="toolbar-actions">
+            <FilePicker onFile={openFile} busy={busy} compact/>
+            <button type="button" className="text-button" onClick={openSample}>Open sample document</button>
+            <button type="button" className="text-button" onClick={closeDocument}>Clear</button>
+          </div>
+        </div>
+        <div className="toolbar-controls" role="group" aria-label="Document tools">
+          {settings.showOutline && <button className="button" type="button" aria-controls="document-navigation"
+            aria-expanded={panel==='outline'} onClick={()=>togglePanel('outline')}>Outline</button>}
+          <button className="button" type="button" aria-controls="document-navigation"
+            aria-expanded={panel==='signals'} onClick={()=>togglePanel('signals')}>Flagged {analysis?.signals.length}</button>
+          <button className="button" type="button" aria-controls="reading-settings" aria-expanded={settingsOpen}
+            onClick={()=>setSettingsOpen(!settingsOpen)}>Reading settings</button>
+        </div>
+        <section id="reading-settings" className="reading-settings" aria-label="Reading settings" hidden={!settingsOpen}>
+          <section className="settings-section"><h3>Reading mode</h3><p className="help-text">Presets change several settings together. Fine-tune any control afterwards.</p>
+            <div className="profile-buttons" role="group" aria-label="Reading mode">
+              {(Object.keys(PROFILE_LABELS) as ReadingProfile[]).map(id=><button type="button" key={id} onClick={()=>{setProfile(id);setOverrides({});}}
+                aria-pressed={profile===id} className={profile===id?'selected':''}>{PROFILE_LABELS[id]}</button>)}
+            </div>
+          </section>
+          <section className="settings-section"><h3>Typography</h3>
+            <label className="field"><span className="control-label">Font family</span><select value={settings.font} onChange={event=>setSetting('font',event.currentTarget.value as ReadingFont)}>
+              {FONTS.map(font=><option key={font} value={font}>{font}</option>)}
+            </select></label>
+            <RangeControl label="Text size" value={settings.fontSize} min={14} max={28} step={1} display={`${settings.fontSize}px`} onChange={v=>setSetting('fontSize',v)}/>
+            <RangeControl label="Line spacing" value={settings.lineHeight} min={1.2} max={2.5} step={0.05} display={`${settings.lineHeight.toFixed(2)}×`} onChange={v=>setSetting('lineHeight',v)}/>
+            <RangeControl label="Letter spacing" value={settings.letterSpacing} min={0} max={2.5} step={0.1} display={`${settings.letterSpacing.toFixed(1)}px`} onChange={v=>setSetting('letterSpacing',v)}/>
+            <RangeControl label="Line width" value={settings.width} min={40} max={95} step={5} display={`${settings.width}ch`} onChange={v=>setSetting('width',v)}/>
+          </section>
+          <section className="settings-section"><h3>Display</h3>
+            <label className="field"><span className="control-label">Background</span><select value={settings.theme} onChange={event=>setSetting('theme',event.currentTarget.value as ReadingTheme)}>
+              {THEMES.map(theme=><option key={theme.value} value={theme.value}>{theme.label}</option>)}
+            </select></label>
+            <Switch label="Paragraph focus" description="Dim surrounding paragraphs" checked={settings.focus} onChange={v=>setSetting('focus',v)}/>
+            <Switch label="Show key information" description="Mark blocks with possible requirements" checked={settings.showSignals} onChange={v=>setSetting('showSignals',v)}/>
+            <Switch label="Show outline" description="Keep navigation available" checked={settings.showOutline} onChange={v=>{setSetting('showOutline',v);if(!v)setPanel('signals');}}/>
+          </section>
+          <button type="button" className="text-button" onClick={()=>{setProfile('standard');setOverrides({});}}>Reset</button>
+        </section>
+        {showError}
+        <div className={panel ? 'reader-layout with-navigation' : 'reader-layout'}>
+          <aside id="document-navigation" className="document-navigation" aria-label="Document navigation" hidden={!panel}>
+            {panel ? (panel==='outline' ? <nav className="outline-list" aria-label="Document headings">
             {headings.length ? headings.map(h=><button type="button" key={h.id} className="outline-link" onClick={()=>jumpTo(h.id)}>{h.text}</button>)
               : <p className="help-text">No headings identified. Try the guided reading controls to move between paragraphs.</p>}
           </nav> : <section aria-labelledby="flagged-heading">
@@ -172,64 +237,18 @@ export default function App() {
               <span className={`signal-tag ${signal.kind}`}>{signal.kind==='deadline'?'Date / deadline':signal.kind}</span><span>{signal.excerpt}</span><small>{signal.page?`Page ${signal.page} · `:''}Jump to source ↗</small>
             </button>) : <p className="help-text">No possible deadlines or requirements detected.</p>}
             </div>
-          </section>}
-        </>}
-      </aside>
-
-      <section className="middle-pane" aria-label="Reading workspace">
-        {error && <div role="alert" className="error-banner"><strong>Couldn't open the document.</strong><p>{error}</p></div>}
-        {!activeDoc ? <div className="welcome">
-          <span className="welcome-kicker">A QUIETER WAY TO READ</span>
-          <h1>Read clearly.<br/><em>Find what matters.</em></h1>
-          <p>Adjust how a document looks, follow it section by section, and review possible requirements and deadlines.</p>
-          <p className="welcome-footnote">Clearpath is a research prototype designed to explore accessible reading interfaces. It has not been clinically evaluated or proven to improve reading performance for people with dyslexia.</p>
-          <div className="welcome-steps"><span><b>01</b> Open a document</span><span><b>02</b> Explore the structure</span><span><b>03</b> Make reading yours</span></div>
-          <button type="button" className="button primary big" onClick={()=>openDocument(getDemoDocument())}>Try the sample reader <span aria-hidden="true">→</span></button>
-        </div> : <>
-          <div className="document-toolbar">
-            <div className="document-heading"><span className="eyebrow">READING SESSION</span><h1>{activeDoc.name}</h1></div>
-            <div className="document-stats"><span>{analysis?.words.toLocaleString()} words</span><span>{headings.length} headings</span><span>{analysis?.signals.length} possible matches</span></div>
-          </div>
-          {activeDoc.warnings.length>0 && <div className="warning-banner" role="status">{activeDoc.warnings.slice(0,2).map((w,i)=><p key={i}>{w}</p>)}</div>}
-          {suggested && <div className="suggestion" role="status"><div><span className="suggestion-label">DOCUMENT-AWARE SUGGESTION</span><p>{suggested.reason}</p></div>
-            {profile!==suggested.profile && <button type="button" className="button tiny" onClick={()=>{setProfile(suggested.profile);setOverrides({});}}>Apply {PROFILE_LABELS[suggested.profile].toLowerCase()}</button>}
-          </div>}
-          <Reader document={activeDoc} analysis={analysis!} settings={settings} focusId={focusId} onFocus={setFocusId}/>
-          <p className="under-reader">Original content is not intentionally rewritten. Extraction may change reading order or omit complex formatting. Check the source document for important decisions.</p>
-        </>}
-      </section>
-
-      <aside className="right-pane" aria-label="Reading settings">
-        <div className="pane-heading"><div><span className="eyebrow">CUSTOMISE</span><h2>Reading settings</h2></div><button type="button" className="text-button" onClick={()=>{setProfile('standard');setOverrides({});}}>Reset</button></div>
-        <section className="settings-section"><h3>Reading mode</h3><p className="help-text">Presets change several settings together. Fine-tune any control afterwards.</p>
-          <div className="profile-buttons" role="group" aria-label="Reading mode">
-            {(Object.keys(PROFILE_LABELS) as ReadingProfile[]).map(id=><button type="button" key={id} onClick={()=>{setProfile(id);setOverrides({});}}
-              aria-pressed={profile===id} className={profile===id?'selected':''}>{PROFILE_LABELS[id]}</button>)}
-          </div>
-        </section>
-        <section className="settings-section"><h3>Typography</h3>
-          <label className="field"><span className="control-label">Font family</span><select value={settings.font} onChange={event=>setSetting('font',event.currentTarget.value as ReadingFont)}>
-            {FONTS.map(font=><option key={font} value={font}>{font}</option>)}
-          </select></label>
-          <RangeControl label="Text size" value={settings.fontSize} min={14} max={28} step={1} display={`${settings.fontSize}px`} onChange={v=>setSetting('fontSize',v)}/>
-          <RangeControl label="Line spacing" value={settings.lineHeight} min={1.2} max={2.5} step={0.05} display={`${settings.lineHeight.toFixed(2)}×`} onChange={v=>setSetting('lineHeight',v)}/>
-          <RangeControl label="Letter spacing" value={settings.letterSpacing} min={0} max={2.5} step={0.1} display={`${settings.letterSpacing.toFixed(1)}px`} onChange={v=>setSetting('letterSpacing',v)}/>
-          <RangeControl label="Line width" value={settings.width} min={40} max={95} step={5} display={`${settings.width}ch`} onChange={v=>setSetting('width',v)}/>
-        </section>
-        <section className="settings-section"><h3>Display</h3>
-          <label className="field"><span className="control-label">Background</span><select value={settings.theme} onChange={event=>setSetting('theme',event.currentTarget.value as ReadingTheme)}>
-            {THEMES.map(theme=><option key={theme.value} value={theme.value}>{theme.label}</option>)}
-          </select></label>
-          <Switch label="Paragraph focus" description="Dim surrounding paragraphs" checked={settings.focus} onChange={v=>setSetting('focus',v)}/>
-          <Switch label="Show key information" description="Mark blocks with possible requirements" checked={settings.showSignals} onChange={v=>setSetting('showSignals',v)}/>
-          <Switch label="Show outline" description="Keep navigation available" checked={settings.showOutline} onChange={v=>{setSetting('showOutline',v);if(!v)setPanel('signals');}}/>
-        </section>
-        <section className="about-note" aria-labelledby="about-clearpath">
-          <h3 id="about-clearpath">About Clearpath</h3>
-          <p>Clearpath is an MEng Software Engineering research project. It explores how a reading interface can use rules based on a document's structure to suggest settings you can adjust, such as text size and spacing.</p>
-          <p>Participant studies have yet to establish its accessibility or usability benefits. Clearpath is still under development and may contain errors. Always check the original document.</p>
-        </section>
-      </aside>
+          </section>) : null}
+          </aside>
+          <section className="reading-workspace" aria-label="Reading workspace">
+            {activeDoc.warnings.length>0 && <div className="warning-banner" role="status">{activeDoc.warnings.slice(0,2).map((w,i)=><p key={i}>{w}</p>)}</div>}
+            {suggested && profile!==suggested.profile && <div className="suggestion"><p role="status">{suggested.reason}</p>
+              <button type="button" className="button" onClick={()=>{setProfile(suggested.profile);setOverrides({});}}>Apply {PROFILE_LABELS[suggested.profile].toLowerCase()}</button>
+            </div>}
+            <Reader document={activeDoc} analysis={analysis} settings={settings} focusId={focusId} onFocus={setFocusId}/>
+            <p className="under-reader">Original content is not intentionally rewritten. Extraction may change reading order or omit complex formatting. Check the source document for important decisions.</p>
+          </section>
+        </div>
+      </>}
     </main>
   </div>;
 }
