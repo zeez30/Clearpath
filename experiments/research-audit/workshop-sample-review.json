@@ -1,0 +1,94 @@
+{
+  "title": "Community Arts Workshop Information Pack",
+  "words": 835,
+  "headings": [
+    "About the workshop",
+    "Booking your place",
+    "Schedule",
+    "Studio rules",
+    "What to bring",
+    "Getting here and access"
+  ],
+  "listItems": 12,
+  "suggestion": {
+    "profile": "guided",
+    "reason": "Several long passages were detected. Guided reading may make them easier to follow."
+  },
+  "context": "One manually reviewed fictional UI sample. Excluded from previously reported evaluation results.",
+  "signals": [
+    {
+      "id": "block-5-0-deadline",
+      "blockId": "block-5",
+      "kind": "deadline",
+      "excerpt": "The registration deadline is 17 May 2027 at 6 pm.",
+      "reason": "Possible date or deadline wording",
+      "matchesExpected": true
+    },
+    {
+      "id": "block-5-1-requirement",
+      "blockId": "block-5",
+      "kind": "requirement",
+      "excerpt": "To reserve a place, you must complete the workshop booking form.",
+      "reason": "Possible mandatory wording",
+      "matchesExpected": true
+    },
+    {
+      "id": "block-14-2-requirement",
+      "blockId": "block-14",
+      "kind": "requirement",
+      "excerpt": "The open studio after the workshop requires no booking.",
+      "reason": "Possible mandatory wording",
+      "matchesExpected": false
+    },
+    {
+      "id": "block-16-0-requirement",
+      "blockId": "block-16",
+      "kind": "requirement",
+      "excerpt": "Everyone must check in with a host before using the studio.",
+      "reason": "Possible mandatory wording",
+      "matchesExpected": true
+    },
+    {
+      "id": "block-16-2-requirement",
+      "blockId": "block-16",
+      "kind": "requirement",
+      "excerpt": "You must wear closed-toe shoes in the studio because there are heavy tools and wet surfaces near the tables.",
+      "reason": "Possible mandatory wording",
+      "matchesExpected": true
+    },
+    {
+      "id": "block-17-2-requirement",
+      "blockId": "block-17",
+      "kind": "requirement",
+      "excerpt": "At the end of the session, you must return shared tools to the marked trays.",
+      "reason": "Possible mandatory wording",
+      "matchesExpected": true
+    },
+    {
+      "id": "block-25-0-requirement",
+      "blockId": "block-25",
+      "kind": "requirement",
+      "excerpt": "The studio supplies paper, ink, rollers and collage materials, so there is no need to buy an art kit.",
+      "reason": "Possible mandatory wording",
+      "matchesExpected": false
+    }
+  ],
+  "missed": [
+    {
+      "kind": "requirement",
+      "text": "Places are only available to people aged 16 or over."
+    },
+    {
+      "kind": "requirement",
+      "text": "Access to the printing table is conditional on attending the safety demonstration."
+    },
+    {
+      "kind": "requirement",
+      "text": "Please keep food and drinks in the courtyard or meeting room so the work surfaces stay clear."
+    },
+    {
+      "kind": "deadline",
+      "text": "Lunch orders are accepted until noon on 19 May."
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import type { ChangeEvent, CSSProperties, DragEvent } from 'react';
 import { analyseDocument, getEffectiveSettings, suggestAdaptation } from './core/adaptation.ts';
-import { getDemoDocument } from './core/document.ts';
+import { getWorkshopSample } from './sample.ts';
 import type { DocumentAnalysis, ReadingDocument, ReadingFont, ReadingProfile, ReadingSettings, ReadingTheme } from './core/types.ts';
 import { importFile } from './parsers/importFile.ts';
 
@@ -123,7 +123,10 @@ export default function App() {
   }, [activeDoc]);
   const analysis=useMemo(()=>activeDoc?analyseDocument(activeDoc):null,[activeDoc]);
   const suggested=useMemo(()=>analysis?suggestAdaptation(analysis):null,[analysis]);
-  const settings=useMemo(()=>getEffectiveSettings(profile,overrides),[profile,overrides]);
+  const settings = useMemo(() => getEffectiveSettings(profile, {
+    ...(profile === 'high-contrast' ? {} : { theme: 'dark' }),
+    ...overrides
+  }), [profile, overrides]);
   const setSetting = <K extends keyof ReadingSettings>(key:K,value:ReadingSettings[K])=>{
     setOverrides(old=>({...old,[key]:value}));
   };
@@ -150,9 +153,9 @@ export default function App() {
   const jumpTo=(id:string)=>{setFocusId(id);jumpToBlock(id);};
   const headings=activeDoc?.blocks.filter(block=>block.kind==='heading') ?? [];
   const showError = error && <div role="alert" className="error-banner"><strong>Couldn't open the document.</strong><p>{error}</p></div>;
-  const openSample = () => openDocument(getDemoDocument());
+  const openSample = () => openDocument(getWorkshopSample());
   const togglePanel = (next: 'outline' | 'signals') => setPanel(current => current === next ? null : next);
-  return <div className="app-shell">
+  return <div className="app-shell" data-theme={activeDoc ? settings.theme : 'dark'}>
     <a className="skip-link" href="#main-content">Skip to reader</a>
     <header className="app-header">
       <strong className="brand">Clearpath</strong>

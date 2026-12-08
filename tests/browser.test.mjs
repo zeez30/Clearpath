@@ -158,6 +158,40 @@ test('desktop outline and reading settings can be opened and closed independentl
   } finally { await page.close(); }
 });
 
+test('the fictional workshop sample opens in dark mode and keeps other themes available', async () => {
+  const page = await browser.newPage();
+  try {
+    await page.goto(origin);
+    const shell = page.locator('.app-shell');
+    assert.equal(await shell.getAttribute('data-theme'), 'dark');
+    await page.getByRole('button', {name:'Open sample document'}).press('Enter');
+    await page.getByRole('heading', {name:'Community Arts Workshop Information Pack'}).waitFor();
+    const reader = page.getByRole('region', {name:'Reading document'});
+    await reader.getByText(/^This is a fictional sample/).waitFor();
+    assert.equal(await reader.locator('h2').count(), 6);
+    assert.equal(await reader.locator('.list-text').count(), 12);
+    assert.ok(await reader.evaluate(element => element.classList.contains('reader-dark')));
+    await page.getByRole('button', {name:'Apply guided'}).press('Enter');
+    await page.getByRole('group', {name:'Reading focus controls'}).waitFor();
+    assert.equal(await shell.getAttribute('data-theme'), 'dark');
+    await page.getByRole('button', {name:/^Flagged/}).press('Enter');
+    await page.getByText(/may miss important information/).waitFor();
+    await page.getByRole('button', {name:/The registration deadline is 17 May 2027/}).press('Enter');
+    assert.match(await reader.locator('.text-block:focus').innerText(), /registration deadline/);
+    await page.getByRole('button', {name:'Reading settings',exact:true}).press('Enter');
+    const background = page.getByRole('combobox', {name:'Background'});
+    for (const [label, value] of [['Warm paper','paper'],['White','white'],['High contrast','high-contrast'],['Dark','dark']]) {
+      await background.selectOption({label});
+      assert.equal(await shell.getAttribute('data-theme'), value);
+      assert.ok(await reader.evaluate((element, theme) => element.classList.contains('reader-' + theme), value));
+    }
+    await page.getByRole('button', {name:'High contrast',exact:true}).press('Enter');
+    assert.equal(await background.inputValue(), 'high-contrast');
+    await page.getByRole('button', {name:'Reset',exact:true}).press('Enter');
+    assert.equal(await background.inputValue(), 'dark');
+  } finally { await page.close(); }
+});
+
 test('Word import keeps inline formatting text and nested items in reading order', async () => {
   const page = await browser.newPage();
   try {
@@ -239,7 +273,7 @@ test('opening a sample or clearing the reader supersedes a pending import', asyn
       await action.click();
       await page.evaluate(() => window.finishImport('Stale document text.'));
       await page.getByRole('button', { name: action === sample ? 'Open another' : 'Choose document' }).waitFor();
-      const expected = action === sample ? 'Sample assessment brief (fictional)' : 'Open a document';
+      const expected = action === sample ? 'Community Arts Workshop Information Pack' : 'Open a document';
       await page.getByRole('heading', { name: expected }).waitFor();
       assert.equal(await page.getByText('Stale document text.').count(), 0);
     }
@@ -256,9 +290,9 @@ test('keyboard outline navigation focuses the source without adding paragraph ta
     await page.getByRole('button', { name: 'Reading settings' }).press('Enter');
     await page.getByRole('button', { name: 'Guided', exact: true }).click();
     await page.getByRole('button', { name: 'Outline', exact: true }).press('Enter');
-    await page.getByRole('button', { name: 'Overview', exact: true }).press('Enter');
+    await page.getByRole('button', { name: 'About the workshop', exact: true }).press('Enter');
     const reader = page.getByRole('region', { name: 'Reading document' });
-    assert.equal(await reader.getByRole('heading', { name: 'Overview' }).evaluate(el => el === document.activeElement), true);
+    assert.equal(await reader.getByRole('heading', { name: 'About the workshop' }).evaluate(el => el === document.activeElement), true);
     assert.equal(await reader.locator('.text-block[tabindex="0"]').count(), 0);
     await page.getByRole('checkbox', { name: /Show outline/ }).uncheck();
     assert.equal(await page.getByRole('button', { name: /^Flagged/ }).getAttribute('aria-expanded'), 'true');

@@ -183,8 +183,8 @@ test('keyboard skip link, outline jump and settings show visible focus', async (
     assert.equal(await page.evaluate(() => document.activeElement.id),'main-content');
     await page.getByRole('button',{name:'Open sample document'}).press('Enter');
     await page.getByRole('button',{name:'Outline',exact:true}).press('Enter');
-    await page.getByRole('button',{name:'Overview',exact:true}).press('Enter');
-    await focused(page.getByRole('region',{name:'Reading document'}).getByRole('heading',{name:'Overview'}));
+    await page.getByRole('button',{name:'About the workshop',exact:true}).press('Enter');
+    await focused(page.getByRole('region',{name:'Reading document'}).getByRole('heading',{name:'About the workshop'}));
     const filter = page.getByRole('button',{name:/^Outline/});
     await filter.focus();
     await page.keyboard.press('Tab');
@@ -222,6 +222,51 @@ test('icon and switch colours remain distinguishable in enabled states', async (
     }
     records.checks.iconsAndSwitches = ratios;
     for (const [label,ratio] of Object.entries(ratios)) assert.ok(ratio>=3,label+': '+ratio);
+  } finally { await page.close(); }
+});
+
+test('default dark chrome has readable text, visible control boundaries and focus', async () => {
+  const page = await browser.newPage();
+  async function measure(locator, foreground, backgroundFrom = null) {
+    await locator.waitFor();
+    const colors = await locator.evaluate((element, config) => {
+      const rgb = color => color.match(/[0-9.]+/g).slice(0, 3).map(Number);
+      let surface = config.backgroundFrom ? element.closest(config.backgroundFrom) : element;
+      while (getComputedStyle(surface).backgroundColor === 'rgba(0, 0, 0, 0)') {
+        surface = surface.parentElement;
+      }
+      return [rgb(getComputedStyle(element)[config.foreground]), rgb(getComputedStyle(surface).backgroundColor)];
+    }, {foreground, backgroundFrom});
+    return contrast(...colors);
+  }
+
+  try {
+    await page.goto(origin);
+    const ratios = {
+      uploadText: await measure(page.getByRole('button',{name:'Choose document'}),'color'),
+      uploadBorder: await measure(page.getByRole('button',{name:'Choose document'}),'borderTopColor','.upload-zone'),
+      sampleAction: await measure(page.getByRole('button',{name:'Open sample document'}),'color'),
+      formatNotice: await measure(page.getByText(/Scanned PDFs are not currently supported/),'color')
+    };
+    await page.getByRole('button',{name:'Open sample document'}).press('Enter');
+    const flags = page.getByRole('button',{name:/^Flagged/});
+    await flags.press('Enter');
+    await focused(flags);
+    const select = page.getByRole('combobox',{name:'Background'});
+    await openSettings(page);
+    Object.assign(ratios,{
+      flagControlText: await measure(flags,'color'),
+      flagControlBorder: await measure(flags,'borderTopColor','.toolbar-controls'),
+      flagControlFocus: await measure(flags,'outlineColor','.toolbar-controls'),
+      warningText: await measure(page.getByText(/may miss important information/),'color'),
+      optionText: await measure(select,'color'),
+      selectBorder: await measure(select,'borderTopColor','.reading-settings')
+    });
+    records.checks.darkChrome = ratios;
+    for (const [label,ratio] of Object.entries(ratios)) {
+      const threshold = /Border|Focus/.test(label) ? 3 : 4.5;
+      assert.ok(ratio >= threshold,label + ': ' + ratio);
+    }
   } finally { await page.close(); }
 });
 
@@ -284,8 +329,8 @@ for (const zoom of [2,4]) {
       await openSettings(page);
       await page.getByRole('button',{name:'Guided',exact:true}).click();
       await page.getByRole('button',{name:'Outline',exact:true}).press('Enter');
-      await page.getByRole('button',{name:'Overview',exact:true}).press('Enter');
-      await focused(page.getByRole('region',{name:'Reading document'}).getByRole('heading',{name:'Overview'}));
+      await page.getByRole('button',{name:'About the workshop',exact:true}).press('Enter');
+      await focused(page.getByRole('region',{name:'Reading document'}).getByRole('heading',{name:'About the workshop'}));
       const sizes = await page.evaluate(() => {
         const heading = document.querySelector('.reader-content h2');
         const style = getComputedStyle(heading);

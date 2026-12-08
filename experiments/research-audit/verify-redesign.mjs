@@ -4,6 +4,8 @@ import { createHash } from 'node:crypto';
 import { readFileSync, writeFileSync } from 'node:fs';
 
 const directory = 'experiments/research-audit/';
+const label = process.argv[2] ?? 'redesign';
+assert.match(label, /^[a-z][a-z-]*$/);
 const manifest = JSON.parse(readFileSync(directory+'original-evidence-sha256.json'));
 const baseline = JSON.parse(readFileSync('experiments/evaluation/results/baseline.json'));
 const core = Object.fromEntries(Object.entries(baseline.sha256)
@@ -19,7 +21,7 @@ const commands = [
 ];
 const checks = commands.map(command => {
   const {status,stdout,stderr} = spawnSync(command,{shell:true,encoding:'utf8',env:{...process.env,
-    CLEARPATH_ACCESSIBILITY_REPORT:directory+'redesign-accessibility.json'}});
+    CLEARPATH_ACCESSIBILITY_REPORT:directory+label+'-accessibility.json'}});
   const counts = Object.fromEntries([...stdout.matchAll(/^ℹ (tests|pass|fail|skipped) (\d+)/gm)]
     .map(([,label,count])=>[label,Number(count)]));
   console.log(command,status,counts);
@@ -27,6 +29,6 @@ const checks = commands.map(command => {
   return {command,exitCode:status,counts,stdout,stderr};
 });
 verify({...manifest,...core});
-writeFileSync(directory+'redesign-verification.json',JSON.stringify({runAt:new Date().toISOString(),
+writeFileSync(directory+label+'-verification.json',JSON.stringify({runAt:new Date().toISOString(),
   node:process.version,unchangedOriginalEvaluationFiles:Object.keys(manifest).length,unchangedCoreAndParserFiles:core,checks},null,2)+'\n');
 if (checks.some(check=>check.exitCode!==0)) process.exitCode = 1;
