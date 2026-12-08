@@ -1,0 +1,13 @@
+FICTIONAL ASSESSMENT BRIEF
+
+Background
+This test file contains invented information and is intended for checking local document import and rule-based analysis. It is not a real university assessment.
+
+Requirements
+Students must include an explanation of their chosen architecture. They must also provide automated unit tests. The report must include a discussion of maintainability and extensibility.
+
+Submission date
+The submission deadline is 15 January 2027. Projects must be submitted by 15 January 2027.
+
+Optional activities
+The optional feedback workshop is not required. Students may attend to receive comments.

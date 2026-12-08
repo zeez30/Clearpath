@@ -1,0 +1,132 @@
+{
+  "runAt": "2026-12-08T12:24:24.082Z",
+  "gitCommit": null,
+  "git": {
+    "command": "git rev-parse HEAD",
+    "exitCode": 128,
+    "stdout": "",
+    "stderr": "fatal: not a git repository (or any of the parent directories): .git\n"
+  },
+  "gitStatus": {
+    "command": "git status --short",
+    "exitCode": 128,
+    "stdout": "",
+    "stderr": "fatal: not a git repository (or any of the parent directories): .git\n"
+  },
+  "node": "v24.18.0",
+  "npm": "11.16.0",
+  "dependencies": {
+    "@fontsource/open-sans": {
+      "version": "5.3.1",
+      "resolved": "https://registry.npmjs.org/@fontsource/open-sans/-/open-sans-5.3.1.tgz",
+      "overridden": false
+    },
+    "@types/node": {
+      "version": "22.20.7",
+      "resolved": "https://registry.npmjs.org/@types/node/-/node-22.20.7.tgz",
+      "overridden": false
+    },
+    "@types/react-dom": {
+      "version": "19.3.0",
+      "resolved": "https://registry.npmjs.org/@types/react-dom/-/react-dom-19.3.0.tgz",
+      "overridden": false
+    },
+    "@types/react": {
+      "version": "19.3.3",
+      "resolved": "https://registry.npmjs.org/@types/react/-/react-19.3.3.tgz",
+      "overridden": false
+    },
+    "@vitejs/plugin-react": {
+      "version": "5.2.0",
+      "resolved": "https://registry.npmjs.org/@vitejs/plugin-react/-/plugin-react-5.2.0.tgz",
+      "overridden": false
+    },
+    "mammoth": {
+      "version": "1.13.1",
+      "resolved": "https://registry.npmjs.org/mammoth/-/mammoth-1.13.1.tgz",
+      "overridden": false
+    },
+    "pdfjs-dist": {
+      "version": "6.5.438",
+      "resolved": "https://registry.npmjs.org/pdfjs-dist/-/pdfjs-dist-6.5.438.tgz",
+      "overridden": false
+    },
+    "playwright": {
+      "version": "1.65.2",
+      "resolved": "https://registry.npmjs.org/playwright/-/playwright-1.65.2.tgz",
+      "overridden": false
+    },
+    "react-dom": {
+      "version": "19.3.1",
+      "resolved": "https://registry.npmjs.org/react-dom/-/react-dom-19.3.1.tgz",
+      "overridden": false
+    },
+    "react": {
+      "version": "19.3.1",
+      "resolved": "https://registry.npmjs.org/react/-/react-19.3.1.tgz",
+      "overridden": false
+    },
+    "typescript": {
+      "version": "5.9.3",
+      "resolved": "https://registry.npmjs.org/typescript/-/typescript-5.9.3.tgz",
+      "overridden": false
+    },
+    "vite": {
+      "version": "7.3.8",
+      "resolved": "https://registry.npmjs.org/vite/-/vite-7.3.8.tgz",
+      "overridden": false
+    }
+  },
+  "environment": {
+    "platform": "win32",
+    "arch": "x64",
+    "release": "10.0.26200",
+    "os": "Windows 11 Home",
+    "cpu": "AMD Ryzen 5 5500                               ",
+    "logicalCpus": 12,
+    "ramBytes": 16962686976
+  },
+  "sha256": {
+    "index.html": "b6c05fe9f886f91c537467fd9b148182abc370687c4c828d2c1c39977633cf6d",
+    "package-lock.json": "f316f23735ed00217a06b5d357ae9a423918fcd1bf498c358f644b1fb8a8a84d",
+    "package.json": "92ecad587e63a75dccd496a50fa910dcee05bffb14f9eff20467a54a5a6a30d1",
+    "src/App.tsx": "c605a9449af9c19905bc81187aba56a315be16b130a3b128b7ed972aca82f5b6",
+    "src/core/adaptation.test.ts": "72c2531a127ce6b5eb090f3a68fbf30e9e1805e64dbcb111d9ef655be7c85d66",
+    "src/core/adaptation.ts": "a707165ba1526636a630ece464eecf284b9e50d3f1cad94a73727d686a452593",
+    "src/core/detection.test.ts": "655e3302485bdd6d0f61a2160fab67383d3c66beb861e34e231a00bf41a77d35",
+    "src/core/detection.ts": "c8194f17d2644476703be7425a5d8b8e9e5ac6a9bcfc6ab221985877b9004165",
+    "src/core/document.test.ts": "011f9b21d61a3700d10c6aa24d11edd69cacd2495e1397b3093543b64064f0af",
+    "src/core/document.ts": "00e86ec998db9f34827007afcd80a12972ddb37ff88ec34f163eca9111f4a0ac",
+    "src/core/import.test.ts": "3256f96c489625e5e545c6eb19ae8e2e862459c958b43e50a4998b82e38283cc",
+    "src/core/types.ts": "76083420d8a40813b3a5aad4fc3485c30ed25059a97f81e5b3aba64516c122ec",
+    "src/main.tsx": "f242b434279f1b3345215980b29f6b48f4175c7d69d06bcc181141d7c0ee5bde",
+    "src/parsers/importFile.ts": "b03047e40bf6e0721bf1047d2ae4855754f09f3f9c4f6640101882dd2749a4e1",
+    "src/styles.css": "3094ec3564347906508933fa3cb932765318e2af29632208203fb41ede2a9228",
+    "src/vite-env.d.ts": "65996936fbb042915f7b74a200fcdde7e410f32a669b1ab9597cfaa4b0faddb5",
+    "tests/browser.test.mjs": "f0a51ddfb991b85d89630255dc91bd5d65ecddeea7437f1cd4b1ba5bf951c45f",
+    "tests/nested-list.docx": "53bd4ca4668d5b6a52e21452b3ebd3df89a2d83878e457da86fe9686121a0c47",
+    "tsconfig.app.json": "8e538fa1714772231502be0dae8a855fd032c66a609942c9f3ee955e622f6ed6",
+    "tsconfig.json": "4f105c30b0efa551e7cd59c604c07922d26e5dbc67d07dbcde065e741a05cc23",
+    "vite.config.ts": "d39ca4d8a32cf5fcae6ef1a864f93a0980961e35413a496a39674ee7908da6c2"
+  },
+  "checks": [
+    {
+      "command": "npm run build",
+      "exitCode": 0,
+      "stdout": "\n> document-aware-adaptive-reader@0.1.0 build\n> tsc --noEmit -p tsconfig.app.json && vite build\n\nvite v7.3.8 building client environment for production...\ntransforming...\n✓ 370 modules transformed.\nrendering chunks...\ncomputing gzip size...\ndist/index.html                                                   0.60 kB │ gzip:   0.35 kB\ndist/assets/open-sans-hebrew-700-normal-CZc_Q6SQ.woff             5.94 kB\ndist/assets/open-sans-hebrew-400-normal-Cowz_U6T.woff             5.96 kB\ndist/assets/open-sans-hebrew-600-normal-D7z6DfF6.woff             5.98 kB\ndist/assets/open-sans-vietnamese-700-normal-BwQSBZ9d.woff         6.48 kB\ndist/assets/open-sans-vietnamese-600-normal-CVI-Ycr6.woff         6.61 kB\ndist/assets/open-sans-vietnamese-400-normal-DCU23d-J.woff         6.62 kB\ndist/assets/open-sans-greek-700-normal-bcfTBw-h.woff              7.18 kB\ndist/assets/open-sans-greek-400-normal-yVf9KAAO.woff              7.31 kB\ndist/assets/open-sans-greek-600-normal-Xt_394w2.woff              7.34 kB\ndist/assets/open-sans-hebrew-700-normal-DnAL3HC_.woff2            7.88 kB\ndist/assets/open-sans-hebrew-400-normal-C3uFZKNA.woff2            7.96 kB\ndist/assets/open-sans-hebrew-600-normal-CQztwT7q.woff2            8.03 kB\ndist/assets/open-sans-symbols-700-normal-DNvDgxgv.woff            8.48 kB\ndist/assets/open-sans-vietnamese-700-normal-C0rmKuKj.woff2        8.55 kB\ndist/assets/open-sans-vietnamese-400-normal-Dqpvjuft.woff2        8.61 kB\ndist/assets/open-sans-vietnamese-600-normal-cWHhjaNO.woff2        8.68 kB\ndist/assets/open-sans-symbols-600-normal-BiWokiHG.woff            8.75 kB\ndist/assets/open-sans-symbols-400-normal-B5VgOMNH.woff            8.77 kB\ndist/assets/open-sans-cyrillic-700-normal-FWckWEfO.woff           8.79 kB\ndist/assets/open-sans-cyrillic-600-normal-C5LXWJm_.woff           9.04 kB\ndist/assets/open-sans-cyrillic-400-normal-XMp_Qeuo.woff           9.10 kB\ndist/assets/open-sans-greek-700-normal-YcFp24oM.woff2             9.33 kB\ndist/assets/open-sans-greek-400-normal-BKm6CSmU.woff2             9.34 kB\ndist/assets/open-sans-greek-600-normal-CkCBI2Km.woff2             9.46 kB\ndist/assets/open-sans-symbols-700-normal-DfXrtqu8.woff2          10.44 kB\ndist/assets/open-sans-symbols-400-normal-OZvd8qMe.woff2          10.63 kB\ndist/assets/open-sans-symbols-600-normal-DgwZOEXg.woff2          10.68 kB\ndist/assets/open-sans-cyrillic-700-normal-Db4W_Rwa.woff2         10.88 kB\ndist/assets/open-sans-cyrillic-600-normal-BuMhxFId.woff2         11.10 kB\ndist/assets/open-sans-cyrillic-400-normal-DvjyhnTk.woff2         11.11 kB\ndist/assets/open-sans-latin-ext-700-normal-IE4yTLg1.woff         13.55 kB\ndist/assets/open-sans-latin-ext-600-normal-YZ6Vktkr.woff         13.89 kB\ndist/assets/open-sans-latin-ext-400-normal-BfzJ9CTS.woff         14.01 kB\ndist/assets/open-sans-latin-ext-700-normal-DatbY7Hl.woff2        15.07 kB\ndist/assets/open-sans-cyrillic-ext-700-normal-hbT5P32v.woff      15.20 kB\ndist/assets/open-sans-latin-ext-600-normal-CXDaa6Q7.woff2        15.28 kB\ndist/assets/open-sans-latin-ext-400-normal-URAvo6nN.woff2        15.38 kB\ndist/assets/open-sans-cyrillic-ext-600-normal-DX5V8c14.woff      15.88 kB\ndist/assets/open-sans-cyrillic-ext-400-normal-CtkCLoLZ.woff      15.91 kB\ndist/assets/open-sans-latin-700-normal-CZCQA30i.woff             16.68 kB\ndist/assets/open-sans-latin-600-normal-C3dWW5mx.woff             17.19 kB\ndist/assets/open-sans-latin-400-normal-DKniycaP.woff             17.25 kB\ndist/assets/open-sans-cyrillic-ext-700-normal-BWp9aGB1.woff2     17.52 kB\ndist/assets/open-sans-math-700-normal-B7X9EnEK.woff              17.84 kB\ndist/assets/open-sans-cyrillic-ext-600-normal-CivhzOCV.woff2     18.01 kB\ndist/assets/open-sans-cyrillic-ext-400-normal-B28g4zcY.woff2     18.03 kB\ndist/assets/open-sans-latin-700-normal-CceUhp2e.woff2            18.20 kB\ndist/assets/open-sans-math-600-normal-CWMKYWAo.woff              18.35 kB\ndist/assets/open-sans-math-400-normal-Cs0GbA_j.woff              18.37 kB\ndist/assets/open-sans-latin-600-normal-Cp4N6AwT.woff2            18.62 kB\ndist/assets/open-sans-latin-400-normal-Bk63H6sG.woff2            18.64 kB\ndist/assets/open-sans-math-700-normal-EYnC2qGX.woff2             19.26 kB\ndist/assets/open-sans-math-600-normal-DQ8cZjrd.woff2             19.63 kB\ndist/assets/open-sans-math-400-normal-C76BUjK0.woff2             19.70 kB\ndist/assets/pdf.worker.min-CIqJB0yW.mjs                       1,271.92 kB\ndist/assets/index-Bh8P1t3K.css                                   48.84 kB │ gzip:  20.99 kB\ndist/assets/pdf.worker.min-CznDVcar.js                            0.07 kB │ gzip:   0.09 kB\ndist/assets/index-DfxKQHTE.js                                   247.34 kB │ gzip:  78.37 kB\ndist/assets/index-DAbpY5Dg.js                                   310.76 kB │ gzip:  99.52 kB\ndist/assets/pdf-CSBJaSV9.js                                     450.84 kB │ gzip: 135.42 kB\n✓ built in 2.22s\n",
+      "stderr": ""
+    },
+    {
+      "command": "npm test",
+      "exitCode": 0,
+      "stdout": "\n> document-aware-adaptive-reader@0.1.0 test\n> node --experimental-strip-types --test src/core/*.test.ts\n\n✔ long document suggests guided mode (4.2614ms)\n✔ manual overrides take priority over preset (0.1727ms)\n✔ default preset is not mutated by changes (0.1656ms)\n✔ analysis handles empty documents (0.837ms)\n✔ detects an explicit deadline and requirement (2.761ms)\n✔ optional and negated requirements do not trigger (0.2405ms)\n✔ optional wording does not suppress a requirement in a separate clause (1.0741ms)\n✔ recognises application closing dates and excludes cancelled or unannounced deadlines (0.1336ms)\n✔ ordinary dates alone do not trigger a deadline (0.3188ms)\n✔ links signals to their source block (0.3919ms)\n✔ TXT parsing preserves text and heading order (2.1676ms)\n✔ empty blocks are discarded and stable ids assigned (0.7094ms)\n✔ demo document is structured and realistic (0.4974ms)\n✔ TXT fixture import preserves short section labels as headings (3.2593ms)\n✔ rejects empty or unsupported documents before parsing (0.8257ms)\nℹ tests 15\nℹ suites 0\nℹ pass 15\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 136.5845\n",
+      "stderr": ""
+    },
+    {
+      "command": "npm run test:browser",
+      "exitCode": 0,
+      "stdout": "\n> document-aware-adaptive-reader@0.1.0 test:browser\n> node --test tests/browser.test.mjs\n\n✔ TXT fixture imports in the production app without uploads (393.5467ms)\n✔ DOCX fixture imports in the production app without uploads (309.5472ms)\n✔ PDF fixture imports in the production app without uploads (410.183ms)\n✔ Word import keeps inline formatting text and nested items in reading order (279.6076ms)\n✔ PDF import accepts short text and rejects genuinely textless pages (464.0938ms)\n✔ invalid PDF shows an error and a later import can succeed (462.1553ms)\n✔ opening a sample or clearing the reader supersedes a pending import (281.7313ms)\n✔ keyboard outline navigation focuses the source without adding paragraph tab stops (315.8522ms)\nℹ tests 8\nℹ suites 0\nℹ pass 8\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 3493.3649\n",
+      "stderr": ""
+    }
+  ]
+}

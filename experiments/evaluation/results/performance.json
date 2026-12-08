@@ -1,0 +1,3356 @@
+{
+  "environment": {
+    "runAt": "2026-12-08T12:28:53.343Z",
+    "browser": "159.0.8154.6",
+    "headless": true,
+    "platform": "win32",
+    "arch": "x64",
+    "release": "10.0.26200",
+    "os": "Windows 11 Home",
+    "cpu": "AMD Ryzen 5 5500                               ",
+    "logicalCpus": 12,
+    "ramBytes": 16962686976,
+    "node": "v24.18.0"
+  },
+  "warmups": 5,
+  "measuredRuns": 30,
+  "units": "ms",
+  "rows": [
+    {
+      "size": 1000,
+      "format": "txt",
+      "bytes": 5948,
+      "sha256": "40f4b7f18e0c22c52e1b0275415eff8da0e4edf83d330168a9ce6dff271b8998",
+      "words": 1000,
+      "blocks": 13,
+      "warnings": [],
+      "pages": null,
+      "repeats": [
+        {
+          "fileRead": 0.39999985694885254,
+          "import": 0.6999998092651367,
+          "extractionResidual": 0.2999999523162842,
+          "analysisIncludingDetection": 0.20000004768371582,
+          "adaptation": 0,
+          "adaptivePipeline": 0.20000004768371582,
+          "detectionStandalone": 0.2999999523162842,
+          "uiCommit": 1.7000000476837158
+        },
+        {
+          "fileRead": 0.2999999523162842,
+          "import": 0.5,
+          "extractionResidual": 0.20000004768371582,
+          "analysisIncludingDetection": 0.09999990463256836,
+          "adaptation": 0,
+          "adaptivePipeline": 0.09999990463256836,
+          "detectionStandalone": 0.20000004768371582,
+          "uiCommit": 2.200000047683716
+        },
+        {
+          "fileRead": 0.5,
+          "import": 0.8000001907348633,
+          "extractionResidual": 0.3000001907348633,
+          "analysisIncludingDetection": 0.2999999523162842,
+          "adaptation": 0,
+          "adaptivePipeline": 0.2999999523162842,
+          "detectionStandalone": 0.09999990463256836,
+          "uiCommit": 1.2000000476837158
+        },
+        {
+          "fileRead": 0.40000009536743164,
+          "import": 0.5,
+          "extractionResidual": 0.09999990463256836,
+          "analysisIncludingDetection": 0.20000004768371582,
+          "adaptation": 0,
+          "adaptivePipeline": 0.20000004768371582,
+          "detectionStandalone": 0.09999990463256836,
+          "uiCommit": 1.8999998569488525
+        },
+        {
+          "fileRead": 0.2999999523162842,
+          "import": 0.5999999046325684,
+          "extractionResidual": 0.2999999523162842,
+          "analysisIncludingDetection": 0.20000004768371582,
+          "adaptation": 0,
+          "adaptivePipeline": 0.20000004768371582,
+          "detectionStandalone": 0.09999990463256836,
+          "uiCommit": 1.3000001907348633
+        },
+        {
+          "fileRead": 0.39999985694885254,
+          "import": 0.6000001430511475,
+          "extractionResidual": 0.20000028610229492,
+          "analysisIncludingDetection": 0.09999990463256836,
+          "adaptation": 0,
+          "adaptivePipeline": 0.09999990463256836,
+          "detectionStandalone": 0.09999990463256836,
+          "uiCommit": 2.1999998092651367
+        },
+        {
+          "fileRead": 0.40000009536743164,
+          "import": 0.5,
+          "extractionResidual": 0.09999990463256836,
+          "analysisIncludingDetection": 0.20000004768371582,
+          "adaptation": 0,
+          "adaptivePipeline": 0.20000004768371582,
+          "detectionStandalone": 0.10000014305114746,
+          "uiCommit": 1.3000001907348633
+        },
+        {
+          "fileRead": 0.20000004768371582,
+          "import": 0.40000009536743164,
+          "extractionResidual": 0.20000004768371582,
+          "analysisIncludingDetection": 0.19999980926513672,
+          "adaptation": 0,
+          "adaptivePipeline": 0.19999980926513672,
+          "detectionStandalone": 0,
+          "uiCommit": 2
+        },
+        {
+          "fileRead": 0.39999985694885254,
+          "import": 0.5999999046325684,
+          "extractionResidual": 0.20000004768371582,
+          "analysisIncludingDetection": 0.09999990463256836,
+          "adaptation": 0,
+          "adaptivePipeline": 0.09999990463256836,
+          "detectionStandalone": 0.20000004768371582,
+          "uiCommit": 1.7000000476837158
+        },
+        {
+          "fileRead": 0.5,
+          "import": 0.7000000476837158,
+          "extractionResidual": 0.20000004768371582,
+          "analysisIncludingDetection": 0,
+          "adaptation": 0,
+          "adaptivePipeline": 0,
+          "detectionStandalone": 0.10000014305114746,
+          "uiCommit": 2.299999952316284
+        },
+        {
+          "fileRead": 0.5,
+          "import": 0.6999998092651367,
+          "extractionResidual": 0.19999980926513672,
+          "analysisIncludingDetection": 0.10000014305114746,
+          "adaptation": 0,
+          "adaptivePipeline": 0.10000014305114746,
+          "detectionStandalone": 0.09999990463256836,
+          "uiCommit": 1.3000001907348633
+        },
+        {
+          "fileRead": 0.2999999523162842,
+          "import": 0.5,
+          "extractionResidual": 0.20000004768371582,
+          "analysisIncludingDetection": 0.09999990463256836,
+          "adaptation": 0,
+          "adaptivePipeline": 0.09999990463256836,
+          "detectionStandalone": 0.10000014305114746,
+          "uiCommit": 2.299999952316284
+        },
+        {
+          "fileRead": 0.39999985694885254,
+          "import": 0.5,
+          "extractionResidual": 0.10000014305114746,
+          "analysisIncludingDetection": 0.19999980926513672,
+          "adaptation": 0,
+          "adaptivePipeline": 0.19999980926513672,
+          "detectionStandalone": 0,
+          "uiCommit": 1.2999999523162842
+        },
+        {
+          "fileRead": 0.40000009536743164,
+          "import": 0.5999999046325684,
+          "extractionResidual": 0.19999980926513672,
+          "analysisIncludingDetection": 0.10000014305114746,
+          "adaptation": 0,
+          "adaptivePipeline": 0.10000014305114746,
+          "detectionStandalone": 0.09999990463256836,
+          "uiCommit": 1.4000000953674316
+        },
+        {
+          "fileRead": 0.40000009536743164,
+          "import": 0.6000001430511475,
+          "extractionResidual": 0.20000004768371582,
+          "analysisIncludingDetection": 0.19999980926513672,
+          "adaptation": 0,
+          "adaptivePipeline": 0.19999980926513672,
+          "detectionStandalone": 0,
+          "uiCommit": 2.1999998092651367
+        },
+        {
+          "fileRead": 0.40000009536743164,
+          "import": 0.5999999046325684,
+          "extractionResidual": 0.19999980926513672,
+          "analysisIncludingDetection": 0.09999990463256836,
+          "adaptation": 0,
+          "adaptivePipeline": 0.09999990463256836,
+          "detectionStandalone": 0.10000014305114746,
+          "uiCommit": 1.2999999523162842
+        },
+        {
+          "fileRead": 0.40000009536743164,
+          "import": 0.6000001430511475,
+          "extractionResidual": 0.20000004768371582,
+          "analysisIncludingDetection": 0.09999990463256836,
+          "adaptation": 0,
+          "adaptivePipeline": 0.09999990463256836,
+          "detectionStandalone": 0.20000004768371582,
+          "uiCommit": 1.8999998569488525
+        },
+        {
+          "fileRead": 0.2999999523162842,
+          "import": 0.5999999046325684,
+          "extractionResidual": 0.2999999523162842,
+          "analysisIncludingDetection": 0.20000004768371582,
+          "adaptation": 0,
+          "adaptivePipeline": 0.20000004768371582,
+          "detectionStandalone": 0,
+          "uiCommit": 1.3999998569488525
+        },
+        {
+          "fileRead": 0.40000009536743164,
+          "import": 0.5,
+          "extractionResidual": 0.09999990463256836,
+          "analysisIncludingDetection": 0.09999990463256836,
+          "adaptation": 0,
+          "adaptivePipeline": 0.09999990463256836,
+          "detectionStandalone": 0.20000004768371582,
+          "uiCommit": 2.0999999046325684
+        },
+        {
+          "fileRead": 0.6000001430511475,
+          "import": 0.7000000476837158,
+          "extractionResidual": 0.09999990463256836,
+          "analysisIncludingDetection": 0.20000004768371582,
+          "adaptation": 0,
+          "adaptivePipeline": 0.20000004768371582,
+          "detectionStandalone": 0.09999990463256836,
+          "uiCommit": 1.5
+        },
+        {
+          "fileRead": 0.40000009536743164,
+          "import": 0.5,
+          "extractionResidual": 0.09999990463256836,
+          "analysisIncludingDetection": 0.20000004768371582,
+          "adaptation": 0,
+          "adaptivePipeline": 0.20000004768371582,
+          "detectionStandalone": 0.10000014305114746,
+          "uiCommit": 2.0999999046325684
+        },
+        {
+          "fileRead": 0.5,
+          "import": 0.7999999523162842,
+          "extractionResidual": 0.2999999523162842,
+          "analysisIncludingDetection": 0.2999999523162842,
+          "adaptation": 0,
+          "adaptivePipeline": 0.2999999523162842,
+          "detectionStandalone": 0.20000004768371582,
+          "uiCommit": 1.2999999523162842
+        },
+        {
+          "fileRead": 0.2999999523162842,
+          "import": 0.5,
+          "extractionResidual": 0.20000004768371582,
+          "analysisIncludingDetection": 0.20000004768371582,
+          "adaptation": 0,
+          "adaptivePipeline": 0.20000004768371582,
+          "detectionStandalone": 0,
+          "uiCommit": 2
+        },
+        {
+          "fileRead": 0.5,
+          "import": 0.6000001430511475,
+          "extractionResidual": 0.10000014305114746,
+          "analysisIncludingDetection": 0.2999999523162842,
+          "adaptation": 0,
+          "adaptivePipeline": 0.2999999523162842,
+          "detectionStandalone": 0.09999990463256836,
+          "uiCommit": 1.6000001430511475
+        },
+        {
+          "fileRead": 0.2999999523162842,
+          "import": 0.5,
+          "extractionResidual": 0.20000004768371582,
+          "analysisIncludingDetection": 0.09999990463256836,
+          "adaptation": 0,
+          "adaptivePipeline": 0.09999990463256836,
+          "detectionStandalone": 0.10000014305114746,
+          "uiCommit": 2.0999999046325684
+        },
+        {
+          "fileRead": 0.5,
+          "import": 0.7000000476837158,
+          "extractionResidual": 0.20000004768371582,
+          "analysisIncludingDetection": 0.19999980926513672,
+          "adaptation": 0,
+          "adaptivePipeline": 0.19999980926513672,
+          "detectionStandalone": 0.10000014305114746,
+          "uiCommit": 1.2999999523162842
+        },
+        {
+          "fileRead": 0.2999999523162842,
+          "import": 0.5,
+          "extractionResidual": 0.20000004768371582,
+          "analysisIncludingDetection": 0.10000014305114746,
+          "adaptation": 0,
+          "adaptivePipeline": 0.10000014305114746,
+          "detectionStandalone": 0.09999990463256836,
+          "uiCommit": 2.299999952316284
+        },
+        {
+          "fileRead": 0.39999985694885254,
+          "import": 0.5,
+          "extractionResidual": 0.10000014305114746,
+          "analysisIncludingDetection": 0.09999990463256836,
+          "adaptation": 0,
+          "adaptivePipeline": 0.09999990463256836,
+          "detectionStandalone": 0.20000004768371582,
+          "uiCommit": 1.9000000953674316
+        },
+        {
+          "fileRead": 0.40000009536743164,
+          "import": 0.5,
+          "extractionResidual": 0.09999990463256836,
+          "analysisIncludingDetection": 0.10000014305114746,
+          "adaptation": 0,
+          "adaptivePipeline": 0.10000014305114746,
+          "detectionStandalone": 0.19999980926513672,
+          "uiCommit": 2.200000047683716
+        },
+        {
+          "fileRead": 0.39999985694885254,
+          "import": 0.5999999046325684,
+          "extractionResidual": 0.20000004768371582,
+          "analysisIncludingDetection": 0.20000004768371582,
+          "adaptation": 0,
+          "adaptivePipeline": 0.20000004768371582,
+          "detectionStandalone": 0,
+          "uiCommit": 1.4000000953674316
+        }
+      ],
+      "summary": {
+        "fileRead": {
+          "median": 0.40000009536743164,
+          "p95": 0.5,
+          "iqr": 0.10000014305114746,
+          "min": 0.20000004768371582,
+          "max": 0.6000001430511475
+        },
+        "import": {
+          "median": 0.5999999046325684,
+          "p95": 0.7999999523162842,
+          "iqr": 0.10000014305114746,
+          "min": 0.40000009536743164,
+          "max": 0.8000001907348633
+        },
+        "extractionResidual": {
+          "median": 0.20000004768371582,
+          "p95": 0.2999999523162842,
+          "iqr": 0.09999990463256836,
+          "min": 0.09999990463256836,
+          "max": 0.3000001907348633
+        },
+        "analysisIncludingDetection": {
+          "median": 0.19999980926513672,
+          "p95": 0.2999999523162842,
+          "iqr": 0.10000014305114746,
+          "min": 0,
+          "max": 0.2999999523162842
+        },
+        "adaptation": {
+          "median": 0,
+          "p95": 0,
+          "iqr": 0,
+          "min": 0,
+          "max": 0
+        },
+        "adaptivePipeline": {
+          "median": 0.19999980926513672,
+          "p95": 0.2999999523162842,
+          "iqr": 0.10000014305114746,
+          "min": 0,
+          "max": 0.2999999523162842
+        },
+        "detectionStandalone": {
+          "median": 0.10000002384185791,
+          "p95": 0.20000004768371582,
+          "iqr": 0.09999990463256836,
+          "min": 0,
+          "max": 0.2999999523162842
+        },
+        "uiCommit": {
+          "median": 1.7999999523162842,
+          "p95": 2.299999952316284,
+          "iqr": 0.7999997138977051,
+          "min": 1.2000000476837158,
+          "max": 2.299999952316284
+        }
+      }
+    },
+    {
+      "size": 1000,
+      "format": "docx",
+      "bytes": 34984,
+      "sha256": "fecaa20dc77e89b2b8dea0aeb072a0b3fe25cf137c19abd34876ede9588ea9fc",
+      "words": 1000,
+      "blocks": 13,
+      "warnings": [],
+      "pages": null,
+      "repeats": [
+        {
+          "fileRead": 0.2999999523162842,
+          "import": 37.89999985694885,
+          "extractionResidual": 37.59999990463257,
+          "analysisIncludingDetection": 0.20000004768371582,
+          "adaptation": 0,
+          "adaptivePipeline": 0.20000004768371582,
+          "detectionStandalone": 0.09999990463256836,
+          "uiCommit": 34.10000014305115
+        },
+        {
+          "fileRead": 0.3000001907348633,
+          "import": 30.299999952316284,
+          "extractionResidual": 29.99999976158142,
+          "analysisIncludingDetection": 0.20000004768371582,
+          "adaptation": 0,
+          "adaptivePipeline": 0.20000004768371582,
+          "detectionStandalone": 0.10000014305114746,
+          "uiCommit": 32.799999952316284
+        },
+        {
+          "fileRead": 0.39999985694885254,
+          "import": 30.90000009536743,
+          "extractionResidual": 30.50000023841858,
+          "analysisIncludingDetection": 0.20000004768371582,
+          "adaptation": 0,
+          "adaptivePipeline": 0.20000004768371582,
+          "detectionStandalone": 0.19999980926513672,
+          "uiCommit": 33.700000047683716
+        },
+        {
+          "fileRead": 0.40000009536743164,
+          "import": 30.299999952316284,
+          "extractionResidual": 29.899999856948853,
+          "analysisIncludingDetection": 0.20000004768371582,
+          "adaptation": 0,
+          "adaptivePipeline": 0.20000004768371582,
+          "detectionStandalone": 0.19999980926513672,
+          "uiCommit": 37.39999985694885
+        },
+        {
+          "fileRead": 0.3000001907348633,
+          "import": 35.60000014305115,
+          "extractionResidual": 35.299999952316284,
+          "analysisIncludingDetection": 0.39999985694885254,
+          "adaptation": 0,
+          "adaptivePipeline": 0.39999985694885254,
+          "detectionStandalone": 0.10000014305114746,
+          "uiCommit": 35.299999952316284
+        },
+        {
+          "fileRead": 0.5,
+          "import": 29.200000047683716,
+          "extractionResidual": 28.700000047683716,
+          "analysisIncludingDetection": 0.20000004768371582,
+          "adaptation": 0,
+          "adaptivePipeline": 0.20000004768371582,
+          "detectionStandalone": 0.09999990463256836,
+          "uiCommit": 32.59999990463257
+        },
+        {
+          "fileRead": 0.2999999523162842,
+          "import": 31.700000047683716,
+          "extractionResidual": 31.40000009536743,
+          "analysisIncludingDetection": 0.20000004768371582,
+          "adaptation": 0,
+          "adaptivePipeline": 0.20000004768371582,
+          "detectionStandalone": 0.09999990463256836,
+          "uiCommit": 34.200000047683716
+        },
+        {
+          "fileRead": 0.40000009536743164,
+          "import": 35.299999952316284,
+          "extractionResidual": 34.89999985694885,
+          "analysisIncludingDetection": 0.09999990463256836,
+          "adaptation": 0,
+          "adaptivePipeline": 0.09999990463256836,
+          "detectionStandalone": 0.20000004768371582,
+          "uiCommit": 32.5
+        },
+        {
+          "fileRead": 0.2999999523162842,
+          "import": 29.700000047683716,
+          "extractionResidual": 29.40000009536743,
+          "analysisIncludingDetection": 0.2999999523162842,
+          "adaptation": 0,
+          "adaptivePipeline": 0.2999999523162842,
+          "detectionStandalone": 0.10000014305114746,
+          "uiCommit": 34.10000014305115
+        },
+        {
+          "fileRead": 0.3000001907348633,
+          "import": 32.5,
+          "extractionResidual": 32.19999980926514,
+          "analysisIncludingDetection": 0.20000004768371582,
+          "adaptation": 0,
+          "adaptivePipeline": 0.20000004768371582,
+          "detectionStandalone": 0.20000004768371582,
+          "uiCommit": 33.200000047683716
+        },
+        {
+          "fileRead": 0.3000001907348633,
+          "import": 29.5,
+          "extractionResidual": 29.199999809265137,
+          "analysisIncludingDetection": 0.10000014305114746,
+          "adaptation": 0,
+          "adaptivePipeline": 0.10000014305114746,
+          "detectionStandalone": 0.09999990463256836,
+          "uiCommit": 30.90000009536743
+        },
+        {
+          "fileRead": 0.2999999523162842,
+          "import": 29.100000143051147,
+          "extractionResidual": 28.800000190734863,
+          "analysisIncludingDetection": 0.5999999046325684,
+          "adaptation": 0,
+          "adaptivePipeline": 0.5999999046325684,
+          "detectionStandalone": 0.09999990463256836,
+          "uiCommit": 32.299999952316284
+        },
+        {
+          "fileRead": 0.20000004768371582,
+          "import": 31,
+          "extractionResidual": 30.799999952316284,
+          "analysisIncludingDetection": 0.10000014305114746,
+          "adaptation": 0,
+          "adaptivePipeline": 0.10000014305114746,
+          "detectionStandalone": 0.19999980926513672,
+          "uiCommit": 31
+        },
+        {
+          "fileRead": 0.20000004768371582,
+          "import": 37.299999952316284,
+          "extractionResidual": 37.09999990463257,
+          "analysisIncludingDetection": 0.2999999523162842,
+          "adaptation": 0,
+          "adaptivePipeline": 0.2999999523162842,
+          "detectionStandalone": 0.10000014305114746,
+          "uiCommit": 36.700000047683716
+        },
+        {
+          "fileRead": 0.2999999523162842,
+          "import": 32.700000047683716,
+          "extractionResidual": 32.40000009536743,
+          "analysisIncludingDetection": 0.20000004768371582,
+          "adaptation": 0,
+          "adaptivePipeline": 0.20000004768371582,
+          "detectionStandalone": 0.09999990463256836,
+          "uiCommit": 32.19999980926514
+        },
+        {
+          "fileRead": 0.40000009536743164,
+          "import": 31,
+          "extractionResidual": 30.59999990463257,
+          "analysisIncludingDetection": 0.10000014305114746,
+          "adaptation": 0.09999990463256836,
+          "adaptivePipeline": 0.20000004768371582,
+          "detectionStandalone": 0.10000014305114746,
+          "uiCommit": 34.299999952316284
+        },
+        {
+          "fileRead": 0.2999999523162842,
+          "import": 28.799999952316284,
+          "extractionResidual": 28.5,
+          "analysisIncludingDetection": 0.09999990463256836,
+          "adaptation": 0,
+          "adaptivePipeline": 0.09999990463256836,
+          "detectionStandalone": 0.20000004768371582,
+          "uiCommit": 33.19999980926514
+        },
+        {
+          "fileRead": 0.20000004768371582,
+          "import": 32.299999952316284,
+          "extractionResidual": 32.09999990463257,
+          "analysisIncludingDetection": 0.20000004768371582,
+          "adaptation": 0,
+          "adaptivePipeline": 0.20000004768371582,
+          "detectionStandalone": 0.09999990463256836,
+          "uiCommit": 31.5
+        },
+        {
+          "fileRead": 0.2999999523162842,
+          "import": 28.700000047683716,
+          "extractionResidual": 28.40000009536743,
+          "analysisIncludingDetection": 0.20000004768371582,
+          "adaptation": 0,
+          "adaptivePipeline": 0.20000004768371582,
+          "detectionStandalone": 0.09999990463256836,
+          "uiCommit": 34.200000047683716
+        },
+        {
+          "fileRead": 0.2999999523162842,
+          "import": 32.5,
+          "extractionResidual": 32.200000047683716,
+          "analysisIncludingDetection": 0.20000004768371582,
+          "adaptation": 0,
+          "adaptivePipeline": 0.20000004768371582,
+          "detectionStandalone": 0.10000014305114746,
+          "uiCommit": 32.90000009536743
+        },
+        {
+          "fileRead": 0.20000004768371582,
+          "import": 29.59999990463257,
+          "extractionResidual": 29.399999856948853,
+          "analysisIncludingDetection": 0.20000004768371582,
+          "adaptation": 0,
+          "adaptivePipeline": 0.20000004768371582,
+          "detectionStandalone": 0.10000014305114746,
+          "uiCommit": 32.39999985694885
+        },
+        {
+          "fileRead": 0.39999985694885254,
+          "import": 29.09999990463257,
+          "extractionResidual": 28.700000047683716,
+          "analysisIncludingDetection": 0.20000004768371582,
+          "adaptation": 0,
+          "adaptivePipeline": 0.20000004768371582,
+          "detectionStandalone": 0,
+          "uiCommit": 34.5
+        },
+        {
+          "fileRead": 0.2999999523162842,
+          "import": 30.799999952316284,
+          "extractionResidual": 30.5,
+          "analysisIncludingDetection": 0.20000004768371582,
+          "adaptation": 0,
+          "adaptivePipeline": 0.20000004768371582,
+          "detectionStandalone": 0.10000014305114746,
+          "uiCommit": 31.799999952316284
+        },
+        {
+          "fileRead": 0.2999999523162842,
+          "import": 30,
+          "extractionResidual": 29.700000047683716,
+          "analysisIncludingDetection": 0.3000001907348633,
+          "adaptation": 0,
+          "adaptivePipeline": 0.3000001907348633,
+          "detectionStandalone": 0.19999980926513672,
+          "uiCommit": 34.10000014305115
+        },
+        {
+          "fileRead": 0.2999999523162842,
+          "import": 32.299999952316284,
+          "extractionResidual": 32,
+          "analysisIncludingDetection": 0.09999990463256836,
+          "adaptation": 0,
+          "adaptivePipeline": 0.09999990463256836,
+          "detectionStandalone": 0.3000001907348633,
+          "uiCommit": 31.300000190734863
+        },
+        {
+          "fileRead": 0.39999985694885254,
+          "import": 28.799999952316284,
+          "extractionResidual": 28.40000009536743,
+          "analysisIncludingDetection": 0.20000004768371582,
+          "adaptation": 0,
+          "adaptivePipeline": 0.20000004768371582,
+          "detectionStandalone": 0,
+          "uiCommit": 32.19999980926514
+        },
+        {
+          "fileRead": 0.20000004768371582,
+          "import": 28.600000143051147,
+          "extractionResidual": 28.40000009536743,
+          "analysisIncludingDetection": 0.2999999523162842,
+          "adaptation": 0,
+          "adaptivePipeline": 0.2999999523162842,
+          "detectionStandalone": 0.2999999523162842,
+          "uiCommit": 31.899999856948853
+        },
+        {
+          "fileRead": 0.2999999523162842,
+          "import": 29.90000009536743,
+          "extractionResidual": 29.600000143051147,
+          "analysisIncludingDetection": 0.20000004768371582,
+          "adaptation": 0,
+          "adaptivePipeline": 0.20000004768371582,
+          "detectionStandalone": 0.2999999523162842,
+          "uiCommit": 37.80000019073486
+        },
+        {
+          "fileRead": 0.3000001907348633,
+          "import": 33,
+          "extractionResidual": 32.69999980926514,
+          "analysisIncludingDetection": 0.19999980926513672,
+          "adaptation": 0,
+          "adaptivePipeline": 0.19999980926513672,
+          "detectionStandalone": 0.20000004768371582,
+          "uiCommit": 33
+        },
+        {
+          "fileRead": 0.39999985694885254,
+          "import": 32.299999952316284,
+          "extractionResidual": 31.90000009536743,
+          "analysisIncludingDetection": 0.20000004768371582,
+          "adaptation": 0,
+          "adaptivePipeline": 0.20000004768371582,
+          "detectionStandalone": 0.09999990463256836,
+          "uiCommit": 32.19999980926514
+        }
+      ],
+      "summary": {
+        "fileRead": {
+          "median": 0.2999999523162842,
+          "p95": 0.40000009536743164,
+          "iqr": 0.09999990463256836,
+          "min": 0.20000004768371582,
+          "max": 0.5
+        },
+        "import": {
+          "median": 30.850000023841858,
+          "p95": 37.299999952316284,
+          "iqr": 3,
+          "min": 28.600000143051147,
+          "max": 37.89999985694885
+        },
+        "extractionResidual": {
+          "median": 30.50000011920929,
+          "p95": 37.09999990463257,
+          "iqr": 3,
+          "min": 28.40000009536743,
+          "max": 37.59999990463257
+        },
+        "analysisIncludingDetection": {
+          "median": 0.20000004768371582,
+          "p95": 0.39999985694885254,
+          "iqr": 0,
+          "min": 0.09999990463256836,
+          "max": 0.5999999046325684
+        },
+        "adaptation": {
+          "median": 0,
+          "p95": 0,
+          "iqr": 0,
+          "min": 0,
+          "max": 0.09999990463256836
+        },
+        "adaptivePipeline": {
+          "median": 0.20000004768371582,
+          "p95": 0.39999985694885254,
+          "iqr": 0,
+          "min": 0.09999990463256836,
+          "max": 0.5999999046325684
+        },
+        "detectionStandalone": {
+          "median": 0.10000014305114746,
+          "p95": 0.2999999523162842,
+          "iqr": 0.09999990463256836,
+          "min": 0,
+          "max": 0.3000001907348633
+        },
+        "uiCommit": {
+          "median": 32.950000047683716,
+          "p95": 37.39999985694885,
+          "iqr": 2.000000238418579,
+          "min": 30.90000009536743,
+          "max": 37.80000019073486
+        }
+      }
+    },
+    {
+      "size": 1000,
+      "format": "pdf",
+      "bytes": 9028,
+      "sha256": "2bb715c1ee1f8c7b5e3230ad7ba5e8f65f6cfbd8296d0081ee53cf271e6214db",
+      "words": 1000,
+      "blocks": 13,
+      "warnings": [
+        "PDF reading order can be incorrect for columns, tables and complex layouts. Check the original document before relying on detected information."
+      ],
+      "pages": 2,
+      "repeats": [
+        {
+          "fileRead": 0.2999999523162842,
+          "import": 76.70000004768372,
+          "extractionResidual": 76.40000009536743,
+          "analysisIncludingDetection": 0.20000004768371582,
+          "adaptation": 0,
+          "adaptivePipeline": 0.20000004768371582,
+          "detectionStandalone": 0.19999980926513672,
+          "uiCommit": 89.39999985694885
+        },
+        {
+          "fileRead": 0.3000001907348633,
+          "import": 85.09999990463257,
+          "extractionResidual": 84.7999997138977,
+          "analysisIncludingDetection": 0.2999999523162842,
+          "adaptation": 0,
+          "adaptivePipeline": 0.2999999523162842,
+          "detectionStandalone": 0.10000014305114746,
+          "uiCommit": 90.30000019073486
+        },
+        {
+          "fileRead": 0.2999999523162842,
+          "import": 86.29999995231628,
+          "extractionResidual": 86,
+          "analysisIncludingDetection": 0.3000001907348633,
+          "adaptation": 0,
+          "adaptivePipeline": 0.3000001907348633,
+          "detectionStandalone": 0.19999980926513672,
+          "uiCommit": 79.09999990463257
+        },
+        {
+          "fileRead": 0.20000004768371582,
+          "import": 76.29999995231628,
+          "extractionResidual": 76.09999990463257,
+          "analysisIncludingDetection": 0.20000004768371582,
+          "adaptation": 0,
+          "adaptivePipeline": 0.20000004768371582,
+          "detectionStandalone": 0.20000004768371582,
+          "uiCommit": 75.60000014305115
+        },
+        {
+          "fileRead": 0.2999999523162842,
+          "import": 74.5,
+          "extractionResidual": 74.20000004768372,
+          "analysisIncludingDetection": 0.20000004768371582,
+          "adaptation": 0,
+          "adaptivePipeline": 0.20000004768371582,
+          "detectionStandalone": 0.20000004768371582,
+          "uiCommit": 79.89999985694885
+        },
+        {
+          "fileRead": 0.2999999523162842,
+          "import": 86.90000009536743,
+          "extractionResidual": 86.60000014305115,
+          "analysisIncludingDetection": 0.20000004768371582,
+          "adaptation": 0,
+          "adaptivePipeline": 0.20000004768371582,
+          "detectionStandalone": 0.20000004768371582,
+          "uiCommit": 93.40000009536743
+        },
+        {
+          "fileRead": 0.20000004768371582,
+          "import": 75,
+          "extractionResidual": 74.79999995231628,
+          "analysisIncludingDetection": 0.3000001907348633,
+          "adaptation": 0,
+          "adaptivePipeline": 0.3000001907348633,
+          "detectionStandalone": 0.19999980926513672,
+          "uiCommit": 78.20000004768372
+        },
+        {
+          "fileRead": 0.20000004768371582,
+          "import": 75.40000009536743,
+          "extractionResidual": 75.20000004768372,
+          "analysisIncludingDetection": 0.19999980926513672,
+          "adaptation": 0,
+          "adaptivePipeline": 0.19999980926513672,
+          "detectionStandalone": 0.10000014305114746,
+          "uiCommit": 75.5
+        },
+        {
+          "fileRead": 0.2999999523162842,
+          "import": 76.70000004768372,
+          "extractionResidual": 76.40000009536743,
+          "analysisIncludingDetection": 0.20000004768371582,
+          "adaptation": 0,
+          "adaptivePipeline": 0.20000004768371582,
+          "detectionStandalone": 0.20000004768371582,
+          "uiCommit": 78.40000009536743
+        },
+        {
+          "fileRead": 0.2999999523162842,
+          "import": 74.30000019073486,
+          "extractionResidual": 74.00000023841858,
+          "analysisIncludingDetection": 0.19999980926513672,
+          "adaptation": 0,
+          "adaptivePipeline": 0.19999980926513672,
+          "detectionStandalone": 0.20000004768371582,
+          "uiCommit": 76.5
+        },
+        {
+          "fileRead": 0.2999999523162842,
+          "import": 73.60000014305115,
+          "extractionResidual": 73.30000019073486,
+          "analysisIncludingDetection": 0.19999980926513672,
+          "adaptation": 0,
+          "adaptivePipeline": 0.19999980926513672,
+          "detectionStandalone": 0.20000004768371582,
+          "uiCommit": 78.19999980926514
+        },
+        {
+          "fileRead": 0.2999999523162842,
+          "import": 74.20000004768372,
+          "extractionResidual": 73.90000009536743,
+          "analysisIncludingDetection": 0.2999999523162842,
+          "adaptation": 0,
+          "adaptivePipeline": 0.2999999523162842,
+          "detectionStandalone": 0.10000014305114746,
+          "uiCommit": 78
+        },
+        {
+          "fileRead": 0.10000014305114746,
+          "import": 76.5,
+          "extractionResidual": 76.39999985694885,
+          "analysisIncludingDetection": 0.20000004768371582,
+          "adaptation": 0,
+          "adaptivePipeline": 0.20000004768371582,
+          "detectionStandalone": 0.20000004768371582,
+          "uiCommit": 76.39999985694885
+        },
+        {
+          "fileRead": 0.39999985694885254,
+          "import": 73.20000004768372,
+          "extractionResidual": 72.80000019073486,
+          "analysisIncludingDetection": 0.20000004768371582,
+          "adaptation": 0,
+          "adaptivePipeline": 0.20000004768371582,
+          "detectionStandalone": 0.20000004768371582,
+          "uiCommit": 76.5
+        },
+        {
+          "fileRead": 0.3000001907348633,
+          "import": 75.70000004768372,
+          "extractionResidual": 75.39999985694885,
+          "analysisIncludingDetection": 0.19999980926513672,
+          "adaptation": 0,
+          "adaptivePipeline": 0.19999980926513672,
+          "detectionStandalone": 0.20000004768371582,
+          "uiCommit": 76.40000009536743
+        },
+        {
+          "fileRead": 0.3000001907348633,
+          "import": 74,
+          "extractionResidual": 73.69999980926514,
+          "analysisIncludingDetection": 0.2999999523162842,
+          "adaptation": 0,
+          "adaptivePipeline": 0.2999999523162842,
+          "detectionStandalone": 0.09999990463256836,
+          "uiCommit": 76.5
+        },
+        {
+          "fileRead": 0.2999999523162842,
+          "import": 74.70000004768372,
+          "extractionResidual": 74.40000009536743,
+          "analysisIncludingDetection": 0.20000004768371582,
+          "adaptation": 0,
+          "adaptivePipeline": 0.20000004768371582,
+          "detectionStandalone": 0.20000004768371582,
+          "uiCommit": 76
+        },
+        {
+          "fileRead": 0.2999999523162842,
+          "import": 74.19999980926514,
+          "extractionResidual": 73.89999985694885,
+          "analysisIncludingDetection": 0.20000004768371582,
+          "adaptation": 0,
+          "adaptivePipeline": 0.20000004768371582,
+          "detectionStandalone": 0.20000004768371582,
+          "uiCommit": 78.30000019073486
+        },
+        {
+          "fileRead": 0.2999999523162842,
+          "import": 73.19999980926514,
+          "extractionResidual": 72.89999985694885,
+          "analysisIncludingDetection": 0.20000004768371582,
+          "adaptation": 0,
+          "adaptivePipeline": 0.20000004768371582,
+          "detectionStandalone": 0.20000004768371582,
+          "uiCommit": 76.79999995231628
+        },
+        {
+          "fileRead": 0.2999999523162842,
+          "import": 73.59999990463257,
+          "extractionResidual": 73.29999995231628,
+          "analysisIncludingDetection": 0.20000004768371582,
+          "adaptation": 0,
+          "adaptivePipeline": 0.20000004768371582,
+          "detectionStandalone": 0.20000004768371582,
+          "uiCommit": 74.29999995231628
+        },
+        {
+          "fileRead": 0.20000004768371582,
+          "import": 73.5,
+          "extractionResidual": 73.29999995231628,
+          "analysisIncludingDetection": 0.3000001907348633,
+          "adaptation": 0,
+          "adaptivePipeline": 0.3000001907348633,
+          "detectionStandalone": 0.09999990463256836,
+          "uiCommit": 78.89999985694885
+        },
+        {
+          "fileRead": 0.20000004768371582,
+          "import": 75.09999990463257,
+          "extractionResidual": 74.89999985694885,
+          "analysisIncludingDetection": 0.20000004768371582,
+          "adaptation": 0,
+          "adaptivePipeline": 0.20000004768371582,
+          "detectionStandalone": 0.20000004768371582,
+          "uiCommit": 75.59999990463257
+        },
+        {
+          "fileRead": 0.20000004768371582,
+          "import": 77.5,
+          "extractionResidual": 77.29999995231628,
+          "analysisIncludingDetection": 0.20000004768371582,
+          "adaptation": 0,
+          "adaptivePipeline": 0.20000004768371582,
+          "detectionStandalone": 0.19999980926513672,
+          "uiCommit": 75.69999980926514
+        },
+        {
+          "fileRead": 0.20000004768371582,
+          "import": 73.20000004768372,
+          "extractionResidual": 73,
+          "analysisIncludingDetection": 0.20000004768371582,
+          "adaptation": 0,
+          "adaptivePipeline": 0.20000004768371582,
+          "detectionStandalone": 0.09999990463256836,
+          "uiCommit": 76.40000009536743
+        },
+        {
+          "fileRead": 0.2999999523162842,
+          "import": 76.09999990463257,
+          "extractionResidual": 75.79999995231628,
+          "analysisIncludingDetection": 0.2999999523162842,
+          "adaptation": 0,
+          "adaptivePipeline": 0.2999999523162842,
+          "detectionStandalone": 0.10000014305114746,
+          "uiCommit": 77.90000009536743
+        },
+        {
+          "fileRead": 0.10000014305114746,
+          "import": 77.10000014305115,
+          "extractionResidual": 77,
+          "analysisIncludingDetection": 0.2999999523162842,
+          "adaptation": 0,
+          "adaptivePipeline": 0.2999999523162842,
+          "detectionStandalone": 0.20000004768371582,
+          "uiCommit": 76.70000004768372
+        },
+        {
+          "fileRead": 0.39999985694885254,
+          "import": 76.5,
+          "extractionResidual": 76.10000014305115,
+          "analysisIncludingDetection": 0.20000004768371582,
+          "adaptation": 0,
+          "adaptivePipeline": 0.20000004768371582,
+          "detectionStandalone": 0.19999980926513672,
+          "uiCommit": 77.30000019073486
+        },
+        {
+          "fileRead": 0.19999980926513672,
+          "import": 74.79999995231628,
+          "extractionResidual": 74.60000014305115,
+          "analysisIncludingDetection": 0.2999999523162842,
+          "adaptation": 0,
+          "adaptivePipeline": 0.2999999523162842,
+          "detectionStandalone": 0.20000004768371582,
+          "uiCommit": 75.79999995231628
+        },
+        {
+          "fileRead": 0.3000001907348633,
+          "import": 75,
+          "extractionResidual": 74.69999980926514,
+          "analysisIncludingDetection": 0.2999999523162842,
+          "adaptation": 0,
+          "adaptivePipeline": 0.2999999523162842,
+          "detectionStandalone": 0.20000004768371582,
+          "uiCommit": 75.5
+        },
+        {
+          "fileRead": 0.2999999523162842,
+          "import": 74.29999995231628,
+          "extractionResidual": 74,
+          "analysisIncludingDetection": 0.20000004768371582,
+          "adaptation": 0,
+          "adaptivePipeline": 0.20000004768371582,
+          "detectionStandalone": 0.19999980926513672,
+          "uiCommit": 75.19999980926514
+        }
+      ],
+      "summary": {
+        "fileRead": {
+          "median": 0.2999999523162842,
+          "p95": 0.39999985694885254,
+          "iqr": 0.09999990463256836,
+          "min": 0.10000014305114746,
+          "max": 0.39999985694885254
+        },
+        "import": {
+          "median": 75,
+          "p95": 86.29999995231628,
+          "iqr": 2.3000001907348633,
+          "min": 73.19999980926514,
+          "max": 86.90000009536743
+        },
+        "extractionResidual": {
+          "median": 74.74999988079071,
+          "p95": 86,
+          "iqr": 2.5,
+          "min": 72.80000019073486,
+          "max": 86.60000014305115
+        },
+        "analysisIncludingDetection": {
+          "median": 0.20000004768371582,
+          "p95": 0.3000001907348633,
+          "iqr": 0.09999990463256836,
+          "min": 0.19999980926513672,
+          "max": 0.3000001907348633
+        },
+        "adaptation": {
+          "median": 0,
+          "p95": 0,
+          "iqr": 0,
+          "min": 0,
+          "max": 0
+        },
+        "adaptivePipeline": {
+          "median": 0.20000004768371582,
+          "p95": 0.3000001907348633,
+          "iqr": 0.09999990463256836,
+          "min": 0.19999980926513672,
+          "max": 0.3000001907348633
+        },
+        "detectionStandalone": {
+          "median": 0.20000004768371582,
+          "p95": 0.20000004768371582,
+          "iqr": 2.384185791015625e-7,
+          "min": 0.09999990463256836,
+          "max": 0.20000004768371582
+        },
+        "uiCommit": {
+          "median": 76.60000002384186,
+          "p95": 90.30000019073486,
+          "iqr": 2.500000238418579,
+          "min": 74.29999995231628,
+          "max": 93.40000009536743
+        }
+      }
+    },
+    {
+      "size": 5000,
+      "format": "txt",
+      "bytes": 29748,
+      "sha256": "275e64122a0614bef7ea60c7dea6be218193ddab652c2dda5bd065d5c79d1349",
+      "words": 5000,
+      "blocks": 63,
+      "warnings": [],
+      "pages": null,
+      "repeats": [
+        {
+          "fileRead": 1.4000000953674316,
+          "import": 2.1000001430511475,
+          "extractionResidual": 0.7000000476837158,
+          "analysisIncludingDetection": 1,
+          "adaptation": 0,
+          "adaptivePipeline": 1,
+          "detectionStandalone": 0.7000000476837158,
+          "uiCommit": 5.400000095367432
+        },
+        {
+          "fileRead": 1.5,
+          "import": 2,
+          "extractionResidual": 0.5,
+          "analysisIncludingDetection": 0.7000000476837158,
+          "adaptation": 0,
+          "adaptivePipeline": 0.7000000476837158,
+          "detectionStandalone": 0.5,
+          "uiCommit": 4.400000095367432
+        },
+        {
+          "fileRead": 1.4000000953674316,
+          "import": 2,
+          "extractionResidual": 0.5999999046325684,
+          "analysisIncludingDetection": 0.5999999046325684,
+          "adaptation": 0,
+          "adaptivePipeline": 0.5999999046325684,
+          "detectionStandalone": 0.5,
+          "uiCommit": 4.799999952316284
+        },
+        {
+          "fileRead": 2.200000047683716,
+          "import": 2.9000000953674316,
+          "extractionResidual": 0.7000000476837158,
+          "analysisIncludingDetection": 0.7999999523162842,
+          "adaptation": 0,
+          "adaptivePipeline": 0.7999999523162842,
+          "detectionStandalone": 0.5999999046325684,
+          "uiCommit": 5.8999998569488525
+        },
+        {
+          "fileRead": 1.6999998092651367,
+          "import": 2.3999998569488525,
+          "extractionResidual": 0.7000000476837158,
+          "analysisIncludingDetection": 0.7999999523162842,
+          "adaptation": 0,
+          "adaptivePipeline": 0.7999999523162842,
+          "detectionStandalone": 0.5,
+          "uiCommit": 5.900000095367432
+        },
+        {
+          "fileRead": 1.2000000476837158,
+          "import": 1.7999999523162842,
+          "extractionResidual": 0.5999999046325684,
+          "analysisIncludingDetection": 1.1000001430511475,
+          "adaptation": 0,
+          "adaptivePipeline": 1.1000001430511475,
+          "detectionStandalone": 0.8999998569488525,
+          "uiCommit": 5.200000047683716
+        },
+        {
+          "fileRead": 1.3999998569488525,
+          "import": 2.0999999046325684,
+          "extractionResidual": 0.7000000476837158,
+          "analysisIncludingDetection": 0.9000000953674316,
+          "adaptation": 0,
+          "adaptivePipeline": 0.9000000953674316,
+          "detectionStandalone": 0.7999999523162842,
+          "uiCommit": 4.900000095367432
+        },
+        {
+          "fileRead": 1.2999999523162842,
+          "import": 1.9000000953674316,
+          "extractionResidual": 0.6000001430511475,
+          "analysisIncludingDetection": 0.6999998092651367,
+          "adaptation": 0,
+          "adaptivePipeline": 0.6999998092651367,
+          "detectionStandalone": 0.5,
+          "uiCommit": 5.099999904632568
+        },
+        {
+          "fileRead": 1.2000000476837158,
+          "import": 1.7999999523162842,
+          "extractionResidual": 0.5999999046325684,
+          "analysisIncludingDetection": 0.5999999046325684,
+          "adaptation": 0,
+          "adaptivePipeline": 0.5999999046325684,
+          "detectionStandalone": 0.5,
+          "uiCommit": 5.3999998569488525
+        },
+        {
+          "fileRead": 1.4000000953674316,
+          "import": 2.200000047683716,
+          "extractionResidual": 0.7999999523162842,
+          "analysisIncludingDetection": 0.9000000953674316,
+          "adaptation": 0,
+          "adaptivePipeline": 0.9000000953674316,
+          "detectionStandalone": 0.5,
+          "uiCommit": 5.200000047683716
+        },
+        {
+          "fileRead": 1.2000000476837158,
+          "import": 1.8000001907348633,
+          "extractionResidual": 0.6000001430511475,
+          "analysisIncludingDetection": 0.5999999046325684,
+          "adaptation": 0,
+          "adaptivePipeline": 0.5999999046325684,
+          "detectionStandalone": 0.5,
+          "uiCommit": 5.200000047683716
+        },
+        {
+          "fileRead": 1.1000001430511475,
+          "import": 2,
+          "extractionResidual": 0.8999998569488525,
+          "analysisIncludingDetection": 0.7999999523162842,
+          "adaptation": 0,
+          "adaptivePipeline": 0.7999999523162842,
+          "detectionStandalone": 0.6000001430511475,
+          "uiCommit": 4.799999952316284
+        },
+        {
+          "fileRead": 1.2000000476837158,
+          "import": 1.7999999523162842,
+          "extractionResidual": 0.5999999046325684,
+          "analysisIncludingDetection": 0.5999999046325684,
+          "adaptation": 0,
+          "adaptivePipeline": 0.5999999046325684,
+          "detectionStandalone": 0.5,
+          "uiCommit": 4.400000095367432
+        },
+        {
+          "fileRead": 1.5999999046325684,
+          "import": 2.200000047683716,
+          "extractionResidual": 0.6000001430511475,
+          "analysisIncludingDetection": 0.6999998092651367,
+          "adaptation": 0,
+          "adaptivePipeline": 0.6999998092651367,
+          "detectionStandalone": 0.5,
+          "uiCommit": 5.799999952316284
+        },
+        {
+          "fileRead": 1.2999999523162842,
+          "import": 1.8999998569488525,
+          "extractionResidual": 0.5999999046325684,
+          "analysisIncludingDetection": 0.6000001430511475,
+          "adaptation": 0,
+          "adaptivePipeline": 0.6000001430511475,
+          "detectionStandalone": 0.5,
+          "uiCommit": 4.599999904632568
+        },
+        {
+          "fileRead": 1.3000001907348633,
+          "import": 1.9000000953674316,
+          "extractionResidual": 0.5999999046325684,
+          "analysisIncludingDetection": 0.7000000476837158,
+          "adaptation": 0,
+          "adaptivePipeline": 0.7000000476837158,
+          "detectionStandalone": 0.39999985694885254,
+          "uiCommit": 4.900000095367432
+        },
+        {
+          "fileRead": 1.3999998569488525,
+          "import": 2.0999999046325684,
+          "extractionResidual": 0.7000000476837158,
+          "analysisIncludingDetection": 0.7000000476837158,
+          "adaptation": 0,
+          "adaptivePipeline": 0.7000000476837158,
+          "detectionStandalone": 0.7999999523162842,
+          "uiCommit": 4.799999952316284
+        },
+        {
+          "fileRead": 1.2000000476837158,
+          "import": 2,
+          "extractionResidual": 0.7999999523162842,
+          "analysisIncludingDetection": 0.5,
+          "adaptation": 0,
+          "adaptivePipeline": 0.5,
+          "detectionStandalone": 0.7999999523162842,
+          "uiCommit": 4.700000047683716
+        },
+        {
+          "fileRead": 1,
+          "import": 1.7000000476837158,
+          "extractionResidual": 0.7000000476837158,
+          "analysisIncludingDetection": 0.5,
+          "adaptation": 0,
+          "adaptivePipeline": 0.5,
+          "detectionStandalone": 0.5,
+          "uiCommit": 4.8999998569488525
+        },
+        {
+          "fileRead": 1.2000000476837158,
+          "import": 1.8999998569488525,
+          "extractionResidual": 0.6999998092651367,
+          "analysisIncludingDetection": 0.5,
+          "adaptation": 0,
+          "adaptivePipeline": 0.5,
+          "detectionStandalone": 0.6000001430511475,
+          "uiCommit": 4.3999998569488525
+        },
+        {
+          "fileRead": 1.1000001430511475,
+          "import": 1.7999999523162842,
+          "extractionResidual": 0.6999998092651367,
+          "analysisIncludingDetection": 0.6000001430511475,
+          "adaptation": 0,
+          "adaptivePipeline": 0.6000001430511475,
+          "detectionStandalone": 0.5,
+          "uiCommit": 4.700000047683716
+        },
+        {
+          "fileRead": 1.4000000953674316,
+          "import": 2.200000047683716,
+          "extractionResidual": 0.7999999523162842,
+          "analysisIncludingDetection": 0.7999999523162842,
+          "adaptation": 0,
+          "adaptivePipeline": 0.7999999523162842,
+          "detectionStandalone": 0.5999999046325684,
+          "uiCommit": 5.099999904632568
+        },
+        {
+          "fileRead": 1.5999999046325684,
+          "import": 2.200000047683716,
+          "extractionResidual": 0.6000001430511475,
+          "analysisIncludingDetection": 0.5,
+          "adaptation": 0,
+          "adaptivePipeline": 0.5,
+          "detectionStandalone": 0.5999999046325684,
+          "uiCommit": 5.799999952316284
+        },
+        {
+          "fileRead": 1.2000000476837158,
+          "import": 1.9000000953674316,
+          "extractionResidual": 0.7000000476837158,
+          "analysisIncludingDetection": 0.5999999046325684,
+          "adaptation": 0,
+          "adaptivePipeline": 0.5999999046325684,
+          "detectionStandalone": 1,
+          "uiCommit": 5.800000190734863
+        },
+        {
+          "fileRead": 1.3999998569488525,
+          "import": 2,
+          "extractionResidual": 0.6000001430511475,
+          "analysisIncludingDetection": 0.5999999046325684,
+          "adaptation": 0,
+          "adaptivePipeline": 0.5999999046325684,
+          "detectionStandalone": 0.5,
+          "uiCommit": 5
+        },
+        {
+          "fileRead": 1.0999999046325684,
+          "import": 1.7000000476837158,
+          "extractionResidual": 0.6000001430511475,
+          "analysisIncludingDetection": 0.5999999046325684,
+          "adaptation": 0,
+          "adaptivePipeline": 0.5999999046325684,
+          "detectionStandalone": 0.5,
+          "uiCommit": 4.299999952316284
+        },
+        {
+          "fileRead": 1.0999999046325684,
+          "import": 1.6999998092651367,
+          "extractionResidual": 0.5999999046325684,
+          "analysisIncludingDetection": 0.5,
+          "adaptation": 0.10000014305114746,
+          "adaptivePipeline": 0.6000001430511475,
+          "detectionStandalone": 0.5,
+          "uiCommit": 6
+        },
+        {
+          "fileRead": 1.5,
+          "import": 2.0999999046325684,
+          "extractionResidual": 0.5999999046325684,
+          "analysisIncludingDetection": 0.6000001430511475,
+          "adaptation": 0,
+          "adaptivePipeline": 0.6000001430511475,
+          "detectionStandalone": 0.5,
+          "uiCommit": 5.1000001430511475
+        },
+        {
+          "fileRead": 1.1999998092651367,
+          "import": 1.7999999523162842,
+          "extractionResidual": 0.6000001430511475,
+          "analysisIncludingDetection": 0.5999999046325684,
+          "adaptation": 0,
+          "adaptivePipeline": 0.5999999046325684,
+          "detectionStandalone": 0.5,
+          "uiCommit": 5.800000190734863
+        },
+        {
+          "fileRead": 1.2999999523162842,
+          "import": 2,
+          "extractionResidual": 0.7000000476837158,
+          "analysisIncludingDetection": 0.6000001430511475,
+          "adaptation": 0,
+          "adaptivePipeline": 0.6000001430511475,
+          "detectionStandalone": 0.39999985694885254,
+          "uiCommit": 4
+        }
+      ],
+      "summary": {
+        "fileRead": {
+          "median": 1.2999999523162842,
+          "p95": 1.6999998092651367,
+          "iqr": 0.20000004768371582,
+          "min": 1,
+          "max": 2.200000047683716
+        },
+        "import": {
+          "median": 2,
+          "p95": 2.3999998569488525,
+          "iqr": 0.2999999523162842,
+          "min": 1.6999998092651367,
+          "max": 2.9000000953674316
+        },
+        "extractionResidual": {
+          "median": 0.6000001430511475,
+          "p95": 0.7999999523162842,
+          "iqr": 0.10000014305114746,
+          "min": 0.5,
+          "max": 0.8999998569488525
+        },
+        "analysisIncludingDetection": {
+          "median": 0.6000001430511475,
+          "p95": 1,
+          "iqr": 0.20000004768371582,
+          "min": 0.5,
+          "max": 1.1000001430511475
+        },
+        "adaptation": {
+          "median": 0,
+          "p95": 0,
+          "iqr": 0,
+          "min": 0,
+          "max": 0.10000014305114746
+        },
+        "adaptivePipeline": {
+          "median": 0.6000001430511475,
+          "p95": 1,
+          "iqr": 0.20000004768371582,
+          "min": 0.5,
+          "max": 1.1000001430511475
+        },
+        "detectionStandalone": {
+          "median": 0.5,
+          "p95": 0.8999998569488525,
+          "iqr": 0.10000014305114746,
+          "min": 0.39999985694885254,
+          "max": 1
+        },
+        "uiCommit": {
+          "median": 5.049999952316284,
+          "p95": 5.900000095367432,
+          "iqr": 0.7000000476837158,
+          "min": 4,
+          "max": 6
+        }
+      }
+    },
+    {
+      "size": 5000,
+      "format": "docx",
+      "bytes": 35149,
+      "sha256": "9d062cc0bad05878d2449ae78ed9ef3f442fd9a73cb0ec90c3e555867b2b1e25",
+      "words": 5000,
+      "blocks": 63,
+      "warnings": [],
+      "pages": null,
+      "repeats": [
+        {
+          "fileRead": 1.2000000476837158,
+          "import": 30.90000009536743,
+          "extractionResidual": 29.700000047683716,
+          "analysisIncludingDetection": 0.5,
+          "adaptation": 0,
+          "adaptivePipeline": 0.5,
+          "detectionStandalone": 0.5,
+          "uiCommit": 34.60000014305115
+        },
+        {
+          "fileRead": 0.40000009536743164,
+          "import": 30.5,
+          "extractionResidual": 30.09999990463257,
+          "analysisIncludingDetection": 0.5999999046325684,
+          "adaptation": 0,
+          "adaptivePipeline": 0.5999999046325684,
+          "detectionStandalone": 0.5,
+          "uiCommit": 38.60000014305115
+        },
+        {
+          "fileRead": 0.39999985694885254,
+          "import": 32,
+          "extractionResidual": 31.600000143051147,
+          "analysisIncludingDetection": 1.1000001430511475,
+          "adaptation": 0,
+          "adaptivePipeline": 1.1000001430511475,
+          "detectionStandalone": 0.8999998569488525,
+          "uiCommit": 37.5
+        },
+        {
+          "fileRead": 0.40000009536743164,
+          "import": 34,
+          "extractionResidual": 33.59999990463257,
+          "analysisIncludingDetection": 0.5999999046325684,
+          "adaptation": 0,
+          "adaptivePipeline": 0.5999999046325684,
+          "detectionStandalone": 0.5,
+          "uiCommit": 33.80000019073486
+        },
+        {
+          "fileRead": 0.2999999523162842,
+          "import": 34.799999952316284,
+          "extractionResidual": 34.5,
+          "analysisIncludingDetection": 0.7000000476837158,
+          "adaptation": 0,
+          "adaptivePipeline": 0.7000000476837158,
+          "detectionStandalone": 0.9000000953674316,
+          "uiCommit": 33.09999990463257
+        },
+        {
+          "fileRead": 0.20000004768371582,
+          "import": 29.90000009536743,
+          "extractionResidual": 29.700000047683716,
+          "analysisIncludingDetection": 0.5,
+          "adaptation": 0,
+          "adaptivePipeline": 0.5,
+          "detectionStandalone": 0.5,
+          "uiCommit": 35
+        },
+        {
+          "fileRead": 0.20000004768371582,
+          "import": 33.700000047683716,
+          "extractionResidual": 33.5,
+          "analysisIncludingDetection": 0.7999999523162842,
+          "adaptation": 0,
+          "adaptivePipeline": 0.7999999523162842,
+          "detectionStandalone": 0.5,
+          "uiCommit": 32.5
+        },
+        {
+          "fileRead": 0.2999999523162842,
+          "import": 29.90000009536743,
+          "extractionResidual": 29.600000143051147,
+          "analysisIncludingDetection": 0.5,
+          "adaptation": 0,
+          "adaptivePipeline": 0.5,
+          "detectionStandalone": 0.5,
+          "uiCommit": 32.700000047683716
+        },
+        {
+          "fileRead": 0.2999999523162842,
+          "import": 28.899999856948853,
+          "extractionResidual": 28.59999990463257,
+          "analysisIncludingDetection": 0.6000001430511475,
+          "adaptation": 0,
+          "adaptivePipeline": 0.6000001430511475,
+          "detectionStandalone": 0.5999999046325684,
+          "uiCommit": 36.89999985694885
+        },
+        {
+          "fileRead": 0.2999999523162842,
+          "import": 31.90000009536743,
+          "extractionResidual": 31.600000143051147,
+          "analysisIncludingDetection": 0.5,
+          "adaptation": 0,
+          "adaptivePipeline": 0.5,
+          "detectionStandalone": 0.5,
+          "uiCommit": 33.30000019073486
+        },
+        {
+          "fileRead": 0.2999999523162842,
+          "import": 31.899999856948853,
+          "extractionResidual": 31.59999990463257,
+          "analysisIncludingDetection": 1.1000001430511475,
+          "adaptation": 0,
+          "adaptivePipeline": 1.1000001430511475,
+          "detectionStandalone": 1,
+          "uiCommit": 31.699999809265137
+        },
+        {
+          "fileRead": 0.5999999046325684,
+          "import": 30.5,
+          "extractionResidual": 29.90000009536743,
+          "analysisIncludingDetection": 0.5999999046325684,
+          "adaptation": 0,
+          "adaptivePipeline": 0.5999999046325684,
+          "detectionStandalone": 0.40000009536743164,
+          "uiCommit": 34.30000019073486
+        },
+        {
+          "fileRead": 0.3000001907348633,
+          "import": 31.59999990463257,
+          "extractionResidual": 31.299999713897705,
+          "analysisIncludingDetection": 0.6000001430511475,
+          "adaptation": 0,
+          "adaptivePipeline": 0.6000001430511475,
+          "detectionStandalone": 0.5,
+          "uiCommit": 32
+        },
+        {
+          "fileRead": 0.3000001907348633,
+          "import": 30.5,
+          "extractionResidual": 30.199999809265137,
+          "analysisIncludingDetection": 0.6000001430511475,
+          "adaptation": 0,
+          "adaptivePipeline": 0.6000001430511475,
+          "detectionStandalone": 0.5999999046325684,
+          "uiCommit": 37.200000047683716
+        },
+        {
+          "fileRead": 0.19999980926513672,
+          "import": 30.59999990463257,
+          "extractionResidual": 30.40000009536743,
+          "analysisIncludingDetection": 0.5,
+          "adaptation": 0,
+          "adaptivePipeline": 0.5,
+          "detectionStandalone": 0.5,
+          "uiCommit": 32.5
+        },
+        {
+          "fileRead": 0.2999999523162842,
+          "import": 29.199999809265137,
+          "extractionResidual": 28.899999856948853,
+          "analysisIncludingDetection": 1.3000001907348633,
+          "adaptation": 0,
+          "adaptivePipeline": 1.3000001907348633,
+          "detectionStandalone": 0.39999985694885254,
+          "uiCommit": 32.09999990463257
+        },
+        {
+          "fileRead": 0.20000004768371582,
+          "import": 30.09999990463257,
+          "extractionResidual": 29.899999856948853,
+          "analysisIncludingDetection": 0.7000000476837158,
+          "adaptation": 0,
+          "adaptivePipeline": 0.7000000476837158,
+          "detectionStandalone": 0.39999985694885254,
+          "uiCommit": 40
+        },
+        {
+          "fileRead": 0.39999985694885254,
+          "import": 32.799999952316284,
+          "extractionResidual": 32.40000009536743,
+          "analysisIncludingDetection": 0.6000001430511475,
+          "adaptation": 0,
+          "adaptivePipeline": 0.6000001430511475,
+          "detectionStandalone": 0.5,
+          "uiCommit": 33.5
+        },
+        {
+          "fileRead": 0.2999999523162842,
+          "import": 30.5,
+          "extractionResidual": 30.200000047683716,
+          "analysisIncludingDetection": 0.6000001430511475,
+          "adaptation": 0,
+          "adaptivePipeline": 0.6000001430511475,
+          "detectionStandalone": 0.5,
+          "uiCommit": 35.5
+        },
+        {
+          "fileRead": 0.2999999523162842,
+          "import": 35.39999985694885,
+          "extractionResidual": 35.09999990463257,
+          "analysisIncludingDetection": 1,
+          "adaptation": 0,
+          "adaptivePipeline": 1,
+          "detectionStandalone": 1,
+          "uiCommit": 35.200000047683716
+        },
+        {
+          "fileRead": 0.2999999523162842,
+          "import": 40.5,
+          "extractionResidual": 40.200000047683716,
+          "analysisIncludingDetection": 1,
+          "adaptation": 0,
+          "adaptivePipeline": 1,
+          "detectionStandalone": 1,
+          "uiCommit": 33.299999952316284
+        },
+        {
+          "fileRead": 0.2999999523162842,
+          "import": 30.399999856948853,
+          "extractionResidual": 30.09999990463257,
+          "analysisIncludingDetection": 0.7000000476837158,
+          "adaptation": 0,
+          "adaptivePipeline": 0.7000000476837158,
+          "detectionStandalone": 0.5,
+          "uiCommit": 32.10000014305115
+        },
+        {
+          "fileRead": 0.2999999523162842,
+          "import": 30.899999856948853,
+          "extractionResidual": 30.59999990463257,
+          "analysisIncludingDetection": 1,
+          "adaptation": 0,
+          "adaptivePipeline": 1,
+          "detectionStandalone": 0.5,
+          "uiCommit": 35.700000047683716
+        },
+        {
+          "fileRead": 0.2999999523162842,
+          "import": 33.5,
+          "extractionResidual": 33.200000047683716,
+          "analysisIncludingDetection": 0.5999999046325684,
+          "adaptation": 0,
+          "adaptivePipeline": 0.5999999046325684,
+          "detectionStandalone": 0.5,
+          "uiCommit": 34.200000047683716
+        },
+        {
+          "fileRead": 0.39999985694885254,
+          "import": 30.700000047683716,
+          "extractionResidual": 30.300000190734863,
+          "analysisIncludingDetection": 0.5999999046325684,
+          "adaptation": 0,
+          "adaptivePipeline": 0.5999999046325684,
+          "detectionStandalone": 0.40000009536743164,
+          "uiCommit": 34
+        },
+        {
+          "fileRead": 0.2999999523162842,
+          "import": 29.699999809265137,
+          "extractionResidual": 29.399999856948853,
+          "analysisIncludingDetection": 1,
+          "adaptation": 0,
+          "adaptivePipeline": 1,
+          "detectionStandalone": 0.7000000476837158,
+          "uiCommit": 33.59999990463257
+        },
+        {
+          "fileRead": 0.2999999523162842,
+          "import": 32.59999990463257,
+          "extractionResidual": 32.299999952316284,
+          "analysisIncludingDetection": 0.6000001430511475,
+          "adaptation": 0,
+          "adaptivePipeline": 0.6000001430511475,
+          "detectionStandalone": 0.5,
+          "uiCommit": 32.5
+        },
+        {
+          "fileRead": 0.19999980926513672,
+          "import": 29.40000009536743,
+          "extractionResidual": 29.200000286102295,
+          "analysisIncludingDetection": 0.7000000476837158,
+          "adaptation": 0,
+          "adaptivePipeline": 0.7000000476837158,
+          "detectionStandalone": 0.39999985694885254,
+          "uiCommit": 35.799999952316284
+        },
+        {
+          "fileRead": 0.2999999523162842,
+          "import": 31,
+          "extractionResidual": 30.700000047683716,
+          "analysisIncludingDetection": 0.5999999046325684,
+          "adaptation": 0,
+          "adaptivePipeline": 0.5999999046325684,
+          "detectionStandalone": 0.6000001430511475,
+          "uiCommit": 33.299999952316284
+        },
+        {
+          "fileRead": 0.2999999523162842,
+          "import": 33.799999952316284,
+          "extractionResidual": 33.5,
+          "analysisIncludingDetection": 0.5999999046325684,
+          "adaptation": 0,
+          "adaptivePipeline": 0.5999999046325684,
+          "detectionStandalone": 0.5,
+          "uiCommit": 33.59999990463257
+        }
+      ],
+      "summary": {
+        "fileRead": {
+          "median": 0.2999999523162842,
+          "p95": 0.5999999046325684,
+          "iqr": 2.384185791015625e-7,
+          "min": 0.19999980926513672,
+          "max": 1.2000000476837158
+        },
+        "import": {
+          "median": 30.899999976158142,
+          "p95": 35.39999985694885,
+          "iqr": 2.4000000953674316,
+          "min": 28.899999856948853,
+          "max": 40.5
+        },
+        "extractionResidual": {
+          "median": 30.5,
+          "p95": 35.09999990463257,
+          "iqr": 2.500000238418579,
+          "min": 28.59999990463257,
+          "max": 40.200000047683716
+        },
+        "analysisIncludingDetection": {
+          "median": 0.6000001430511475,
+          "p95": 1.1000001430511475,
+          "iqr": 0.20000004768371582,
+          "min": 0.5,
+          "max": 1.3000001907348633
+        },
+        "adaptation": {
+          "median": 0,
+          "p95": 0,
+          "iqr": 0,
+          "min": 0,
+          "max": 0
+        },
+        "adaptivePipeline": {
+          "median": 0.6000001430511475,
+          "p95": 1.1000001430511475,
+          "iqr": 0.20000004768371582,
+          "min": 0.5,
+          "max": 1.3000001907348633
+        },
+        "detectionStandalone": {
+          "median": 0.5,
+          "p95": 1,
+          "iqr": 0.09999990463256836,
+          "min": 0.39999985694885254,
+          "max": 1
+        },
+        "uiCommit": {
+          "median": 33.700000047683716,
+          "p95": 38.60000014305115,
+          "iqr": 2.799999952316284,
+          "min": 31.699999809265137,
+          "max": 40
+        }
+      }
+    },
+    {
+      "size": 5000,
+      "format": "pdf",
+      "bytes": 43652,
+      "sha256": "cd55afa49d5dcaccc55c58a3866fe64593bbed28e403afc379546ae9739b7f2b",
+      "words": 5000,
+      "blocks": 63,
+      "warnings": [
+        "PDF reading order can be incorrect for columns, tables and complex layouts. Check the original document before relying on detected information."
+      ],
+      "pages": 9,
+      "repeats": [
+        {
+          "fileRead": 0.3000001907348633,
+          "import": 95.20000004768372,
+          "extractionResidual": 94.89999985694885,
+          "analysisIncludingDetection": 1,
+          "adaptation": 0,
+          "adaptivePipeline": 1,
+          "detectionStandalone": 0.8999998569488525,
+          "uiCommit": 105.79999995231628
+        },
+        {
+          "fileRead": 0.40000009536743164,
+          "import": 95.10000014305115,
+          "extractionResidual": 94.70000004768372,
+          "analysisIncludingDetection": 0.7000000476837158,
+          "adaptation": 0,
+          "adaptivePipeline": 0.7000000476837158,
+          "detectionStandalone": 0.6999998092651367,
+          "uiCommit": 96.29999995231628
+        },
+        {
+          "fileRead": 0.39999985694885254,
+          "import": 94.89999985694885,
+          "extractionResidual": 94.5,
+          "analysisIncludingDetection": 1.1000001430511475,
+          "adaptation": 0,
+          "adaptivePipeline": 1.1000001430511475,
+          "detectionStandalone": 0.8999998569488525,
+          "uiCommit": 98.70000004768372
+        },
+        {
+          "fileRead": 0.5999999046325684,
+          "import": 97,
+          "extractionResidual": 96.40000009536743,
+          "analysisIncludingDetection": 1,
+          "adaptation": 0,
+          "adaptivePipeline": 1,
+          "detectionStandalone": 0.7999999523162842,
+          "uiCommit": 102.10000014305115
+        },
+        {
+          "fileRead": 0.2999999523162842,
+          "import": 100.90000009536743,
+          "extractionResidual": 100.60000014305115,
+          "analysisIncludingDetection": 0.8999998569488525,
+          "adaptation": 0,
+          "adaptivePipeline": 0.8999998569488525,
+          "detectionStandalone": 0.6000001430511475,
+          "uiCommit": 97.5
+        },
+        {
+          "fileRead": 0.2999999523162842,
+          "import": 95.10000014305115,
+          "extractionResidual": 94.80000019073486,
+          "analysisIncludingDetection": 0.7999999523162842,
+          "adaptation": 0,
+          "adaptivePipeline": 0.7999999523162842,
+          "detectionStandalone": 0.5999999046325684,
+          "uiCommit": 104
+        },
+        {
+          "fileRead": 0.40000009536743164,
+          "import": 98,
+          "extractionResidual": 97.59999990463257,
+          "analysisIncludingDetection": 0.9000000953674316,
+          "adaptation": 0,
+          "adaptivePipeline": 0.9000000953674316,
+          "detectionStandalone": 0.7000000476837158,
+          "uiCommit": 99.70000004768372
+        },
+        {
+          "fileRead": 0.2999999523162842,
+          "import": 105.70000004768372,
+          "extractionResidual": 105.40000009536743,
+          "analysisIncludingDetection": 1.4000000953674316,
+          "adaptation": 0,
+          "adaptivePipeline": 1.4000000953674316,
+          "detectionStandalone": 1.0999999046325684,
+          "uiCommit": 98.5
+        },
+        {
+          "fileRead": 0.40000009536743164,
+          "import": 94.90000009536743,
+          "extractionResidual": 94.5,
+          "analysisIncludingDetection": 1.0999999046325684,
+          "adaptation": 0,
+          "adaptivePipeline": 1.0999999046325684,
+          "detectionStandalone": 0.6000001430511475,
+          "uiCommit": 97.20000004768372
+        },
+        {
+          "fileRead": 0.3000001907348633,
+          "import": 96,
+          "extractionResidual": 95.69999980926514,
+          "analysisIncludingDetection": 0.9000000953674316,
+          "adaptation": 0,
+          "adaptivePipeline": 0.9000000953674316,
+          "detectionStandalone": 0.6999998092651367,
+          "uiCommit": 97.60000014305115
+        },
+        {
+          "fileRead": 0.39999985694885254,
+          "import": 96.19999980926514,
+          "extractionResidual": 95.79999995231628,
+          "analysisIncludingDetection": 1,
+          "adaptation": 0,
+          "adaptivePipeline": 1,
+          "detectionStandalone": 0.9000000953674316,
+          "uiCommit": 96.20000004768372
+        },
+        {
+          "fileRead": 0.2999999523162842,
+          "import": 95.20000004768372,
+          "extractionResidual": 94.90000009536743,
+          "analysisIncludingDetection": 1.5999999046325684,
+          "adaptation": 0,
+          "adaptivePipeline": 1.5999999046325684,
+          "detectionStandalone": 1,
+          "uiCommit": 95.89999985694885
+        },
+        {
+          "fileRead": 0.2999999523162842,
+          "import": 98.20000004768372,
+          "extractionResidual": 97.90000009536743,
+          "analysisIncludingDetection": 2.0999999046325684,
+          "adaptation": 0,
+          "adaptivePipeline": 2.0999999046325684,
+          "detectionStandalone": 1,
+          "uiCommit": 97.89999985694885
+        },
+        {
+          "fileRead": 0.39999985694885254,
+          "import": 94.29999995231628,
+          "extractionResidual": 93.90000009536743,
+          "analysisIncludingDetection": 1.7999999523162842,
+          "adaptation": 0,
+          "adaptivePipeline": 1.7999999523162842,
+          "detectionStandalone": 0.5,
+          "uiCommit": 96.09999990463257
+        },
+        {
+          "fileRead": 0.2999999523162842,
+          "import": 94.59999990463257,
+          "extractionResidual": 94.29999995231628,
+          "analysisIncludingDetection": 1.0999999046325684,
+          "adaptation": 0,
+          "adaptivePipeline": 1.0999999046325684,
+          "detectionStandalone": 0.7000000476837158,
+          "uiCommit": 97.89999985694885
+        },
+        {
+          "fileRead": 0.19999980926513672,
+          "import": 96.5,
+          "extractionResidual": 96.30000019073486,
+          "analysisIncludingDetection": 1,
+          "adaptation": 0,
+          "adaptivePipeline": 1,
+          "detectionStandalone": 1.2999999523162842,
+          "uiCommit": 96.39999985694885
+        },
+        {
+          "fileRead": 0.40000009536743164,
+          "import": 103.60000014305115,
+          "extractionResidual": 103.20000004768372,
+          "analysisIncludingDetection": 1,
+          "adaptation": 0,
+          "adaptivePipeline": 1,
+          "detectionStandalone": 1,
+          "uiCommit": 96.20000004768372
+        },
+        {
+          "fileRead": 0.2999999523162842,
+          "import": 96.09999990463257,
+          "extractionResidual": 95.79999995231628,
+          "analysisIncludingDetection": 1.2000000476837158,
+          "adaptation": 0,
+          "adaptivePipeline": 1.2000000476837158,
+          "detectionStandalone": 1.1000001430511475,
+          "uiCommit": 96.89999985694885
+        },
+        {
+          "fileRead": 0.2999999523162842,
+          "import": 94.5,
+          "extractionResidual": 94.20000004768372,
+          "analysisIncludingDetection": 1.1000001430511475,
+          "adaptation": 0,
+          "adaptivePipeline": 1.1000001430511475,
+          "detectionStandalone": 1.0999999046325684,
+          "uiCommit": 96.89999985694885
+        },
+        {
+          "fileRead": 0.5999999046325684,
+          "import": 94.29999995231628,
+          "extractionResidual": 93.70000004768372,
+          "analysisIncludingDetection": 0.9000000953674316,
+          "adaptation": 0,
+          "adaptivePipeline": 0.9000000953674316,
+          "detectionStandalone": 0.5999999046325684,
+          "uiCommit": 97.80000019073486
+        },
+        {
+          "fileRead": 0.2999999523162842,
+          "import": 96,
+          "extractionResidual": 95.70000004768372,
+          "analysisIncludingDetection": 0.9000000953674316,
+          "adaptation": 0,
+          "adaptivePipeline": 0.9000000953674316,
+          "detectionStandalone": 0.7000000476837158,
+          "uiCommit": 101.10000014305115
+        },
+        {
+          "fileRead": 0.20000004768371582,
+          "import": 97,
+          "extractionResidual": 96.79999995231628,
+          "analysisIncludingDetection": 1.2000000476837158,
+          "adaptation": 0,
+          "adaptivePipeline": 1.2000000476837158,
+          "detectionStandalone": 0.7000000476837158,
+          "uiCommit": 101.19999980926514
+        },
+        {
+          "fileRead": 0.2999999523162842,
+          "import": 93.79999995231628,
+          "extractionResidual": 93.5,
+          "analysisIncludingDetection": 1.5999999046325684,
+          "adaptation": 0,
+          "adaptivePipeline": 1.5999999046325684,
+          "detectionStandalone": 0.6000001430511475,
+          "uiCommit": 100
+        },
+        {
+          "fileRead": 0.2999999523162842,
+          "import": 97.70000004768372,
+          "extractionResidual": 97.40000009536743,
+          "analysisIncludingDetection": 1.0999999046325684,
+          "adaptation": 0,
+          "adaptivePipeline": 1.0999999046325684,
+          "detectionStandalone": 0.5,
+          "uiCommit": 94.59999990463257
+        },
+        {
+          "fileRead": 0.40000009536743164,
+          "import": 93.5,
+          "extractionResidual": 93.09999990463257,
+          "analysisIncludingDetection": 1.4000000953674316,
+          "adaptation": 0,
+          "adaptivePipeline": 1.4000000953674316,
+          "detectionStandalone": 1.2999999523162842,
+          "uiCommit": 95.39999985694885
+        },
+        {
+          "fileRead": 0.39999985694885254,
+          "import": 99.70000004768372,
+          "extractionResidual": 99.30000019073486,
+          "analysisIncludingDetection": 0.7999999523162842,
+          "adaptation": 0,
+          "adaptivePipeline": 0.7999999523162842,
+          "detectionStandalone": 0.7000000476837158,
+          "uiCommit": 95.5
+        },
+        {
+          "fileRead": 0.2999999523162842,
+          "import": 95.10000014305115,
+          "extractionResidual": 94.80000019073486,
+          "analysisIncludingDetection": 1.0999999046325684,
+          "adaptation": 0,
+          "adaptivePipeline": 1.0999999046325684,
+          "detectionStandalone": 0.6000001430511475,
+          "uiCommit": 96.59999990463257
+        },
+        {
+          "fileRead": 0.20000004768371582,
+          "import": 95.20000004768372,
+          "extractionResidual": 95,
+          "analysisIncludingDetection": 1.2000000476837158,
+          "adaptation": 0,
+          "adaptivePipeline": 1.2000000476837158,
+          "detectionStandalone": 1.0999999046325684,
+          "uiCommit": 96.90000009536743
+        },
+        {
+          "fileRead": 0.3000001907348633,
+          "import": 93.5,
+          "extractionResidual": 93.19999980926514,
+          "analysisIncludingDetection": 1.0999999046325684,
+          "adaptation": 0,
+          "adaptivePipeline": 1.0999999046325684,
+          "detectionStandalone": 1,
+          "uiCommit": 95.79999995231628
+        },
+        {
+          "fileRead": 0.5,
+          "import": 95.79999995231628,
+          "extractionResidual": 95.29999995231628,
+          "analysisIncludingDetection": 1,
+          "adaptation": 0,
+          "adaptivePipeline": 1,
+          "detectionStandalone": 1.1000001430511475,
+          "uiCommit": 96
+        }
+      ],
+      "summary": {
+        "fileRead": {
+          "median": 0.30000007152557373,
+          "p95": 0.5999999046325684,
+          "iqr": 0.10000014305114746,
+          "min": 0.19999980926513672,
+          "max": 0.5999999046325684
+        },
+        "import": {
+          "median": 95.5,
+          "p95": 103.60000014305115,
+          "iqr": 2.1000001430511475,
+          "min": 93.5,
+          "max": 105.70000004768372
+        },
+        "extractionResidual": {
+          "median": 95.14999997615814,
+          "p95": 103.20000004768372,
+          "iqr": 2.299999952316284,
+          "min": 93.09999990463257,
+          "max": 105.40000009536743
+        },
+        "analysisIncludingDetection": {
+          "median": 1.0999999046325684,
+          "p95": 1.7999999523162842,
+          "iqr": 0.2999999523162842,
+          "min": 0.7000000476837158,
+          "max": 2.0999999046325684
+        },
+        "adaptation": {
+          "median": 0,
+          "p95": 0,
+          "iqr": 0,
+          "min": 0,
+          "max": 0
+        },
+        "adaptivePipeline": {
+          "median": 1.0999999046325684,
+          "p95": 1.7999999523162842,
+          "iqr": 0.2999999523162842,
+          "min": 0.7000000476837158,
+          "max": 2.0999999046325684
+        },
+        "detectionStandalone": {
+          "median": 0.75,
+          "p95": 1.2999999523162842,
+          "iqr": 0.39999985694885254,
+          "min": 0.5,
+          "max": 1.2999999523162842
+        },
+        "uiCommit": {
+          "median": 97.05000007152557,
+          "p95": 104,
+          "iqr": 2.5,
+          "min": 94.59999990463257,
+          "max": 105.79999995231628
+        }
+      }
+    },
+    {
+      "size": 20000,
+      "format": "txt",
+      "bytes": 118999,
+      "sha256": "7f02081332b370f3e4c1ff5a00a5b4f02aecd6732c6e4b6846b3dcfb41b621f9",
+      "words": 20000,
+      "blocks": 250,
+      "warnings": [],
+      "pages": null,
+      "repeats": [
+        {
+          "fileRead": 4.799999952316284,
+          "import": 7.3999998569488525,
+          "extractionResidual": 2.5999999046325684,
+          "analysisIncludingDetection": 2.5,
+          "adaptation": 0,
+          "adaptivePipeline": 2.5,
+          "detectionStandalone": 1.8000001907348633,
+          "uiCommit": 15.700000047683716
+        },
+        {
+          "fileRead": 4.700000047683716,
+          "import": 7.700000047683716,
+          "extractionResidual": 3,
+          "analysisIncludingDetection": 3.700000047683716,
+          "adaptation": 0,
+          "adaptivePipeline": 3.700000047683716,
+          "detectionStandalone": 1.7999999523162842,
+          "uiCommit": 13.099999904632568
+        },
+        {
+          "fileRead": 5.400000095367432,
+          "import": 8.200000047683716,
+          "extractionResidual": 2.799999952316284,
+          "analysisIncludingDetection": 2.299999952316284,
+          "adaptation": 0,
+          "adaptivePipeline": 2.299999952316284,
+          "detectionStandalone": 1.8999998569488525,
+          "uiCommit": 13
+        },
+        {
+          "fileRead": 5.299999952316284,
+          "import": 9,
+          "extractionResidual": 3.700000047683716,
+          "analysisIncludingDetection": 2.299999952316284,
+          "adaptation": 0,
+          "adaptivePipeline": 2.299999952316284,
+          "detectionStandalone": 1.9000000953674316,
+          "uiCommit": 13.900000095367432
+        },
+        {
+          "fileRead": 4.800000190734863,
+          "import": 7.299999952316284,
+          "extractionResidual": 2.499999761581421,
+          "analysisIncludingDetection": 2.4000000953674316,
+          "adaptation": 0,
+          "adaptivePipeline": 2.4000000953674316,
+          "detectionStandalone": 1.7999999523162842,
+          "uiCommit": 14.5
+        },
+        {
+          "fileRead": 5.700000047683716,
+          "import": 9.299999952316284,
+          "extractionResidual": 3.5999999046325684,
+          "analysisIncludingDetection": 2.9000000953674316,
+          "adaptation": 0,
+          "adaptivePipeline": 2.9000000953674316,
+          "detectionStandalone": 3.0999999046325684,
+          "uiCommit": 15.5
+        },
+        {
+          "fileRead": 4.900000095367432,
+          "import": 7.5,
+          "extractionResidual": 2.5999999046325684,
+          "analysisIncludingDetection": 2.4000000953674316,
+          "adaptation": 0,
+          "adaptivePipeline": 2.4000000953674316,
+          "detectionStandalone": 2,
+          "uiCommit": 15.700000047683716
+        },
+        {
+          "fileRead": 5,
+          "import": 8.200000047683716,
+          "extractionResidual": 3.200000047683716,
+          "analysisIncludingDetection": 2.8999998569488525,
+          "adaptation": 0,
+          "adaptivePipeline": 2.8999998569488525,
+          "detectionStandalone": 1.8000001907348633,
+          "uiCommit": 14.200000047683716
+        },
+        {
+          "fileRead": 5,
+          "import": 7.799999952316284,
+          "extractionResidual": 2.799999952316284,
+          "analysisIncludingDetection": 2.799999952316284,
+          "adaptation": 0,
+          "adaptivePipeline": 2.799999952316284,
+          "detectionStandalone": 1.9000000953674316,
+          "uiCommit": 16
+        },
+        {
+          "fileRead": 4.700000047683716,
+          "import": 8,
+          "extractionResidual": 3.299999952316284,
+          "analysisIncludingDetection": 2.0999999046325684,
+          "adaptation": 0,
+          "adaptivePipeline": 2.0999999046325684,
+          "detectionStandalone": 1.9000000953674316,
+          "uiCommit": 13.5
+        },
+        {
+          "fileRead": 4.699999809265137,
+          "import": 7.599999904632568,
+          "extractionResidual": 2.9000000953674316,
+          "analysisIncludingDetection": 2.5999999046325684,
+          "adaptation": 0,
+          "adaptivePipeline": 2.5999999046325684,
+          "detectionStandalone": 2,
+          "uiCommit": 14.199999809265137
+        },
+        {
+          "fileRead": 6.800000190734863,
+          "import": 10.400000095367432,
+          "extractionResidual": 3.5999999046325684,
+          "analysisIncludingDetection": 4.099999904632568,
+          "adaptation": 0,
+          "adaptivePipeline": 4.099999904632568,
+          "detectionStandalone": 4,
+          "uiCommit": 13.400000095367432
+        },
+        {
+          "fileRead": 5.299999952316284,
+          "import": 7.700000047683716,
+          "extractionResidual": 2.4000000953674316,
+          "analysisIncludingDetection": 2.8999998569488525,
+          "adaptation": 0,
+          "adaptivePipeline": 2.8999998569488525,
+          "detectionStandalone": 1.9000000953674316,
+          "uiCommit": 14
+        },
+        {
+          "fileRead": 4.599999904632568,
+          "import": 7.200000047683716,
+          "extractionResidual": 2.6000001430511475,
+          "analysisIncludingDetection": 2.3999998569488525,
+          "adaptation": 0,
+          "adaptivePipeline": 2.3999998569488525,
+          "detectionStandalone": 1.9000000953674316,
+          "uiCommit": 12.599999904632568
+        },
+        {
+          "fileRead": 5.200000047683716,
+          "import": 7.799999952316284,
+          "extractionResidual": 2.5999999046325684,
+          "analysisIncludingDetection": 2.299999952316284,
+          "adaptation": 0,
+          "adaptivePipeline": 2.299999952316284,
+          "detectionStandalone": 2.6000001430511475,
+          "uiCommit": 13.899999856948853
+        },
+        {
+          "fileRead": 4.700000047683716,
+          "import": 7.200000047683716,
+          "extractionResidual": 2.5,
+          "analysisIncludingDetection": 4.200000047683716,
+          "adaptation": 0,
+          "adaptivePipeline": 4.200000047683716,
+          "detectionStandalone": 2.200000047683716,
+          "uiCommit": 13
+        },
+        {
+          "fileRead": 4.900000095367432,
+          "import": 7.400000095367432,
+          "extractionResidual": 2.5,
+          "analysisIncludingDetection": 3.200000047683716,
+          "adaptation": 0,
+          "adaptivePipeline": 3.200000047683716,
+          "detectionStandalone": 2.8999998569488525,
+          "uiCommit": 13
+        },
+        {
+          "fileRead": 5.599999904632568,
+          "import": 8.299999952316284,
+          "extractionResidual": 2.700000047683716,
+          "analysisIncludingDetection": 2.3999998569488525,
+          "adaptation": 0,
+          "adaptivePipeline": 2.3999998569488525,
+          "detectionStandalone": 1.9000000953674316,
+          "uiCommit": 16.799999952316284
+        },
+        {
+          "fileRead": 5.799999952316284,
+          "import": 8.699999809265137,
+          "extractionResidual": 2.8999998569488525,
+          "analysisIncludingDetection": 2.700000047683716,
+          "adaptation": 0,
+          "adaptivePipeline": 2.700000047683716,
+          "detectionStandalone": 2.299999952316284,
+          "uiCommit": 14
+        },
+        {
+          "fileRead": 4.699999809265137,
+          "import": 8.099999904632568,
+          "extractionResidual": 3.4000000953674316,
+          "analysisIncludingDetection": 2.5,
+          "adaptation": 0,
+          "adaptivePipeline": 2.5,
+          "detectionStandalone": 1.9000000953674316,
+          "uiCommit": 14
+        },
+        {
+          "fileRead": 4.900000095367432,
+          "import": 7.900000095367432,
+          "extractionResidual": 3,
+          "analysisIncludingDetection": 2.299999952316284,
+          "adaptation": 0,
+          "adaptivePipeline": 2.299999952316284,
+          "detectionStandalone": 2.5999999046325684,
+          "uiCommit": 11.799999952316284
+        },
+        {
+          "fileRead": 4.400000095367432,
+          "import": 6.799999952316284,
+          "extractionResidual": 2.3999998569488525,
+          "analysisIncludingDetection": 2.4000000953674316,
+          "adaptation": 0,
+          "adaptivePipeline": 2.4000000953674316,
+          "detectionStandalone": 1.7999999523162842,
+          "uiCommit": 14.399999856948853
+        },
+        {
+          "fileRead": 4.700000047683716,
+          "import": 7.099999904632568,
+          "extractionResidual": 2.3999998569488525,
+          "analysisIncludingDetection": 2.4000000953674316,
+          "adaptation": 0,
+          "adaptivePipeline": 2.4000000953674316,
+          "detectionStandalone": 2,
+          "uiCommit": 12
+        },
+        {
+          "fileRead": 5.299999952316284,
+          "import": 7.700000047683716,
+          "extractionResidual": 2.4000000953674316,
+          "analysisIncludingDetection": 2.299999952316284,
+          "adaptation": 0,
+          "adaptivePipeline": 2.299999952316284,
+          "detectionStandalone": 2.4000000953674316,
+          "uiCommit": 12.5
+        },
+        {
+          "fileRead": 5.5,
+          "import": 8,
+          "extractionResidual": 2.5,
+          "analysisIncludingDetection": 2.299999952316284,
+          "adaptation": 0,
+          "adaptivePipeline": 2.299999952316284,
+          "detectionStandalone": 2,
+          "uiCommit": 11.900000095367432
+        },
+        {
+          "fileRead": 4.900000095367432,
+          "import": 8,
+          "extractionResidual": 3.0999999046325684,
+          "analysisIncludingDetection": 3,
+          "adaptation": 0,
+          "adaptivePipeline": 3,
+          "detectionStandalone": 2.700000047683716,
+          "uiCommit": 12.200000047683716
+        },
+        {
+          "fileRead": 5.299999952316284,
+          "import": 7.699999809265137,
+          "extractionResidual": 2.3999998569488525,
+          "analysisIncludingDetection": 2.3000001907348633,
+          "adaptation": 0,
+          "adaptivePipeline": 2.3000001907348633,
+          "detectionStandalone": 1.7999999523162842,
+          "uiCommit": 11.099999904632568
+        },
+        {
+          "fileRead": 4.799999952316284,
+          "import": 7.199999809265137,
+          "extractionResidual": 2.3999998569488525,
+          "analysisIncludingDetection": 2.5,
+          "adaptation": 0,
+          "adaptivePipeline": 2.5,
+          "detectionStandalone": 1.8000001907348633,
+          "uiCommit": 12.799999952316284
+        },
+        {
+          "fileRead": 5,
+          "import": 7.5,
+          "extractionResidual": 2.5,
+          "analysisIncludingDetection": 2.299999952316284,
+          "adaptation": 0,
+          "adaptivePipeline": 2.299999952316284,
+          "detectionStandalone": 2.799999952316284,
+          "uiCommit": 11.5
+        },
+        {
+          "fileRead": 5.400000095367432,
+          "import": 8.200000047683716,
+          "extractionResidual": 2.799999952316284,
+          "analysisIncludingDetection": 2.299999952316284,
+          "adaptation": 0,
+          "adaptivePipeline": 2.299999952316284,
+          "detectionStandalone": 1.9000000953674316,
+          "uiCommit": 13.699999809265137
+        }
+      ],
+      "summary": {
+        "fileRead": {
+          "median": 4.950000047683716,
+          "p95": 5.799999952316284,
+          "iqr": 0.5999999046325684,
+          "min": 4.400000095367432,
+          "max": 6.800000190734863
+        },
+        "import": {
+          "median": 7.75,
+          "p95": 9.299999952316284,
+          "iqr": 0.7999999523162842,
+          "min": 6.799999952316284,
+          "max": 10.400000095367432
+        },
+        "extractionResidual": {
+          "median": 2.6500000953674316,
+          "p95": 3.5999999046325684,
+          "iqr": 0.5,
+          "min": 2.3999998569488525,
+          "max": 3.700000047683716
+        },
+        "analysisIncludingDetection": {
+          "median": 2.4000000953674316,
+          "p95": 4.099999904632568,
+          "iqr": 0.5999999046325684,
+          "min": 2.0999999046325684,
+          "max": 4.200000047683716
+        },
+        "adaptation": {
+          "median": 0,
+          "p95": 0,
+          "iqr": 0,
+          "min": 0,
+          "max": 0
+        },
+        "adaptivePipeline": {
+          "median": 2.4000000953674316,
+          "p95": 4.099999904632568,
+          "iqr": 0.5999999046325684,
+          "min": 2.0999999046325684,
+          "max": 4.200000047683716
+        },
+        "detectionStandalone": {
+          "median": 1.9000000953674316,
+          "p95": 3.0999999046325684,
+          "iqr": 0.5000002384185791,
+          "min": 1.7999999523162842,
+          "max": 4
+        },
+        "uiCommit": {
+          "median": 13.599999904632568,
+          "p95": 16,
+          "iqr": 1.6000001430511475,
+          "min": 11.099999904632568,
+          "max": 16.799999952316284
+        }
+      }
+    },
+    {
+      "size": 20000,
+      "format": "docx",
+      "bytes": 35709,
+      "sha256": "4cec8be5141c9ea2cbbcb0c69fc1fef529111cb938db8f48a182e6f4c193450a",
+      "words": 20000,
+      "blocks": 250,
+      "warnings": [],
+      "pages": null,
+      "repeats": [
+        {
+          "fileRead": 0.2999999523162842,
+          "import": 33,
+          "extractionResidual": 32.700000047683716,
+          "analysisIncludingDetection": 2.6000001430511475,
+          "adaptation": 0,
+          "adaptivePipeline": 2.6000001430511475,
+          "detectionStandalone": 2.5999999046325684,
+          "uiCommit": 43.799999952316284
+        },
+        {
+          "fileRead": 0.39999985694885254,
+          "import": 34.200000047683716,
+          "extractionResidual": 33.80000019073486,
+          "analysisIncludingDetection": 2.4000000953674316,
+          "adaptation": 0,
+          "adaptivePipeline": 2.4000000953674316,
+          "detectionStandalone": 1.8999998569488525,
+          "uiCommit": 41.59999990463257
+        },
+        {
+          "fileRead": 0.40000009536743164,
+          "import": 34.5,
+          "extractionResidual": 34.09999990463257,
+          "analysisIncludingDetection": 2.3999998569488525,
+          "adaptation": 0,
+          "adaptivePipeline": 2.3999998569488525,
+          "detectionStandalone": 1.7999999523162842,
+          "uiCommit": 39.5
+        },
+        {
+          "fileRead": 0.2999999523162842,
+          "import": 35.40000009536743,
+          "extractionResidual": 35.10000014305115,
+          "analysisIncludingDetection": 2.700000047683716,
+          "adaptation": 0,
+          "adaptivePipeline": 2.700000047683716,
+          "detectionStandalone": 2.299999952316284,
+          "uiCommit": 37.799999952316284
+        },
+        {
+          "fileRead": 0.2999999523162842,
+          "import": 34.5,
+          "extractionResidual": 34.200000047683716,
+          "analysisIncludingDetection": 2.200000047683716,
+          "adaptation": 0,
+          "adaptivePipeline": 2.200000047683716,
+          "detectionStandalone": 1.9000000953674316,
+          "uiCommit": 42.700000047683716
+        },
+        {
+          "fileRead": 0.5999999046325684,
+          "import": 37.90000009536743,
+          "extractionResidual": 37.30000019073486,
+          "analysisIncludingDetection": 2.200000047683716,
+          "adaptation": 0,
+          "adaptivePipeline": 2.200000047683716,
+          "detectionStandalone": 1.8999998569488525,
+          "uiCommit": 49
+        },
+        {
+          "fileRead": 0.39999985694885254,
+          "import": 33.60000014305115,
+          "extractionResidual": 33.200000286102295,
+          "analysisIncludingDetection": 2.5999999046325684,
+          "adaptation": 0,
+          "adaptivePipeline": 2.5999999046325684,
+          "detectionStandalone": 1.9000000953674316,
+          "uiCommit": 39.10000014305115
+        },
+        {
+          "fileRead": 0.2999999523162842,
+          "import": 33.5,
+          "extractionResidual": 33.200000047683716,
+          "analysisIncludingDetection": 2.299999952316284,
+          "adaptation": 0,
+          "adaptivePipeline": 2.299999952316284,
+          "detectionStandalone": 1.7000000476837158,
+          "uiCommit": 38.59999990463257
+        },
+        {
+          "fileRead": 0.2999999523162842,
+          "import": 34.59999990463257,
+          "extractionResidual": 34.299999952316284,
+          "analysisIncludingDetection": 2.299999952316284,
+          "adaptation": 0,
+          "adaptivePipeline": 2.299999952316284,
+          "detectionStandalone": 2.1000001430511475,
+          "uiCommit": 42.30000019073486
+        },
+        {
+          "fileRead": 0.2999999523162842,
+          "import": 34,
+          "extractionResidual": 33.700000047683716,
+          "analysisIncludingDetection": 2.3000001907348633,
+          "adaptation": 0.09999990463256836,
+          "adaptivePipeline": 2.4000000953674316,
+          "detectionStandalone": 1.7999999523162842,
+          "uiCommit": 39.30000019073486
+        },
+        {
+          "fileRead": 0.40000009536743164,
+          "import": 39,
+          "extractionResidual": 38.59999990463257,
+          "analysisIncludingDetection": 2.299999952316284,
+          "adaptation": 0,
+          "adaptivePipeline": 2.299999952316284,
+          "detectionStandalone": 1.9000000953674316,
+          "uiCommit": 40.90000009536743
+        },
+        {
+          "fileRead": 0.2999999523162842,
+          "import": 33,
+          "extractionResidual": 32.700000047683716,
+          "analysisIncludingDetection": 2.200000047683716,
+          "adaptation": 0,
+          "adaptivePipeline": 2.200000047683716,
+          "detectionStandalone": 2.200000047683716,
+          "uiCommit": 38.5
+        },
+        {
+          "fileRead": 0.20000004768371582,
+          "import": 36.39999985694885,
+          "extractionResidual": 36.19999980926514,
+          "analysisIncludingDetection": 2.4000000953674316,
+          "adaptation": 0,
+          "adaptivePipeline": 2.4000000953674316,
+          "detectionStandalone": 2,
+          "uiCommit": 36.200000047683716
+        },
+        {
+          "fileRead": 0.3000001907348633,
+          "import": 38.09999990463257,
+          "extractionResidual": 37.799999713897705,
+          "analysisIncludingDetection": 2.200000047683716,
+          "adaptation": 0,
+          "adaptivePipeline": 2.200000047683716,
+          "detectionStandalone": 2.799999952316284,
+          "uiCommit": 38.90000009536743
+        },
+        {
+          "fileRead": 0.40000009536743164,
+          "import": 32.299999952316284,
+          "extractionResidual": 31.899999856948853,
+          "analysisIncludingDetection": 2.299999952316284,
+          "adaptation": 0,
+          "adaptivePipeline": 2.299999952316284,
+          "detectionStandalone": 1.9000000953674316,
+          "uiCommit": 40.90000009536743
+        },
+        {
+          "fileRead": 0.2999999523162842,
+          "import": 35,
+          "extractionResidual": 34.700000047683716,
+          "analysisIncludingDetection": 3.799999952316284,
+          "adaptation": 0,
+          "adaptivePipeline": 3.799999952316284,
+          "detectionStandalone": 3.799999952316284,
+          "uiCommit": 39
+        },
+        {
+          "fileRead": 0.3000001907348633,
+          "import": 35,
+          "extractionResidual": 34.69999980926514,
+          "analysisIncludingDetection": 3.3000001907348633,
+          "adaptation": 0,
+          "adaptivePipeline": 3.3000001907348633,
+          "detectionStandalone": 2,
+          "uiCommit": 40.299999952316284
+        },
+        {
+          "fileRead": 0.3000001907348633,
+          "import": 33.10000014305115,
+          "extractionResidual": 32.799999952316284,
+          "analysisIncludingDetection": 2.200000047683716,
+          "adaptation": 0,
+          "adaptivePipeline": 2.200000047683716,
+          "detectionStandalone": 2.3999998569488525,
+          "uiCommit": 46.299999952316284
+        },
+        {
+          "fileRead": 0.2999999523162842,
+          "import": 36.40000009536743,
+          "extractionResidual": 36.10000014305115,
+          "analysisIncludingDetection": 2.299999952316284,
+          "adaptation": 0,
+          "adaptivePipeline": 2.299999952316284,
+          "detectionStandalone": 1.7000000476837158,
+          "uiCommit": 43.10000014305115
+        },
+        {
+          "fileRead": 0.3000001907348633,
+          "import": 33.299999952316284,
+          "extractionResidual": 32.99999976158142,
+          "analysisIncludingDetection": 2.200000047683716,
+          "adaptation": 0,
+          "adaptivePipeline": 2.200000047683716,
+          "detectionStandalone": 1.7999999523162842,
+          "uiCommit": 39.19999980926514
+        },
+        {
+          "fileRead": 0.40000009536743164,
+          "import": 32.10000014305115,
+          "extractionResidual": 31.700000047683716,
+          "analysisIncludingDetection": 2.200000047683716,
+          "adaptation": 0,
+          "adaptivePipeline": 2.200000047683716,
+          "detectionStandalone": 2.299999952316284,
+          "uiCommit": 41.09999990463257
+        },
+        {
+          "fileRead": 0.40000009536743164,
+          "import": 36.200000047683716,
+          "extractionResidual": 35.799999952316284,
+          "analysisIncludingDetection": 2.5999999046325684,
+          "adaptation": 0,
+          "adaptivePipeline": 2.5999999046325684,
+          "detectionStandalone": 1.7999999523162842,
+          "uiCommit": 38.09999990463257
+        },
+        {
+          "fileRead": 0.7999999523162842,
+          "import": 33.60000014305115,
+          "extractionResidual": 32.80000019073486,
+          "analysisIncludingDetection": 2.3999998569488525,
+          "adaptation": 0,
+          "adaptivePipeline": 2.3999998569488525,
+          "detectionStandalone": 1.8000001907348633,
+          "uiCommit": 39.799999952316284
+        },
+        {
+          "fileRead": 0.20000004768371582,
+          "import": 35.5,
+          "extractionResidual": 35.299999952316284,
+          "analysisIncludingDetection": 2.200000047683716,
+          "adaptation": 0,
+          "adaptivePipeline": 2.200000047683716,
+          "detectionStandalone": 1.8999998569488525,
+          "uiCommit": 41.5
+        },
+        {
+          "fileRead": 0.40000009536743164,
+          "import": 33.700000047683716,
+          "extractionResidual": 33.299999952316284,
+          "analysisIncludingDetection": 2.200000047683716,
+          "adaptation": 0,
+          "adaptivePipeline": 2.200000047683716,
+          "detectionStandalone": 1.7999999523162842,
+          "uiCommit": 38.799999952316284
+        },
+        {
+          "fileRead": 0.39999985694885254,
+          "import": 34,
+          "extractionResidual": 33.60000014305115,
+          "analysisIncludingDetection": 2.9000000953674316,
+          "adaptation": 0,
+          "adaptivePipeline": 2.9000000953674316,
+          "detectionStandalone": 1.8999998569488525,
+          "uiCommit": 37.09999990463257
+        },
+        {
+          "fileRead": 0.20000004768371582,
+          "import": 31.5,
+          "extractionResidual": 31.299999952316284,
+          "analysisIncludingDetection": 2.5999999046325684,
+          "adaptation": 0,
+          "adaptivePipeline": 2.5999999046325684,
+          "detectionStandalone": 1.8000001907348633,
+          "uiCommit": 36.700000047683716
+        },
+        {
+          "fileRead": 0.39999985694885254,
+          "import": 35.09999990463257,
+          "extractionResidual": 34.700000047683716,
+          "analysisIncludingDetection": 4.299999952316284,
+          "adaptation": 0,
+          "adaptivePipeline": 4.299999952316284,
+          "detectionStandalone": 3.1000001430511475,
+          "uiCommit": 41.10000014305115
+        },
+        {
+          "fileRead": 0.20000004768371582,
+          "import": 39.39999985694885,
+          "extractionResidual": 39.19999980926514,
+          "analysisIncludingDetection": 2.1000001430511475,
+          "adaptation": 0,
+          "adaptivePipeline": 2.1000001430511475,
+          "detectionStandalone": 1.8999998569488525,
+          "uiCommit": 38.89999985694885
+        },
+        {
+          "fileRead": 0.5,
+          "import": 35.299999952316284,
+          "extractionResidual": 34.799999952316284,
+          "analysisIncludingDetection": 4.300000190734863,
+          "adaptation": 0,
+          "adaptivePipeline": 4.300000190734863,
+          "detectionStandalone": 3.5,
+          "uiCommit": 38.19999980926514
+        }
+      ],
+      "summary": {
+        "fileRead": {
+          "median": 0.3000001907348633,
+          "p95": 0.5999999046325684,
+          "iqr": 0.10000014305114746,
+          "min": 0.20000004768371582,
+          "max": 0.7999999523162842
+        },
+        "import": {
+          "median": 34.5,
+          "p95": 39,
+          "iqr": 2,
+          "min": 31.5,
+          "max": 39.39999985694885
+        },
+        "extractionResidual": {
+          "median": 34.14999997615814,
+          "p95": 38.59999990463257,
+          "iqr": 2.3000001907348633,
+          "min": 31.299999952316284,
+          "max": 39.19999980926514
+        },
+        "analysisIncludingDetection": {
+          "median": 2.3000000715255737,
+          "p95": 4.299999952316284,
+          "iqr": 0.39999985694885254,
+          "min": 2.1000001430511475,
+          "max": 4.300000190734863
+        },
+        "adaptation": {
+          "median": 0,
+          "p95": 0,
+          "iqr": 0,
+          "min": 0,
+          "max": 0.09999990463256836
+        },
+        "adaptivePipeline": {
+          "median": 2.3499999046325684,
+          "p95": 4.299999952316284,
+          "iqr": 0.39999985694885254,
+          "min": 2.1000001430511475,
+          "max": 4.300000190734863
+        },
+        "detectionStandalone": {
+          "median": 1.9000000953674316,
+          "p95": 3.5,
+          "iqr": 0.4999997615814209,
+          "min": 1.7000000476837158,
+          "max": 3.799999952316284
+        },
+        "uiCommit": {
+          "median": 39.40000009536743,
+          "p95": 46.299999952316284,
+          "iqr": 2.9000000953674316,
+          "min": 36.200000047683716,
+          "max": 49
+        }
+      }
+    },
+    {
+      "size": 20000,
+      "format": "pdf",
+      "bytes": 173668,
+      "sha256": "f46d18ae266a733062ea3f1eff962e50f72e821d00a5f675c1a2499146cc1c92",
+      "words": 20000,
+      "blocks": 250,
+      "warnings": [
+        "PDF reading order can be incorrect for columns, tables and complex layouts. Check the original document before relying on detected information."
+      ],
+      "pages": 36,
+      "repeats": [
+        {
+          "fileRead": 0.40000009536743164,
+          "import": 134.20000004768372,
+          "extractionResidual": 133.79999995231628,
+          "analysisIncludingDetection": 4,
+          "adaptation": 0,
+          "adaptivePipeline": 4,
+          "detectionStandalone": 1.7999999523162842,
+          "uiCommit": 143
+        },
+        {
+          "fileRead": 0.39999985694885254,
+          "import": 136.89999985694885,
+          "extractionResidual": 136.5,
+          "analysisIncludingDetection": 2.700000047683716,
+          "adaptation": 0,
+          "adaptivePipeline": 2.700000047683716,
+          "detectionStandalone": 2,
+          "uiCommit": 137.10000014305115
+        },
+        {
+          "fileRead": 0.5,
+          "import": 133.09999990463257,
+          "extractionResidual": 132.59999990463257,
+          "analysisIncludingDetection": 3.3000001907348633,
+          "adaptation": 0,
+          "adaptivePipeline": 3.3000001907348633,
+          "detectionStandalone": 2.0999999046325684,
+          "uiCommit": 141.59999990463257
+        },
+        {
+          "fileRead": 0.39999985694885254,
+          "import": 136.40000009536743,
+          "extractionResidual": 136.00000023841858,
+          "analysisIncludingDetection": 3.799999952316284,
+          "adaptation": 0,
+          "adaptivePipeline": 3.799999952316284,
+          "detectionStandalone": 2,
+          "uiCommit": 154.39999985694885
+        },
+        {
+          "fileRead": 0.5,
+          "import": 132.10000014305115,
+          "extractionResidual": 131.60000014305115,
+          "analysisIncludingDetection": 3.299999952316284,
+          "adaptation": 0,
+          "adaptivePipeline": 3.299999952316284,
+          "detectionStandalone": 1.7999999523162842,
+          "uiCommit": 141.5
+        },
+        {
+          "fileRead": 0.5,
+          "import": 140.79999995231628,
+          "extractionResidual": 140.29999995231628,
+          "analysisIncludingDetection": 3.200000047683716,
+          "adaptation": 0,
+          "adaptivePipeline": 3.200000047683716,
+          "detectionStandalone": 1.7999999523162842,
+          "uiCommit": 143.79999995231628
+        },
+        {
+          "fileRead": 0.5,
+          "import": 135,
+          "extractionResidual": 134.5,
+          "analysisIncludingDetection": 3.200000047683716,
+          "adaptation": 0,
+          "adaptivePipeline": 3.200000047683716,
+          "detectionStandalone": 1.9000000953674316,
+          "uiCommit": 145.79999995231628
+        },
+        {
+          "fileRead": 0.39999985694885254,
+          "import": 138.39999985694885,
+          "extractionResidual": 138,
+          "analysisIncludingDetection": 4,
+          "adaptation": 0,
+          "adaptivePipeline": 4,
+          "detectionStandalone": 2.4000000953674316,
+          "uiCommit": 147.70000004768372
+        },
+        {
+          "fileRead": 0.40000009536743164,
+          "import": 134.29999995231628,
+          "extractionResidual": 133.89999985694885,
+          "analysisIncludingDetection": 3.299999952316284,
+          "adaptation": 0,
+          "adaptivePipeline": 3.299999952316284,
+          "detectionStandalone": 1.9000000953674316,
+          "uiCommit": 145
+        },
+        {
+          "fileRead": 0.7000000476837158,
+          "import": 130.59999990463257,
+          "extractionResidual": 129.89999985694885,
+          "analysisIncludingDetection": 3.3000001907348633,
+          "adaptation": 0,
+          "adaptivePipeline": 3.3000001907348633,
+          "detectionStandalone": 1.8999998569488525,
+          "uiCommit": 147.19999980926514
+        },
+        {
+          "fileRead": 0.40000009536743164,
+          "import": 142,
+          "extractionResidual": 141.59999990463257,
+          "analysisIncludingDetection": 5.099999904632568,
+          "adaptation": 0,
+          "adaptivePipeline": 5.099999904632568,
+          "detectionStandalone": 3,
+          "uiCommit": 144.20000004768372
+        },
+        {
+          "fileRead": 0.5,
+          "import": 139.40000009536743,
+          "extractionResidual": 138.90000009536743,
+          "analysisIncludingDetection": 3.799999952316284,
+          "adaptation": 0,
+          "adaptivePipeline": 3.799999952316284,
+          "detectionStandalone": 2.200000047683716,
+          "uiCommit": 143
+        },
+        {
+          "fileRead": 0.5,
+          "import": 133.10000014305115,
+          "extractionResidual": 132.60000014305115,
+          "analysisIncludingDetection": 3.200000047683716,
+          "adaptation": 0,
+          "adaptivePipeline": 3.200000047683716,
+          "detectionStandalone": 2,
+          "uiCommit": 142.29999995231628
+        },
+        {
+          "fileRead": 0.39999985694885254,
+          "import": 133.30000019073486,
+          "extractionResidual": 132.900000333786,
+          "analysisIncludingDetection": 3.799999952316284,
+          "adaptation": 0,
+          "adaptivePipeline": 3.799999952316284,
+          "detectionStandalone": 1.7999999523162842,
+          "uiCommit": 141.70000004768372
+        },
+        {
+          "fileRead": 0.2999999523162842,
+          "import": 140.20000004768372,
+          "extractionResidual": 139.90000009536743,
+          "analysisIncludingDetection": 3.700000047683716,
+          "adaptation": 0,
+          "adaptivePipeline": 3.700000047683716,
+          "detectionStandalone": 1.8999998569488525,
+          "uiCommit": 140.20000004768372
+        },
+        {
+          "fileRead": 0.40000009536743164,
+          "import": 135.89999985694885,
+          "extractionResidual": 135.49999976158142,
+          "analysisIncludingDetection": 4.200000047683716,
+          "adaptation": 0,
+          "adaptivePipeline": 4.200000047683716,
+          "detectionStandalone": 1.9000000953674316,
+          "uiCommit": 141.20000004768372
+        },
+        {
+          "fileRead": 0.40000009536743164,
+          "import": 137.20000004768372,
+          "extractionResidual": 136.79999995231628,
+          "analysisIncludingDetection": 3.3999998569488525,
+          "adaptation": 0,
+          "adaptivePipeline": 3.3999998569488525,
+          "detectionStandalone": 1.9000000953674316,
+          "uiCommit": 139.59999990463257
+        },
+        {
+          "fileRead": 0.3000001907348633,
+          "import": 135.79999995231628,
+          "extractionResidual": 135.49999976158142,
+          "analysisIncludingDetection": 3.3000001907348633,
+          "adaptation": 0,
+          "adaptivePipeline": 3.3000001907348633,
+          "detectionStandalone": 1.7999999523162842,
+          "uiCommit": 142.40000009536743
+        },
+        {
+          "fileRead": 0.39999985694885254,
+          "import": 138,
+          "extractionResidual": 137.60000014305115,
+          "analysisIncludingDetection": 3.5,
+          "adaptation": 0.10000014305114746,
+          "adaptivePipeline": 3.6000001430511475,
+          "detectionStandalone": 2,
+          "uiCommit": 142.79999995231628
+        },
+        {
+          "fileRead": 0.40000009536743164,
+          "import": 134.70000004768372,
+          "extractionResidual": 134.29999995231628,
+          "analysisIncludingDetection": 3.200000047683716,
+          "adaptation": 0,
+          "adaptivePipeline": 3.200000047683716,
+          "detectionStandalone": 1.8999998569488525,
+          "uiCommit": 144.5
+        },
+        {
+          "fileRead": 0.2999999523162842,
+          "import": 136,
+          "extractionResidual": 135.70000004768372,
+          "analysisIncludingDetection": 3.0999999046325684,
+          "adaptation": 0,
+          "adaptivePipeline": 3.0999999046325684,
+          "detectionStandalone": 1.7999999523162842,
+          "uiCommit": 145.29999995231628
+        },
+        {
+          "fileRead": 0.39999985694885254,
+          "import": 138.5,
+          "extractionResidual": 138.10000014305115,
+          "analysisIncludingDetection": 3.5999999046325684,
+          "adaptation": 0,
+          "adaptivePipeline": 3.5999999046325684,
+          "detectionStandalone": 1.7999999523162842,
+          "uiCommit": 141
+        },
+        {
+          "fileRead": 0.40000009536743164,
+          "import": 133.40000009536743,
+          "extractionResidual": 133,
+          "analysisIncludingDetection": 3.1999998092651367,
+          "adaptation": 0,
+          "adaptivePipeline": 3.1999998092651367,
+          "detectionStandalone": 1.8000001907348633,
+          "uiCommit": 147.5
+        },
+        {
+          "fileRead": 0.5,
+          "import": 136.80000019073486,
+          "extractionResidual": 136.30000019073486,
+          "analysisIncludingDetection": 3.0999999046325684,
+          "adaptation": 0,
+          "adaptivePipeline": 3.0999999046325684,
+          "detectionStandalone": 2,
+          "uiCommit": 142
+        },
+        {
+          "fileRead": 0.5,
+          "import": 139.70000004768372,
+          "extractionResidual": 139.20000004768372,
+          "analysisIncludingDetection": 4.5,
+          "adaptation": 0,
+          "adaptivePipeline": 4.5,
+          "detectionStandalone": 1.8999998569488525,
+          "uiCommit": 157.5
+        },
+        {
+          "fileRead": 0.40000009536743164,
+          "import": 138.20000004768372,
+          "extractionResidual": 137.79999995231628,
+          "analysisIncludingDetection": 3.299999952316284,
+          "adaptation": 0,
+          "adaptivePipeline": 3.299999952316284,
+          "detectionStandalone": 1.9000000953674316,
+          "uiCommit": 141.70000004768372
+        },
+        {
+          "fileRead": 0.40000009536743164,
+          "import": 134.5,
+          "extractionResidual": 134.09999990463257,
+          "analysisIncludingDetection": 2.700000047683716,
+          "adaptation": 0,
+          "adaptivePipeline": 2.700000047683716,
+          "detectionStandalone": 1.9000000953674316,
+          "uiCommit": 140.70000004768372
+        },
+        {
+          "fileRead": 0.5,
+          "import": 141.70000004768372,
+          "extractionResidual": 141.20000004768372,
+          "analysisIncludingDetection": 3.5999999046325684,
+          "adaptation": 0,
+          "adaptivePipeline": 3.5999999046325684,
+          "detectionStandalone": 1.7999999523162842,
+          "uiCommit": 142.60000014305115
+        },
+        {
+          "fileRead": 0.5,
+          "import": 135.39999985694885,
+          "extractionResidual": 134.89999985694885,
+          "analysisIncludingDetection": 2.9000000953674316,
+          "adaptation": 0,
+          "adaptivePipeline": 2.9000000953674316,
+          "detectionStandalone": 1.9000000953674316,
+          "uiCommit": 140.20000004768372
+        },
+        {
+          "fileRead": 0.5,
+          "import": 131.40000009536743,
+          "extractionResidual": 130.90000009536743,
+          "analysisIncludingDetection": 3.700000047683716,
+          "adaptation": 0,
+          "adaptivePipeline": 3.700000047683716,
+          "detectionStandalone": 1.8999998569488525,
+          "uiCommit": 145.29999995231628
+        }
+      ],
+      "summary": {
+        "fileRead": {
+          "median": 0.40000009536743164,
+          "p95": 0.5,
+          "iqr": 0.10000014305114746,
+          "min": 0.2999999523162842,
+          "max": 0.7000000476837158
+        },
+        "import": {
+          "median": 135.94999992847443,
+          "p95": 141.70000004768372,
+          "iqr": 4.199999809265137,
+          "min": 130.59999990463257,
+          "max": 142
+        },
+        "extractionResidual": {
+          "median": 135.59999990463257,
+          "p95": 141.20000004768372,
+          "iqr": 4.200000047683716,
+          "min": 129.89999985694885,
+          "max": 141.59999990463257
+        },
+        "analysisIncludingDetection": {
+          "median": 3.3000001907348633,
+          "p95": 4.5,
+          "iqr": 0.5999999046325684,
+          "min": 2.700000047683716,
+          "max": 5.099999904632568
+        },
+        "adaptation": {
+          "median": 0,
+          "p95": 0,
+          "iqr": 0,
+          "min": 0,
+          "max": 0.10000014305114746
+        },
+        "adaptivePipeline": {
+          "median": 3.3000001907348633,
+          "p95": 4.5,
+          "iqr": 0.5999999046325684,
+          "min": 2.700000047683716,
+          "max": 5.099999904632568
+        },
+        "detectionStandalone": {
+          "median": 1.9000000953674316,
+          "p95": 2.4000000953674316,
+          "iqr": 0.20000004768371582,
+          "min": 1.7999999523162842,
+          "max": 3
+        },
+        "uiCommit": {
+          "median": 142.70000004768372,
+          "p95": 154.39999985694885,
+          "iqr": 3.799999952316284,
+          "min": 137.10000014305115,
+          "max": 157.5
+        }
+      }
+    }
+  ]
+}

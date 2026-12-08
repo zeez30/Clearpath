@@ -1,0 +1,35 @@
+{
+  "dataset": "corpus.json: synthetic hand-labelled statements, not real user documents",
+  "cases": 49,
+  "runAt": "2026-12-08T12:08:09.313Z",
+  "perKind": [
+    {
+      "kind": "deadline",
+      "tp": 14,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1
+    },
+    {
+      "kind": "requirement",
+      "tp": 19,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1
+    }
+  ],
+  "micro": {
+    "tp": 33,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1,
+    "recall": 1,
+    "f1": 1
+  },
+  "falsePositives": [],
+  "falseNegatives": []
+}

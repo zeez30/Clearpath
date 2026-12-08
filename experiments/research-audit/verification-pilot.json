@@ -1,0 +1,283 @@
+{
+  "runAt": "2026-12-08T12:45:23.891Z",
+  "environment": {
+    "os": "Windows 11 Home",
+    "cpu": "AMD Ryzen 5 5500                               ",
+    "ramBytes": 16962686976,
+    "node": "v24.18.0"
+  },
+  "originalEvidence": [
+    {
+      "file": "experiments/evaluation/EXTENSION-REQUEST.md",
+      "unchanged": true
+    },
+    {
+      "file": "experiments/evaluation/README.md",
+      "unchanged": true
+    },
+    {
+      "file": "experiments/evaluation/RESULTS.md",
+      "unchanged": true
+    },
+    {
+      "file": "experiments/evaluation/adaptation.test.mjs",
+      "unchanged": true
+    },
+    {
+      "file": "experiments/evaluation/baseline.mjs",
+      "unchanged": true
+    },
+    {
+      "file": "experiments/evaluation/browser.mjs",
+      "unchanged": true
+    },
+    {
+      "file": "experiments/evaluation/detection.mjs",
+      "unchanged": true
+    },
+    {
+      "file": "experiments/evaluation/extension.mjs",
+      "unchanged": true
+    },
+    {
+      "file": "experiments/evaluation/extension.patch",
+      "unchanged": true
+    },
+    {
+      "file": "experiments/evaluation/fixtures/checklist.docx",
+      "unchanged": true
+    },
+    {
+      "file": "experiments/evaluation/fixtures/checklist.pdf",
+      "unchanged": true
+    },
+    {
+      "file": "experiments/evaluation/fixtures/checklist.txt",
+      "unchanged": true
+    },
+    {
+      "file": "experiments/evaluation/fixtures/columns.pdf",
+      "unchanged": true
+    },
+    {
+      "file": "experiments/evaluation/fixtures/image-only.pdf",
+      "unchanged": true
+    },
+    {
+      "file": "experiments/evaluation/fixtures/malformed.docx",
+      "unchanged": true
+    },
+    {
+      "file": "experiments/evaluation/fixtures/notice.docx",
+      "unchanged": true
+    },
+    {
+      "file": "experiments/evaluation/fixtures/notice.pdf",
+      "unchanged": true
+    },
+    {
+      "file": "experiments/evaluation/fixtures/notice.txt",
+      "unchanged": true
+    },
+    {
+      "file": "experiments/evaluation/fixtures/performance-1000.docx",
+      "unchanged": true
+    },
+    {
+      "file": "experiments/evaluation/fixtures/performance-1000.pdf",
+      "unchanged": true
+    },
+    {
+      "file": "experiments/evaluation/fixtures/performance-1000.txt",
+      "unchanged": true
+    },
+    {
+      "file": "experiments/evaluation/fixtures/performance-20000.docx",
+      "unchanged": true
+    },
+    {
+      "file": "experiments/evaluation/fixtures/performance-20000.pdf",
+      "unchanged": true
+    },
+    {
+      "file": "experiments/evaluation/fixtures/performance-20000.txt",
+      "unchanged": true
+    },
+    {
+      "file": "experiments/evaluation/fixtures/performance-5000.docx",
+      "unchanged": true
+    },
+    {
+      "file": "experiments/evaluation/fixtures/performance-5000.pdf",
+      "unchanged": true
+    },
+    {
+      "file": "experiments/evaluation/fixtures/performance-5000.txt",
+      "unchanged": true
+    },
+    {
+      "file": "experiments/evaluation/fixtures/reference.json",
+      "unchanged": true
+    },
+    {
+      "file": "experiments/evaluation/fixtures/table.docx",
+      "unchanged": true
+    },
+    {
+      "file": "experiments/evaluation/fixtures/unicode.txt",
+      "unchanged": true
+    },
+    {
+      "file": "experiments/evaluation/fixtures/unstructured.docx",
+      "unchanged": true
+    },
+    {
+      "file": "experiments/evaluation/fixtures/unstructured.pdf",
+      "unchanged": true
+    },
+    {
+      "file": "experiments/evaluation/fixtures/unstructured.txt",
+      "unchanged": true
+    },
+    {
+      "file": "experiments/evaluation/fixtures/wrapped.docx",
+      "unchanged": true
+    },
+    {
+      "file": "experiments/evaluation/fixtures/wrapped.pdf",
+      "unchanged": true
+    },
+    {
+      "file": "experiments/evaluation/fixtures/wrapped.txt",
+      "unchanged": true
+    },
+    {
+      "file": "experiments/evaluation/holdout-documents.json",
+      "unchanged": true
+    },
+    {
+      "file": "experiments/evaluation/holdout-statements.txt",
+      "unchanged": true
+    },
+    {
+      "file": "experiments/evaluation/make-fixtures.py",
+      "unchanged": true
+    },
+    {
+      "file": "experiments/evaluation/probe.html",
+      "unchanged": true
+    },
+    {
+      "file": "experiments/evaluation/probe.ts",
+      "unchanged": true
+    },
+    {
+      "file": "experiments/evaluation/results/accessibility.json",
+      "unchanged": true
+    },
+    {
+      "file": "experiments/evaluation/results/adaptation.json",
+      "unchanged": true
+    },
+    {
+      "file": "experiments/evaluation/results/baseline.json",
+      "unchanged": true
+    },
+    {
+      "file": "experiments/evaluation/results/benchmark-pilot.txt",
+      "unchanged": true
+    },
+    {
+      "file": "experiments/evaluation/results/detection.json",
+      "unchanged": true
+    },
+    {
+      "file": "experiments/evaluation/results/extension-pilot.json",
+      "unchanged": true
+    },
+    {
+      "file": "experiments/evaluation/results/extension.json",
+      "unchanged": true
+    },
+    {
+      "file": "experiments/evaluation/results/extraction.json",
+      "unchanged": true
+    },
+    {
+      "file": "experiments/evaluation/results/performance.json",
+      "unchanged": true
+    },
+    {
+      "file": "experiments/evaluation/run-adaptation.mjs",
+      "unchanged": true
+    },
+    {
+      "file": "experiments/evaluation/summarize.mjs",
+      "unchanged": true
+    }
+  ],
+  "checks": [
+    {
+      "command": "npm run build",
+      "exitCode": 0,
+      "counts": {},
+      "stdout": "\n> document-aware-adaptive-reader@0.1.0 build\n> tsc --noEmit -p tsconfig.app.json && vite build\n\nvite v7.3.8 building client environment for production...\ntransforming...\n✓ 370 modules transformed.\nrendering chunks...\ncomputing gzip size...\ndist/index.html                                                   0.60 kB │ gzip:   0.35 kB\ndist/assets/open-sans-hebrew-700-normal-CZc_Q6SQ.woff             5.94 kB\ndist/assets/open-sans-hebrew-400-normal-Cowz_U6T.woff             5.96 kB\ndist/assets/open-sans-hebrew-600-normal-D7z6DfF6.woff             5.98 kB\ndist/assets/open-sans-vietnamese-700-normal-BwQSBZ9d.woff         6.48 kB\ndist/assets/open-sans-vietnamese-600-normal-CVI-Ycr6.woff         6.61 kB\ndist/assets/open-sans-vietnamese-400-normal-DCU23d-J.woff         6.62 kB\ndist/assets/open-sans-greek-700-normal-bcfTBw-h.woff              7.18 kB\ndist/assets/open-sans-greek-400-normal-yVf9KAAO.woff              7.31 kB\ndist/assets/open-sans-greek-600-normal-Xt_394w2.woff              7.34 kB\ndist/assets/open-sans-hebrew-700-normal-DnAL3HC_.woff2            7.88 kB\ndist/assets/open-sans-hebrew-400-normal-C3uFZKNA.woff2            7.96 kB\ndist/assets/open-sans-hebrew-600-normal-CQztwT7q.woff2            8.03 kB\ndist/assets/open-sans-symbols-700-normal-DNvDgxgv.woff            8.48 kB\ndist/assets/open-sans-vietnamese-700-normal-C0rmKuKj.woff2        8.55 kB\ndist/assets/open-sans-vietnamese-400-normal-Dqpvjuft.woff2        8.61 kB\ndist/assets/open-sans-vietnamese-600-normal-cWHhjaNO.woff2        8.68 kB\ndist/assets/open-sans-symbols-600-normal-BiWokiHG.woff            8.75 kB\ndist/assets/open-sans-symbols-400-normal-B5VgOMNH.woff            8.77 kB\ndist/assets/open-sans-cyrillic-700-normal-FWckWEfO.woff           8.79 kB\ndist/assets/open-sans-cyrillic-600-normal-C5LXWJm_.woff           9.04 kB\ndist/assets/open-sans-cyrillic-400-normal-XMp_Qeuo.woff           9.10 kB\ndist/assets/open-sans-greek-700-normal-YcFp24oM.woff2             9.33 kB\ndist/assets/open-sans-greek-400-normal-BKm6CSmU.woff2             9.34 kB\ndist/assets/open-sans-greek-600-normal-CkCBI2Km.woff2             9.46 kB\ndist/assets/open-sans-symbols-700-normal-DfXrtqu8.woff2          10.44 kB\ndist/assets/open-sans-symbols-400-normal-OZvd8qMe.woff2          10.63 kB\ndist/assets/open-sans-symbols-600-normal-DgwZOEXg.woff2          10.68 kB\ndist/assets/open-sans-cyrillic-700-normal-Db4W_Rwa.woff2         10.88 kB\ndist/assets/open-sans-cyrillic-600-normal-BuMhxFId.woff2         11.10 kB\ndist/assets/open-sans-cyrillic-400-normal-DvjyhnTk.woff2         11.11 kB\ndist/assets/open-sans-latin-ext-700-normal-IE4yTLg1.woff         13.55 kB\ndist/assets/open-sans-latin-ext-600-normal-YZ6Vktkr.woff         13.89 kB\ndist/assets/open-sans-latin-ext-400-normal-BfzJ9CTS.woff         14.01 kB\ndist/assets/open-sans-latin-ext-700-normal-DatbY7Hl.woff2        15.07 kB\ndist/assets/open-sans-cyrillic-ext-700-normal-hbT5P32v.woff      15.20 kB\ndist/assets/open-sans-latin-ext-600-normal-CXDaa6Q7.woff2        15.28 kB\ndist/assets/open-sans-latin-ext-400-normal-URAvo6nN.woff2        15.38 kB\ndist/assets/open-sans-cyrillic-ext-600-normal-DX5V8c14.woff      15.88 kB\ndist/assets/open-sans-cyrillic-ext-400-normal-CtkCLoLZ.woff      15.91 kB\ndist/assets/open-sans-latin-700-normal-CZCQA30i.woff             16.68 kB\ndist/assets/open-sans-latin-600-normal-C3dWW5mx.woff             17.19 kB\ndist/assets/open-sans-latin-400-normal-DKniycaP.woff             17.25 kB\ndist/assets/open-sans-cyrillic-ext-700-normal-BWp9aGB1.woff2     17.52 kB\ndist/assets/open-sans-math-700-normal-B7X9EnEK.woff              17.84 kB\ndist/assets/open-sans-cyrillic-ext-600-normal-CivhzOCV.woff2     18.01 kB\ndist/assets/open-sans-cyrillic-ext-400-normal-B28g4zcY.woff2     18.03 kB\ndist/assets/open-sans-latin-700-normal-CceUhp2e.woff2            18.20 kB\ndist/assets/open-sans-math-600-normal-CWMKYWAo.woff              18.35 kB\ndist/assets/open-sans-math-400-normal-Cs0GbA_j.woff              18.37 kB\ndist/assets/open-sans-latin-600-normal-Cp4N6AwT.woff2            18.62 kB\ndist/assets/open-sans-latin-400-normal-Bk63H6sG.woff2            18.64 kB\ndist/assets/open-sans-math-700-normal-EYnC2qGX.woff2             19.26 kB\ndist/assets/open-sans-math-600-normal-DQ8cZjrd.woff2             19.63 kB\ndist/assets/open-sans-math-400-normal-C76BUjK0.woff2             19.70 kB\ndist/assets/pdf.worker.min-CIqJB0yW.mjs                       1,271.92 kB\ndist/assets/index-CAioF_bv.css                                   50.23 kB │ gzip:  21.24 kB\ndist/assets/pdf.worker.min-CznDVcar.js                            0.07 kB │ gzip:   0.09 kB\ndist/assets/index-5vu0z2Rq.js                                   247.34 kB │ gzip:  78.37 kB\ndist/assets/index-C4MwoUVJ.js                                   310.76 kB │ gzip:  99.52 kB\ndist/assets/pdf-CSBJaSV9.js                                     450.84 kB │ gzip: 135.42 kB\n✓ built in 2.20s\n",
+      "stderr": ""
+    },
+    {
+      "command": "npm test",
+      "exitCode": 0,
+      "counts": {
+        "tests": 15,
+        "pass": 15,
+        "fail": 0,
+        "skipped": 0
+      },
+      "stdout": "\n> document-aware-adaptive-reader@0.1.0 test\n> node --experimental-strip-types --test src/core/*.test.ts\n\n✔ long document suggests guided mode (5.3013ms)\n✔ manual overrides take priority over preset (0.1862ms)\n✔ default preset is not mutated by changes (0.1343ms)\n✔ analysis handles empty documents (0.7879ms)\n✔ detects an explicit deadline and requirement (2.9496ms)\n✔ optional and negated requirements do not trigger (0.2394ms)\n✔ optional wording does not suppress a requirement in a separate clause (1.1364ms)\n✔ recognises application closing dates and excludes cancelled or unannounced deadlines (0.1328ms)\n✔ ordinary dates alone do not trigger a deadline (0.4224ms)\n✔ links signals to their source block (0.5927ms)\n✔ TXT parsing preserves text and heading order (1.6864ms)\n✔ empty blocks are discarded and stable ids assigned (0.6829ms)\n✔ demo document is structured and realistic (0.5338ms)\n✔ TXT fixture import preserves short section labels as headings (3.1508ms)\n✔ rejects empty or unsupported documents before parsing (0.9533ms)\nℹ tests 15\nℹ suites 0\nℹ pass 15\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 138.8073\n",
+      "stderr": ""
+    },
+    {
+      "command": "npm run test:browser",
+      "exitCode": 0,
+      "counts": {
+        "tests": 8,
+        "pass": 8,
+        "fail": 0,
+        "skipped": 0
+      },
+      "stdout": "\n> document-aware-adaptive-reader@0.1.0 test:browser\n> node --test tests/browser.test.mjs\n\n✔ TXT fixture imports in the production app without uploads (409.4701ms)\n✔ DOCX fixture imports in the production app without uploads (322.9958ms)\n✔ PDF fixture imports in the production app without uploads (406.9169ms)\n✔ Word import keeps inline formatting text and nested items in reading order (274.6743ms)\n✔ PDF import accepts short text and rejects genuinely textless pages (460.0164ms)\n✔ invalid PDF shows an error and a later import can succeed (469.1449ms)\n✔ opening a sample or clearing the reader supersedes a pending import (285.6179ms)\n✔ keyboard outline navigation focuses the source without adding paragraph tab stops (319.206ms)\nℹ tests 8\nℹ suites 0\nℹ pass 8\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 3524.4932\n",
+      "stderr": ""
+    },
+    {
+      "command": "node --test experiments/evaluation/adaptation.test.mjs",
+      "exitCode": 0,
+      "counts": {
+        "tests": 12,
+        "pass": 12,
+        "fail": 0,
+        "skipped": 0
+      },
+      "stdout": "✔ standard fallback (0.8958ms)\n✔ average equal to threshold (0.1053ms)\n✔ average above threshold (0.0818ms)\n✔ one long paragraph (0.0897ms)\n✔ two long paragraphs (0.0907ms)\n✔ 600 words and one heading (0.0737ms)\n✔ 601 words and one heading (0.0893ms)\n✔ 601 words and two headings (0.0813ms)\n✔ density wins over limited headings (0.0947ms)\n✔ 351 characters counts as long while 350 does not (3.5074ms)\n✔ manual false and zero override guided preset without changing later defaults (0.6863ms)\n✔ settings preserve content, profile switches discard overrides, and import and clear reset the reader (664.761ms)\nℹ tests 12\nℹ suites 0\nℹ pass 12\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 1230.9412\n",
+      "stderr": ""
+    },
+    {
+      "command": "npm audit",
+      "exitCode": 0,
+      "counts": {},
+      "stdout": "found 0 vulnerabilities\n",
+      "stderr": ""
+    },
+    {
+      "command": "npm run test:accessibility",
+      "exitCode": 1,
+      "counts": {
+        "tests": 13,
+        "pass": 12,
+        "fail": 1,
+        "skipped": 0
+      },
+      "stdout": "\n> document-aware-adaptive-reader@0.1.0 test:accessibility\n> node --test tests/accessibility.test.mjs\n\n✔ axe original state: desktop-welcome (555.3427ms)\n✔ axe original state: desktop-guided-signals (719.3521ms)\n✔ axe original state: mobile-high-contrast (723.3601ms)\n✔ reader theme with focus, signals and typography overrides: Warm paper (951.3563ms)\n✔ reader theme with focus, signals and typography overrides: White (974.5625ms)\n✔ reader theme with focus, signals and typography overrides: Dark (992.2965ms)\n✔ reader theme with focus, signals and typography overrides: High contrast (978.6707ms)\n✔ axe covers PDF warning and invalid import error (772.2935ms)\n✔ keyboard skip link, outline jump and settings show visible focus (279.4531ms)\n✖ icon and switch colours remain distinguishable in enabled states (172.3794ms)\n✔ forced colours preserve focus, flag markers and switch state (485.1683ms)\n✔ Chromium browser zoom and WCAG text-spacing overrides at 200% (1195.0615ms)\n✔ Chromium browser zoom and WCAG text-spacing overrides at 400% (1157.7771ms)\nℹ tests 13\nℹ suites 0\nℹ pass 12\nℹ fail 1\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 10551.9915\n\n✖ failing tests:\n\ntest at tests\\accessibility.test.mjs:193:1\n✖ icon and switch colours remain distinguishable in enabled states (172.3794ms)\n  locator.evaluate: TypeError: Cannot read properties of null (reading 'slice')\n      at rgb (eval at evaluate (:370:30), <anonymous>:2:51)\n      at eval (eval at evaluate (:370:30), <anonymous>:3:15)\n      at UtilityScript.evaluate (<anonymous>:372:16)\n      at UtilityScript.<anonymous> (<anonymous>:1:44)\n      at check (C:\\Users\\zaeza\\OneDrive\\Desktop\\University\\Advanced Software Development\\Assignments\\Clearpath\\document-aware-reader\\tests\\accessibility.test.mjs:197:96)\n      at TestContext.<anonymous> (C:\\Users\\zaeza\\OneDrive\\Desktop\\University\\Advanced Software Development\\Assignments\\Clearpath\\document-aware-reader\\tests\\accessibility.test.mjs:204:44) {\n    log: []\n  }\n",
+      "stderr": ""
+    }
+  ]
+}

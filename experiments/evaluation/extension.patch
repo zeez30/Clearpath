@@ -1,0 +1,67 @@
+diff --git a/src/core/adaptation.ts b/src/core/adaptation.ts
+--- a/src/core/adaptation.ts
++++ b/src/core/adaptation.ts
+@@ -20,6 +20,7 @@ export function analyseDocument(document: ReadingDocument): DocumentAnalysis {
+     words,
+     headings: document.blocks.filter(block => block.kind === 'heading').length,
+     paragraphs: paragraphs.length,
++    listItems: paragraphs.filter(block => block.kind === 'list').length,
+     longParagraphs: lengths.filter(length => length > 350).length,
+     averageParagraphLength: lengths.length ? lengths.reduce((a, b) => a + b, 0) / lengths.length : 0,
+     signals: detectSignals(document.blocks)
+@@ -34,6 +35,9 @@ export function suggestAdaptation(analysis: DocumentAnalysis): AdaptationSuggest
+   if (analysis.words > 600 && analysis.headings < 2) {
+     return { profile: 'guided', reason: 'This document has limited section headings. A narrower guided reading layout may help navigation.' };
+   }
++  if (analysis.listItems >= 6 && analysis.listItems * 2 >= analysis.paragraphs) {
++    return { profile: 'guided', reason: 'This document contains many list items. Guided reading can present them one block at a time.' };
++  }
+   return { profile: 'standard', reason: 'The standard layout is a reasonable starting point. You can adjust any setting.' };
+ }
+ 
+diff --git a/src/core/types.ts b/src/core/types.ts
+--- a/src/core/types.ts
++++ b/src/core/types.ts
+@@ -26,6 +26,7 @@ export type DocumentAnalysis = {
+   words: number;
+   headings: number;
+   paragraphs: number;
++  listItems: number;
+   longParagraphs: number;
+   averageParagraphLength: number;
+   signals: DetectedSignal[];
+diff --git a/src/core/adaptation.test.ts b/src/core/adaptation.test.ts
+--- a/src/core/adaptation.test.ts
++++ b/src/core/adaptation.test.ts
+@@ -19,6 +19,31 @@ test('default preset is not mutated by changes', () => {
+   getEffectiveSettings('guided',{width:99});
+   assert.equal(PROFILE_SETTINGS.guided.width,original);
+ });
++function listDocument(items: number, prose: number) {
++  return createDocument('checklist', 'txt', [
++    ...Array.from({length:items}, () => ({kind:'list' as const, text:'Inspect the item.'})),
++    ...Array.from({length:prose}, () => ({kind:'paragraph' as const, text:'Read the note.'}))
++  ]);
++}
++test('list density matches at six items and exactly half the reading blocks', () => {
++  const analysis = analyseDocument(listDocument(6, 6));
++  assert.equal(analysis.listItems, 6);
++  assert.match(suggestAdaptation(analysis).reason, /many list items/);
++});
++test('list density falls back below either threshold', () => {
++  assert.equal(suggestAdaptation(analyseDocument(listDocument(5, 0))).profile, 'standard');
++  assert.equal(suggestAdaptation(analyseDocument(listDocument(6, 7))).profile, 'standard');
++});
++test('existing rules retain precedence over the list rule', () => {
++  const analysis = analyseDocument(listDocument(6, 0));
++  assert.match(suggestAdaptation({...analysis, longParagraphs:2}).reason, /long passages/);
++  assert.match(suggestAdaptation({...analysis, words:601}).reason, /limited section headings/);
++});
++test('manual overrides apply to the suggested list profile', () => {
++  const {profile} = suggestAdaptation(analyseDocument(listDocument(6, 6)));
++  assert.equal(getEffectiveSettings(profile, {focus:false, width:85}).focus, false);
++  assert.equal(getEffectiveSettings(profile, {focus:false, width:85}).width, 85);
++});
+ test('analysis handles empty documents', () => {
+   const analysis = analyseDocument(createDocument('empty','txt',[]));
+   assert.equal(analysis.averageParagraphLength,0);

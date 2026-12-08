@@ -1,0 +1,1229 @@
+{
+  "environment": {
+    "runAt": "2026-12-08T12:32:59.156Z",
+    "browser": "159.0.8154.6",
+    "headless": true,
+    "platform": "win32",
+    "arch": "x64",
+    "release": "10.0.26200",
+    "os": "Windows 11 Home",
+    "cpu": "AMD Ryzen 5 5500                               ",
+    "logicalCpus": 12,
+    "ramBytes": 16962686976,
+    "node": "v24.18.0"
+  },
+  "manifestSha256": "3b4fb8792a32d21ff72d264931eca0f469b4a077a53eb7e0547cf41c9a779ed5",
+  "extraction": [
+    {
+      "file": "notice.txt",
+      "reference": [
+        {
+          "kind": "heading",
+          "text": "DEPOT NOTICE"
+        },
+        {
+          "kind": "paragraph",
+          "text": "The east gate will remain open during the repair."
+        },
+        {
+          "kind": "heading",
+          "text": "Collections"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Collect issued equipment from the side desk."
+        }
+      ],
+      "sha256": "a96661c6712b6b98618695b19462e52caad493cedce1ddfe6d58d10ecd6c97d8",
+      "doc": {
+        "name": "notice.txt",
+        "format": "txt",
+        "warnings": [],
+        "blocks": [
+          {
+            "kind": "heading",
+            "text": "DEPOT NOTICE",
+            "level": 2,
+            "id": "block-0"
+          },
+          {
+            "kind": "paragraph",
+            "text": "The east gate will remain open during the repair.",
+            "id": "block-1"
+          },
+          {
+            "kind": "heading",
+            "text": "Collections",
+            "level": 2,
+            "id": "block-2"
+          },
+          {
+            "kind": "paragraph",
+            "text": "Collect issued equipment from the side desk.",
+            "id": "block-3"
+          }
+        ]
+      },
+      "words": 19,
+      "timings": {
+        "fileRead": 0.2999999523162842,
+        "import": 1.1000001430511475,
+        "extractionResidual": 0.8000001907348633,
+        "analysisIncludingDetection": 1.0999999046325684,
+        "adaptation": 0.09999990463256836,
+        "adaptivePipeline": 1.1999998092651367,
+        "detectionStandalone": 0
+      },
+      "metrics": {
+        "expectedTokens": 19,
+        "actualTokens": 19,
+        "retained": 19,
+        "retention": 1,
+        "extraTokens": 0,
+        "matchedHeadings": 2,
+        "expectedHeadings": [
+          "DEPOT NOTICE",
+          "Collections"
+        ],
+        "actualHeadings": [
+          "DEPOT NOTICE",
+          "Collections"
+        ],
+        "headingPrecision": 1,
+        "headingRecall": 1,
+        "inversions": [],
+        "missingOrFragmentedPassages": []
+      },
+      "expectedErrorMatched": null
+    },
+    {
+      "file": "checklist.txt",
+      "reference": [
+        {
+          "kind": "heading",
+          "text": "CHECKLIST"
+        },
+        {
+          "kind": "list",
+          "text": "Count all protective jackets"
+        },
+        {
+          "kind": "list",
+          "text": "Sign the green register"
+        },
+        {
+          "kind": "list",
+          "text": "Return the cabinet key"
+        },
+        {
+          "kind": "paragraph",
+          "text": "The supervisor will review the completed register."
+        }
+      ],
+      "sha256": "906279ae7e56d386c54361fad76ae5b8fa2bb33b55bbf4749c13b332633650e0",
+      "doc": {
+        "name": "checklist.txt",
+        "format": "txt",
+        "warnings": [],
+        "blocks": [
+          {
+            "kind": "heading",
+            "text": "CHECKLIST",
+            "level": 2,
+            "id": "block-0"
+          },
+          {
+            "kind": "list",
+            "text": "Count all protective jackets",
+            "id": "block-1"
+          },
+          {
+            "kind": "list",
+            "text": "Sign the green register",
+            "id": "block-2"
+          },
+          {
+            "kind": "list",
+            "text": "Return the cabinet key",
+            "id": "block-3"
+          },
+          {
+            "kind": "paragraph",
+            "text": "The supervisor will review the completed register.",
+            "id": "block-4"
+          }
+        ]
+      },
+      "words": 20,
+      "timings": {
+        "fileRead": 0.20000004768371582,
+        "import": 0.2999999523162842,
+        "extractionResidual": 0.09999990463256836,
+        "analysisIncludingDetection": 0,
+        "adaptation": 0,
+        "adaptivePipeline": 0,
+        "detectionStandalone": 0
+      },
+      "metrics": {
+        "expectedTokens": 20,
+        "actualTokens": 20,
+        "retained": 20,
+        "retention": 1,
+        "extraTokens": 0,
+        "matchedHeadings": 1,
+        "expectedHeadings": [
+          "CHECKLIST"
+        ],
+        "actualHeadings": [
+          "CHECKLIST"
+        ],
+        "headingPrecision": 1,
+        "headingRecall": 1,
+        "inversions": [],
+        "missingOrFragmentedPassages": []
+      },
+      "expectedErrorMatched": null
+    },
+    {
+      "file": "wrapped.txt",
+      "reference": [
+        {
+          "kind": "heading",
+          "text": "SERVICE UPDATE"
+        },
+        {
+          "kind": "paragraph",
+          "text": "The workshop is moving to the west yard and the gate code will be available from the supervisor before each shift. Keep the delivery entrance clear during the transfer."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Drivers can collect a revised site map at the reception desk."
+        }
+      ],
+      "sha256": "ff4cf6d05a38ea60c9da285867e15fc95fd04645aacd81c3fb3bcfd5b3765ed9",
+      "doc": {
+        "name": "wrapped.txt",
+        "format": "txt",
+        "warnings": [],
+        "blocks": [
+          {
+            "kind": "heading",
+            "text": "SERVICE UPDATE",
+            "level": 2,
+            "id": "block-0"
+          },
+          {
+            "kind": "paragraph",
+            "text": "The workshop is moving to the west yard and the gate code will be available from the supervisor before each shift. Keep the delivery entrance clear during the transfer.",
+            "id": "block-1"
+          },
+          {
+            "kind": "paragraph",
+            "text": "Drivers can collect a revised site map at the reception desk.",
+            "id": "block-2"
+          }
+        ]
+      },
+      "words": 42,
+      "timings": {
+        "fileRead": 0.2999999523162842,
+        "import": 0.39999985694885254,
+        "extractionResidual": 0.09999990463256836,
+        "analysisIncludingDetection": 0,
+        "adaptation": 0,
+        "adaptivePipeline": 0,
+        "detectionStandalone": 0
+      },
+      "metrics": {
+        "expectedTokens": 42,
+        "actualTokens": 42,
+        "retained": 42,
+        "retention": 1,
+        "extraTokens": 0,
+        "matchedHeadings": 1,
+        "expectedHeadings": [
+          "SERVICE UPDATE"
+        ],
+        "actualHeadings": [
+          "SERVICE UPDATE"
+        ],
+        "headingPrecision": 1,
+        "headingRecall": 1,
+        "inversions": [],
+        "missingOrFragmentedPassages": []
+      },
+      "expectedErrorMatched": null
+    },
+    {
+      "file": "unstructured.txt",
+      "reference": [
+        {
+          "kind": "paragraph",
+          "text": "Water levels fell steadily overnight."
+        },
+        {
+          "kind": "paragraph",
+          "text": "A second reading is expected tomorrow."
+        },
+        {
+          "kind": "paragraph",
+          "text": "The new sensor is ready."
+        }
+      ],
+      "sha256": "856080bafc55b885e3a88efe00be525f6ba5c480da7e285c03d13c03fedc18d9",
+      "doc": {
+        "name": "unstructured.txt",
+        "format": "txt",
+        "warnings": [],
+        "blocks": [
+          {
+            "kind": "paragraph",
+            "text": "Water levels fell steadily overnight.",
+            "id": "block-0"
+          },
+          {
+            "kind": "paragraph",
+            "text": "A second reading is expected tomorrow.",
+            "id": "block-1"
+          },
+          {
+            "kind": "paragraph",
+            "text": "The new sensor is ready.",
+            "id": "block-2"
+          }
+        ]
+      },
+      "words": 16,
+      "timings": {
+        "fileRead": 0.2999999523162842,
+        "import": 0.2999999523162842,
+        "extractionResidual": 0,
+        "analysisIncludingDetection": 0,
+        "adaptation": 0,
+        "adaptivePipeline": 0,
+        "detectionStandalone": 0
+      },
+      "metrics": {
+        "expectedTokens": 16,
+        "actualTokens": 16,
+        "retained": 16,
+        "retention": 1,
+        "extraTokens": 0,
+        "matchedHeadings": 0,
+        "expectedHeadings": [],
+        "actualHeadings": [],
+        "headingPrecision": null,
+        "headingRecall": null,
+        "inversions": [],
+        "missingOrFragmentedPassages": []
+      },
+      "expectedErrorMatched": null
+    },
+    {
+      "file": "unicode.txt",
+      "reference": [
+        {
+          "kind": "heading",
+          "text": "RÉSUMÉ"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Les élèves apportent leur matériel."
+        },
+        {
+          "kind": "list",
+          "text": "Réserver une salle"
+        },
+        {
+          "kind": "paragraph",
+          "text": "La réunion commence à midi."
+        }
+      ],
+      "sha256": "d25a10b304691d0d080bbb2e73bce204ea1bbdcbba46e83007a4686f893577dc",
+      "doc": {
+        "name": "unicode.txt",
+        "format": "txt",
+        "warnings": [],
+        "blocks": [
+          {
+            "kind": "heading",
+            "text": "RÉSUMÉ",
+            "level": 2,
+            "id": "block-0"
+          },
+          {
+            "kind": "paragraph",
+            "text": "Les élèves apportent leur matériel.",
+            "id": "block-1"
+          },
+          {
+            "kind": "list",
+            "text": "Réserver une salle",
+            "id": "block-2"
+          },
+          {
+            "kind": "paragraph",
+            "text": "La réunion commence à midi.",
+            "id": "block-3"
+          }
+        ]
+      },
+      "words": 13,
+      "timings": {
+        "fileRead": 0.2999999523162842,
+        "import": 0.2999999523162842,
+        "extractionResidual": 0,
+        "analysisIncludingDetection": 0,
+        "adaptation": 0,
+        "adaptivePipeline": 0,
+        "detectionStandalone": 0
+      },
+      "metrics": {
+        "expectedTokens": 14,
+        "actualTokens": 14,
+        "retained": 14,
+        "retention": 1,
+        "extraTokens": 0,
+        "matchedHeadings": 1,
+        "expectedHeadings": [
+          "RÉSUMÉ"
+        ],
+        "actualHeadings": [
+          "RÉSUMÉ"
+        ],
+        "headingPrecision": 1,
+        "headingRecall": 1,
+        "inversions": [],
+        "missingOrFragmentedPassages": []
+      },
+      "expectedErrorMatched": null
+    },
+    {
+      "file": "notice.docx",
+      "reference": [
+        {
+          "kind": "heading",
+          "text": "DEPOT NOTICE"
+        },
+        {
+          "kind": "paragraph",
+          "text": "The east gate will remain open during the repair."
+        },
+        {
+          "kind": "heading",
+          "text": "Collections"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Collect issued equipment from the side desk."
+        }
+      ],
+      "sha256": "25ea2b9b65a3888b6eb19c8159440271bb0ef4ad3a5bbe40cde12f7255012e83",
+      "doc": {
+        "name": "notice.docx",
+        "format": "docx",
+        "warnings": [],
+        "blocks": [
+          {
+            "kind": "heading",
+            "text": "DEPOT NOTICE",
+            "level": 1,
+            "id": "block-0"
+          },
+          {
+            "kind": "paragraph",
+            "text": "The east gate will remain open during the repair.",
+            "id": "block-1"
+          },
+          {
+            "kind": "heading",
+            "text": "Collections",
+            "level": 1,
+            "id": "block-2"
+          },
+          {
+            "kind": "paragraph",
+            "text": "Collect issued equipment from the side desk.",
+            "id": "block-3"
+          }
+        ]
+      },
+      "words": 19,
+      "timings": {
+        "fileRead": 0.39999985694885254,
+        "import": 90.79999995231628,
+        "extractionResidual": 90.40000009536743,
+        "analysisIncludingDetection": 0,
+        "adaptation": 0,
+        "adaptivePipeline": 0,
+        "detectionStandalone": 0
+      },
+      "metrics": {
+        "expectedTokens": 19,
+        "actualTokens": 19,
+        "retained": 19,
+        "retention": 1,
+        "extraTokens": 0,
+        "matchedHeadings": 2,
+        "expectedHeadings": [
+          "DEPOT NOTICE",
+          "Collections"
+        ],
+        "actualHeadings": [
+          "DEPOT NOTICE",
+          "Collections"
+        ],
+        "headingPrecision": 1,
+        "headingRecall": 1,
+        "inversions": [],
+        "missingOrFragmentedPassages": []
+      },
+      "expectedErrorMatched": null
+    },
+    {
+      "file": "checklist.docx",
+      "reference": [
+        {
+          "kind": "heading",
+          "text": "CHECKLIST"
+        },
+        {
+          "kind": "list",
+          "text": "Count all protective jackets"
+        },
+        {
+          "kind": "list",
+          "text": "Sign the green register"
+        },
+        {
+          "kind": "list",
+          "text": "Return the cabinet key"
+        },
+        {
+          "kind": "paragraph",
+          "text": "The supervisor will review the completed register."
+        }
+      ],
+      "sha256": "c5d42c71ce10ada6188958a9cf5643e786b578430dedc557abfae76b99727470",
+      "doc": {
+        "name": "checklist.docx",
+        "format": "docx",
+        "warnings": [],
+        "blocks": [
+          {
+            "kind": "heading",
+            "text": "CHECKLIST",
+            "level": 1,
+            "id": "block-0"
+          },
+          {
+            "kind": "list",
+            "text": "Count all protective jackets",
+            "id": "block-1"
+          },
+          {
+            "kind": "list",
+            "text": "Sign the green register",
+            "id": "block-2"
+          },
+          {
+            "kind": "list",
+            "text": "Return the cabinet key",
+            "id": "block-3"
+          },
+          {
+            "kind": "paragraph",
+            "text": "The supervisor will review the completed register.",
+            "id": "block-4"
+          }
+        ]
+      },
+      "words": 20,
+      "timings": {
+        "fileRead": 0.3000001907348633,
+        "import": 38.89999985694885,
+        "extractionResidual": 38.59999966621399,
+        "analysisIncludingDetection": 0.10000014305114746,
+        "adaptation": 0,
+        "adaptivePipeline": 0.10000014305114746,
+        "detectionStandalone": 0
+      },
+      "metrics": {
+        "expectedTokens": 20,
+        "actualTokens": 20,
+        "retained": 20,
+        "retention": 1,
+        "extraTokens": 0,
+        "matchedHeadings": 1,
+        "expectedHeadings": [
+          "CHECKLIST"
+        ],
+        "actualHeadings": [
+          "CHECKLIST"
+        ],
+        "headingPrecision": 1,
+        "headingRecall": 1,
+        "inversions": [],
+        "missingOrFragmentedPassages": []
+      },
+      "expectedErrorMatched": null
+    },
+    {
+      "file": "wrapped.docx",
+      "reference": [
+        {
+          "kind": "heading",
+          "text": "SERVICE UPDATE"
+        },
+        {
+          "kind": "paragraph",
+          "text": "The workshop is moving to the west yard and the gate code will be available from the supervisor before each shift. Keep the delivery entrance clear during the transfer."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Drivers can collect a revised site map at the reception desk."
+        }
+      ],
+      "sha256": "b7380adedf7407a08bb7df364e2ebf8ef0bbe0c7bf3cbdd974a5c906c5a84ba5",
+      "doc": {
+        "name": "wrapped.docx",
+        "format": "docx",
+        "warnings": [],
+        "blocks": [
+          {
+            "kind": "heading",
+            "text": "SERVICE UPDATE",
+            "level": 1,
+            "id": "block-0"
+          },
+          {
+            "kind": "paragraph",
+            "text": "The workshop is moving to the west yard and the gate code will be available from the supervisor before each shift. Keep the delivery entrance clear during the transfer.",
+            "id": "block-1"
+          },
+          {
+            "kind": "paragraph",
+            "text": "Drivers can collect a revised site map at the reception desk.",
+            "id": "block-2"
+          }
+        ]
+      },
+      "words": 42,
+      "timings": {
+        "fileRead": 0.39999985694885254,
+        "import": 36.299999952316284,
+        "extractionResidual": 35.90000009536743,
+        "analysisIncludingDetection": 0.09999990463256836,
+        "adaptation": 0,
+        "adaptivePipeline": 0.09999990463256836,
+        "detectionStandalone": 0
+      },
+      "metrics": {
+        "expectedTokens": 42,
+        "actualTokens": 42,
+        "retained": 42,
+        "retention": 1,
+        "extraTokens": 0,
+        "matchedHeadings": 1,
+        "expectedHeadings": [
+          "SERVICE UPDATE"
+        ],
+        "actualHeadings": [
+          "SERVICE UPDATE"
+        ],
+        "headingPrecision": 1,
+        "headingRecall": 1,
+        "inversions": [],
+        "missingOrFragmentedPassages": []
+      },
+      "expectedErrorMatched": null
+    },
+    {
+      "file": "unstructured.docx",
+      "reference": [
+        {
+          "kind": "paragraph",
+          "text": "Water levels fell steadily overnight."
+        },
+        {
+          "kind": "paragraph",
+          "text": "A second reading is expected tomorrow."
+        },
+        {
+          "kind": "paragraph",
+          "text": "The new sensor is ready."
+        }
+      ],
+      "sha256": "bd67698102bba5360d128e10d3bb3a84f3f26cf29914a346fe29bf2589cfa0aa",
+      "doc": {
+        "name": "unstructured.docx",
+        "format": "docx",
+        "warnings": [],
+        "blocks": [
+          {
+            "kind": "paragraph",
+            "text": "Water levels fell steadily overnight.",
+            "id": "block-0"
+          },
+          {
+            "kind": "paragraph",
+            "text": "A second reading is expected tomorrow.",
+            "id": "block-1"
+          },
+          {
+            "kind": "paragraph",
+            "text": "The new sensor is ready.",
+            "id": "block-2"
+          }
+        ]
+      },
+      "words": 16,
+      "timings": {
+        "fileRead": 0.2999999523162842,
+        "import": 30.40000009536743,
+        "extractionResidual": 30.100000143051147,
+        "analysisIncludingDetection": 0,
+        "adaptation": 0,
+        "adaptivePipeline": 0,
+        "detectionStandalone": 0
+      },
+      "metrics": {
+        "expectedTokens": 16,
+        "actualTokens": 16,
+        "retained": 16,
+        "retention": 1,
+        "extraTokens": 0,
+        "matchedHeadings": 0,
+        "expectedHeadings": [],
+        "actualHeadings": [],
+        "headingPrecision": null,
+        "headingRecall": null,
+        "inversions": [],
+        "missingOrFragmentedPassages": []
+      },
+      "expectedErrorMatched": null
+    },
+    {
+      "file": "table.docx",
+      "reference": [
+        {
+          "kind": "heading",
+          "text": "STOCK REGISTER"
+        },
+        {
+          "kind": "table",
+          "text": "Crate A | Twelve filters"
+        },
+        {
+          "kind": "table",
+          "text": "Crate B | Nine valves"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Check the seals before signing for the shipment."
+        }
+      ],
+      "sha256": "5cd5b9e3edb457bf5cc5bc31cb7a1123a45f9019577922bc7630a093bed36f4a",
+      "doc": {
+        "name": "table.docx",
+        "format": "docx",
+        "warnings": [],
+        "blocks": [
+          {
+            "kind": "heading",
+            "text": "STOCK REGISTER",
+            "level": 1,
+            "id": "block-0"
+          },
+          {
+            "kind": "paragraph",
+            "text": "Crate A | Twelve filters",
+            "id": "block-1"
+          },
+          {
+            "kind": "paragraph",
+            "text": "Crate B | Nine valves",
+            "id": "block-2"
+          },
+          {
+            "kind": "paragraph",
+            "text": "Check the seals before signing for the shipment.",
+            "id": "block-3"
+          }
+        ]
+      },
+      "words": 18,
+      "timings": {
+        "fileRead": 0.20000004768371582,
+        "import": 33.40000009536743,
+        "extractionResidual": 33.200000047683716,
+        "analysisIncludingDetection": 0,
+        "adaptation": 0,
+        "adaptivePipeline": 0,
+        "detectionStandalone": 0
+      },
+      "metrics": {
+        "expectedTokens": 18,
+        "actualTokens": 18,
+        "retained": 18,
+        "retention": 1,
+        "extraTokens": 0,
+        "matchedHeadings": 1,
+        "expectedHeadings": [
+          "STOCK REGISTER"
+        ],
+        "actualHeadings": [
+          "STOCK REGISTER"
+        ],
+        "headingPrecision": 1,
+        "headingRecall": 1,
+        "inversions": [],
+        "missingOrFragmentedPassages": []
+      },
+      "expectedErrorMatched": null
+    },
+    {
+      "file": "notice.pdf",
+      "reference": [
+        {
+          "kind": "heading",
+          "text": "DEPOT NOTICE"
+        },
+        {
+          "kind": "paragraph",
+          "text": "The east gate will remain open during the repair."
+        },
+        {
+          "kind": "heading",
+          "text": "Collections"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Collect issued equipment from the side desk."
+        }
+      ],
+      "sha256": "55e8154c229cce13c0c24619689d82a040f02cd563aac68ea3de085179bc8cc0",
+      "doc": {
+        "name": "notice.pdf",
+        "format": "pdf",
+        "warnings": [
+          "PDF reading order can be incorrect for columns, tables and complex layouts. Check the original document before relying on detected information."
+        ],
+        "blocks": [
+          {
+            "kind": "heading",
+            "text": "DEPOT NOTICE",
+            "page": 1,
+            "level": 2,
+            "id": "block-0"
+          },
+          {
+            "kind": "paragraph",
+            "text": "The east gate will remain open during the repair.",
+            "page": 1,
+            "id": "block-1"
+          },
+          {
+            "kind": "paragraph",
+            "text": "Collections",
+            "page": 1,
+            "id": "block-2"
+          },
+          {
+            "kind": "paragraph",
+            "text": "Collect issued equipment from the side desk.",
+            "page": 1,
+            "id": "block-3"
+          }
+        ]
+      },
+      "words": 19,
+      "timings": {
+        "fileRead": 0.20000004768371582,
+        "import": 130.09999990463257,
+        "extractionResidual": 129.89999985694885,
+        "analysisIncludingDetection": 0,
+        "adaptation": 0,
+        "adaptivePipeline": 0,
+        "detectionStandalone": 0
+      },
+      "metrics": {
+        "expectedTokens": 19,
+        "actualTokens": 19,
+        "retained": 19,
+        "retention": 1,
+        "extraTokens": 0,
+        "matchedHeadings": 1,
+        "expectedHeadings": [
+          "DEPOT NOTICE",
+          "Collections"
+        ],
+        "actualHeadings": [
+          "DEPOT NOTICE"
+        ],
+        "headingPrecision": 1,
+        "headingRecall": 0.5,
+        "inversions": [],
+        "missingOrFragmentedPassages": []
+      },
+      "expectedErrorMatched": null
+    },
+    {
+      "file": "checklist.pdf",
+      "reference": [
+        {
+          "kind": "heading",
+          "text": "CHECKLIST"
+        },
+        {
+          "kind": "list",
+          "text": "Count all protective jackets"
+        },
+        {
+          "kind": "list",
+          "text": "Sign the green register"
+        },
+        {
+          "kind": "list",
+          "text": "Return the cabinet key"
+        },
+        {
+          "kind": "paragraph",
+          "text": "The supervisor will review the completed register."
+        }
+      ],
+      "sha256": "f300c22ad96aac1992503548bb45f34e5c337efefa45a2b13fe29ed853f989ca",
+      "doc": {
+        "name": "checklist.pdf",
+        "format": "pdf",
+        "warnings": [
+          "PDF reading order can be incorrect for columns, tables and complex layouts. Check the original document before relying on detected information."
+        ],
+        "blocks": [
+          {
+            "kind": "heading",
+            "text": "CHECKLIST",
+            "page": 1,
+            "level": 2,
+            "id": "block-0"
+          },
+          {
+            "kind": "paragraph",
+            "text": "- Count all protective jackets",
+            "page": 1,
+            "id": "block-1"
+          },
+          {
+            "kind": "paragraph",
+            "text": "- Sign the green register",
+            "page": 1,
+            "id": "block-2"
+          },
+          {
+            "kind": "paragraph",
+            "text": "- Return the cabinet key",
+            "page": 1,
+            "id": "block-3"
+          },
+          {
+            "kind": "paragraph",
+            "text": "The supervisor will review the completed register.",
+            "page": 1,
+            "id": "block-4"
+          }
+        ]
+      },
+      "words": 20,
+      "timings": {
+        "fileRead": 0.20000004768371582,
+        "import": 67.5,
+        "extractionResidual": 67.29999995231628,
+        "analysisIncludingDetection": 0,
+        "adaptation": 0,
+        "adaptivePipeline": 0,
+        "detectionStandalone": 0
+      },
+      "metrics": {
+        "expectedTokens": 20,
+        "actualTokens": 20,
+        "retained": 20,
+        "retention": 1,
+        "extraTokens": 0,
+        "matchedHeadings": 1,
+        "expectedHeadings": [
+          "CHECKLIST"
+        ],
+        "actualHeadings": [
+          "CHECKLIST"
+        ],
+        "headingPrecision": 1,
+        "headingRecall": 1,
+        "inversions": [],
+        "missingOrFragmentedPassages": []
+      },
+      "expectedErrorMatched": null
+    },
+    {
+      "file": "wrapped.pdf",
+      "reference": [
+        {
+          "kind": "heading",
+          "text": "SERVICE UPDATE"
+        },
+        {
+          "kind": "paragraph",
+          "text": "The workshop is moving to the west yard and the gate code will be available from the supervisor before each shift. Keep the delivery entrance clear during the transfer."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Drivers can collect a revised site map at the reception desk."
+        }
+      ],
+      "sha256": "831811c174ed78268e96f66b797abd4f3d3ba5a9d697e4ef65b2c01a1945c742",
+      "doc": {
+        "name": "wrapped.pdf",
+        "format": "pdf",
+        "warnings": [
+          "PDF reading order can be incorrect for columns, tables and complex layouts. Check the original document before relying on detected information."
+        ],
+        "blocks": [
+          {
+            "kind": "heading",
+            "text": "SERVICE UPDATE",
+            "page": 1,
+            "level": 2,
+            "id": "block-0"
+          },
+          {
+            "kind": "paragraph",
+            "text": "The workshop is moving to the west yard and the gate code will be available from the supervisor before each shift. Keep the delivery entrance clear during the transfer.",
+            "page": 1,
+            "id": "block-1"
+          },
+          {
+            "kind": "paragraph",
+            "text": "Drivers can collect a revised site map at the reception desk.",
+            "page": 1,
+            "id": "block-2"
+          }
+        ]
+      },
+      "words": 42,
+      "timings": {
+        "fileRead": 0.2999999523162842,
+        "import": 69.09999990463257,
+        "extractionResidual": 68.79999995231628,
+        "analysisIncludingDetection": 0,
+        "adaptation": 0,
+        "adaptivePipeline": 0,
+        "detectionStandalone": 0
+      },
+      "metrics": {
+        "expectedTokens": 42,
+        "actualTokens": 42,
+        "retained": 42,
+        "retention": 1,
+        "extraTokens": 0,
+        "matchedHeadings": 1,
+        "expectedHeadings": [
+          "SERVICE UPDATE"
+        ],
+        "actualHeadings": [
+          "SERVICE UPDATE"
+        ],
+        "headingPrecision": 1,
+        "headingRecall": 1,
+        "inversions": [],
+        "missingOrFragmentedPassages": []
+      },
+      "expectedErrorMatched": null
+    },
+    {
+      "file": "unstructured.pdf",
+      "reference": [
+        {
+          "kind": "paragraph",
+          "text": "Water levels fell steadily overnight."
+        },
+        {
+          "kind": "paragraph",
+          "text": "A second reading is expected tomorrow."
+        },
+        {
+          "kind": "paragraph",
+          "text": "The new sensor is ready."
+        }
+      ],
+      "sha256": "a9d3fda1276b579a5e6b17349c51fa15f604b75073eb010ec3b8d744f91da745",
+      "doc": {
+        "name": "unstructured.pdf",
+        "format": "pdf",
+        "warnings": [
+          "PDF reading order can be incorrect for columns, tables and complex layouts. Check the original document before relying on detected information."
+        ],
+        "blocks": [
+          {
+            "kind": "paragraph",
+            "text": "Water levels fell steadily overnight.",
+            "page": 1,
+            "id": "block-0"
+          },
+          {
+            "kind": "paragraph",
+            "text": "A second reading is expected tomorrow.",
+            "page": 1,
+            "id": "block-1"
+          },
+          {
+            "kind": "paragraph",
+            "text": "The new sensor is ready.",
+            "page": 1,
+            "id": "block-2"
+          }
+        ]
+      },
+      "words": 16,
+      "timings": {
+        "fileRead": 0.10000014305114746,
+        "import": 67.59999990463257,
+        "extractionResidual": 67.49999976158142,
+        "analysisIncludingDetection": 0,
+        "adaptation": 0,
+        "adaptivePipeline": 0,
+        "detectionStandalone": 0
+      },
+      "metrics": {
+        "expectedTokens": 16,
+        "actualTokens": 16,
+        "retained": 16,
+        "retention": 1,
+        "extraTokens": 0,
+        "matchedHeadings": 0,
+        "expectedHeadings": [],
+        "actualHeadings": [],
+        "headingPrecision": null,
+        "headingRecall": null,
+        "inversions": [],
+        "missingOrFragmentedPassages": []
+      },
+      "expectedErrorMatched": null
+    },
+    {
+      "file": "columns.pdf",
+      "reference": [
+        {
+          "kind": "heading",
+          "text": "LEFT COLUMN"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Collect the blue form."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Take it to the counter."
+        },
+        {
+          "kind": "heading",
+          "text": "RIGHT COLUMN"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Collect the red envelope."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Place it on the shelf."
+        }
+      ],
+      "sha256": "a3b76d490ac67d55d97825bb060a493e9a80c0fabda28094a56d71df66cd19e5",
+      "doc": {
+        "name": "columns.pdf",
+        "format": "pdf",
+        "warnings": [
+          "PDF reading order can be incorrect for columns, tables and complex layouts. Check the original document before relying on detected information."
+        ],
+        "blocks": [
+          {
+            "kind": "heading",
+            "text": "LEFT COLUMN RIGHT COLUMN",
+            "page": 1,
+            "level": 2,
+            "id": "block-0"
+          },
+          {
+            "kind": "paragraph",
+            "text": "Collect the blue form. Collect the red envelope.",
+            "page": 1,
+            "id": "block-1"
+          },
+          {
+            "kind": "paragraph",
+            "text": "Take it to the counter. Place it on the shelf.",
+            "page": 1,
+            "id": "block-2"
+          }
+        ]
+      },
+      "words": 22,
+      "timings": {
+        "fileRead": 0.20000004768371582,
+        "import": 66.60000014305115,
+        "extractionResidual": 66.40000009536743,
+        "analysisIncludingDetection": 0.09999990463256836,
+        "adaptation": 0,
+        "adaptivePipeline": 0.09999990463256836,
+        "detectionStandalone": 0
+      },
+      "metrics": {
+        "expectedTokens": 22,
+        "actualTokens": 22,
+        "retained": 22,
+        "retention": 1,
+        "extraTokens": 0,
+        "matchedHeadings": 0,
+        "expectedHeadings": [
+          "LEFT COLUMN",
+          "RIGHT COLUMN"
+        ],
+        "actualHeadings": [
+          "LEFT COLUMN RIGHT COLUMN"
+        ],
+        "headingPrecision": 0,
+        "headingRecall": 0,
+        "inversions": [
+          [
+            "Collect the blue form.",
+            "RIGHT COLUMN"
+          ],
+          [
+            "Take it to the counter.",
+            "RIGHT COLUMN"
+          ],
+          [
+            "Take it to the counter.",
+            "Collect the red envelope."
+          ]
+        ],
+        "missingOrFragmentedPassages": []
+      },
+      "expectedErrorMatched": null
+    },
+    {
+      "file": "image-only.pdf",
+      "expectedError": "no extractable text",
+      "sha256": "b67f02a5af8de70fe0cfa7484f0580c793f2f84b02fb4024a20b22254c3e9aa6",
+      "error": "This PDF contains no extractable text. Scanned PDFs require OCR and are not supported.",
+      "metrics": null,
+      "expectedErrorMatched": true
+    },
+    {
+      "file": "malformed.docx",
+      "expectedError": "zip",
+      "sha256": "83f2d975cc182f02a2e72dcc1b065654f15033ca6e04b50296f1f03c651d42b8",
+      "error": "Can't find end of central directory : is this a zip file ? If it is, see https://stuk.github.io/jszip/documentation/howto/read_zip.html",
+      "metrics": null,
+      "expectedErrorMatched": true
+    }
+  ]
+}

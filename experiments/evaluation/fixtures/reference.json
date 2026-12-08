@@ -1,0 +1,321 @@
+[
+  {
+    "file": "notice.txt",
+    "reference": [
+      {
+        "kind": "heading",
+        "text": "DEPOT NOTICE"
+      },
+      {
+        "kind": "paragraph",
+        "text": "The east gate will remain open during the repair."
+      },
+      {
+        "kind": "heading",
+        "text": "Collections"
+      },
+      {
+        "kind": "paragraph",
+        "text": "Collect issued equipment from the side desk."
+      }
+    ]
+  },
+  {
+    "file": "checklist.txt",
+    "reference": [
+      {
+        "kind": "heading",
+        "text": "CHECKLIST"
+      },
+      {
+        "kind": "list",
+        "text": "Count all protective jackets"
+      },
+      {
+        "kind": "list",
+        "text": "Sign the green register"
+      },
+      {
+        "kind": "list",
+        "text": "Return the cabinet key"
+      },
+      {
+        "kind": "paragraph",
+        "text": "The supervisor will review the completed register."
+      }
+    ]
+  },
+  {
+    "file": "wrapped.txt",
+    "reference": [
+      {
+        "kind": "heading",
+        "text": "SERVICE UPDATE"
+      },
+      {
+        "kind": "paragraph",
+        "text": "The workshop is moving to the west yard and the gate code will be available from the supervisor before each shift. Keep the delivery entrance clear during the transfer."
+      },
+      {
+        "kind": "paragraph",
+        "text": "Drivers can collect a revised site map at the reception desk."
+      }
+    ]
+  },
+  {
+    "file": "unstructured.txt",
+    "reference": [
+      {
+        "kind": "paragraph",
+        "text": "Water levels fell steadily overnight."
+      },
+      {
+        "kind": "paragraph",
+        "text": "A second reading is expected tomorrow."
+      },
+      {
+        "kind": "paragraph",
+        "text": "The new sensor is ready."
+      }
+    ]
+  },
+  {
+    "file": "unicode.txt",
+    "reference": [
+      {
+        "kind": "heading",
+        "text": "RÉSUMÉ"
+      },
+      {
+        "kind": "paragraph",
+        "text": "Les élèves apportent leur matériel."
+      },
+      {
+        "kind": "list",
+        "text": "Réserver une salle"
+      },
+      {
+        "kind": "paragraph",
+        "text": "La réunion commence à midi."
+      }
+    ]
+  },
+  {
+    "file": "notice.docx",
+    "reference": [
+      {
+        "kind": "heading",
+        "text": "DEPOT NOTICE"
+      },
+      {
+        "kind": "paragraph",
+        "text": "The east gate will remain open during the repair."
+      },
+      {
+        "kind": "heading",
+        "text": "Collections"
+      },
+      {
+        "kind": "paragraph",
+        "text": "Collect issued equipment from the side desk."
+      }
+    ]
+  },
+  {
+    "file": "checklist.docx",
+    "reference": [
+      {
+        "kind": "heading",
+        "text": "CHECKLIST"
+      },
+      {
+        "kind": "list",
+        "text": "Count all protective jackets"
+      },
+      {
+        "kind": "list",
+        "text": "Sign the green register"
+      },
+      {
+        "kind": "list",
+        "text": "Return the cabinet key"
+      },
+      {
+        "kind": "paragraph",
+        "text": "The supervisor will review the completed register."
+      }
+    ]
+  },
+  {
+    "file": "wrapped.docx",
+    "reference": [
+      {
+        "kind": "heading",
+        "text": "SERVICE UPDATE"
+      },
+      {
+        "kind": "paragraph",
+        "text": "The workshop is moving to the west yard and the gate code will be available from the supervisor before each shift. Keep the delivery entrance clear during the transfer."
+      },
+      {
+        "kind": "paragraph",
+        "text": "Drivers can collect a revised site map at the reception desk."
+      }
+    ]
+  },
+  {
+    "file": "unstructured.docx",
+    "reference": [
+      {
+        "kind": "paragraph",
+        "text": "Water levels fell steadily overnight."
+      },
+      {
+        "kind": "paragraph",
+        "text": "A second reading is expected tomorrow."
+      },
+      {
+        "kind": "paragraph",
+        "text": "The new sensor is ready."
+      }
+    ]
+  },
+  {
+    "file": "table.docx",
+    "reference": [
+      {
+        "kind": "heading",
+        "text": "STOCK REGISTER"
+      },
+      {
+        "kind": "table",
+        "text": "Crate A | Twelve filters"
+      },
+      {
+        "kind": "table",
+        "text": "Crate B | Nine valves"
+      },
+      {
+        "kind": "paragraph",
+        "text": "Check the seals before signing for the shipment."
+      }
+    ]
+  },
+  {
+    "file": "notice.pdf",
+    "reference": [
+      {
+        "kind": "heading",
+        "text": "DEPOT NOTICE"
+      },
+      {
+        "kind": "paragraph",
+        "text": "The east gate will remain open during the repair."
+      },
+      {
+        "kind": "heading",
+        "text": "Collections"
+      },
+      {
+        "kind": "paragraph",
+        "text": "Collect issued equipment from the side desk."
+      }
+    ]
+  },
+  {
+    "file": "checklist.pdf",
+    "reference": [
+      {
+        "kind": "heading",
+        "text": "CHECKLIST"
+      },
+      {
+        "kind": "list",
+        "text": "Count all protective jackets"
+      },
+      {
+        "kind": "list",
+        "text": "Sign the green register"
+      },
+      {
+        "kind": "list",
+        "text": "Return the cabinet key"
+      },
+      {
+        "kind": "paragraph",
+        "text": "The supervisor will review the completed register."
+      }
+    ]
+  },
+  {
+    "file": "wrapped.pdf",
+    "reference": [
+      {
+        "kind": "heading",
+        "text": "SERVICE UPDATE"
+      },
+      {
+        "kind": "paragraph",
+        "text": "The workshop is moving to the west yard and the gate code will be available from the supervisor before each shift. Keep the delivery entrance clear during the transfer."
+      },
+      {
+        "kind": "paragraph",
+        "text": "Drivers can collect a revised site map at the reception desk."
+      }
+    ]
+  },
+  {
+    "file": "unstructured.pdf",
+    "reference": [
+      {
+        "kind": "paragraph",
+        "text": "Water levels fell steadily overnight."
+      },
+      {
+        "kind": "paragraph",
+        "text": "A second reading is expected tomorrow."
+      },
+      {
+        "kind": "paragraph",
+        "text": "The new sensor is ready."
+      }
+    ]
+  },
+  {
+    "file": "columns.pdf",
+    "reference": [
+      {
+        "kind": "heading",
+        "text": "LEFT COLUMN"
+      },
+      {
+        "kind": "paragraph",
+        "text": "Collect the blue form."
+      },
+      {
+        "kind": "paragraph",
+        "text": "Take it to the counter."
+      },
+      {
+        "kind": "heading",
+        "text": "RIGHT COLUMN"
+      },
+      {
+        "kind": "paragraph",
+        "text": "Collect the red envelope."
+      },
+      {
+        "kind": "paragraph",
+        "text": "Place it on the shelf."
+      }
+    ]
+  },
+  {
+    "file": "image-only.pdf",
+    "expectedError": "no extractable text"
+  },
+  {
+    "file": "malformed.docx",
+    "expectedError": "zip"
+  }
+]

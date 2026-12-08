@@ -1,0 +1,6 @@
+{
+  "command": "node --test experiments/evaluation/adaptation.test.mjs",
+  "exitCode": 0,
+  "stdout": "✔ standard fallback (1.0812ms)\n✔ average equal to threshold (0.1233ms)\n✔ average above threshold (0.0909ms)\n✔ one long paragraph (0.1033ms)\n✔ two long paragraphs (0.1055ms)\n✔ 600 words and one heading (0.1027ms)\n✔ 601 words and one heading (0.1003ms)\n✔ 601 words and two headings (0.0748ms)\n✔ density wins over limited headings (0.1754ms)\n✔ 351 characters counts as long while 350 does not (3.7958ms)\n✔ manual false and zero override guided preset without changing later defaults (0.8307ms)\n✔ settings preserve content, profile switches discard overrides, and import and clear reset the reader (831.4036ms)\nℹ tests 12\nℹ suites 0\nℹ pass 12\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 1526.1671\n",
+  "stderr": ""
+}

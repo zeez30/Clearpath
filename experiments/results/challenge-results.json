@@ -1,0 +1,40 @@
+{
+  "dataset": "challenge.json: synthetic hand-labelled statements, not real user documents",
+  "cases": 22,
+  "runAt": "2026-12-08T11:49:06.972Z",
+  "perKind": [
+    {
+      "kind": "deadline",
+      "tp": 6,
+      "fp": 1,
+      "fn": 0,
+      "precision": 0.8571428571428571,
+      "recall": 1,
+      "f1": 0.923076923076923
+    },
+    {
+      "kind": "requirement",
+      "tp": 6,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1
+    }
+  ],
+  "micro": {
+    "tp": 12,
+    "fp": 1,
+    "fn": 0,
+    "precision": 0.9230769230769231,
+    "recall": 1,
+    "f1": 0.9600000000000001
+  },
+  "falsePositives": [
+    {
+      "text": "The deadline for our last meeting was 15 July.",
+      "expected": []
+    }
+  ],
+  "falseNegatives": []
+}

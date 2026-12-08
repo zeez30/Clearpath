@@ -1,0 +1,31 @@
+{
+  "platform": "linux",
+  "node": "v22.16.0",
+  "runs": [
+    {
+      "targetWords": 1000,
+      "actualWords": 836,
+      "blocks": 15,
+      "medianMs": 0.17696700000000476,
+      "p95Ms": 0.5140659999999997,
+      "repeats": 30
+    },
+    {
+      "targetWords": 5000,
+      "actualWords": 4142,
+      "blocks": 71,
+      "medianMs": 0.8208279999999917,
+      "p95Ms": 1.3837079999999986,
+      "repeats": 30
+    },
+    {
+      "targetWords": 20000,
+      "actualWords": 16530,
+      "blocks": 283,
+      "medianMs": 2.6152859999999976,
+      "p95Ms": 5.0739750000000186,
+      "repeats": 30
+    }
+  ],
+  "note": "Measures in-memory analysis and rules only, excludes PDF/DOCX parsing, browser rendering and user benefits."
+}

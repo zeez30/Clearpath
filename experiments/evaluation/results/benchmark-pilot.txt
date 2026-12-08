@@ -1,0 +1,1 @@
+The first browser harness run completed extraction and axe, then timed out on the second TXT warm-up (1-performance-1000.txt). The DOM observer watched child-list mutations only. Subsequent React commits can update the existing heading text node in place. The measured run uses an observer that also watches character data. The pilot recorded no measured timing rows.

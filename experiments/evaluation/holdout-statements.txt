@@ -1,0 +1,60 @@
+R|Every visitor is obliged to wear a badge.
+R|A countersignature is a condition of acceptance.
+R|Keep a duplicate of the signed inventory.
+R|Each cabinet has to remain locked during the move.
+R|Permission is mandatory for filming inside the depot.
+R|A witness shall accompany each inspection.
+R|The package needs to bear the site code.
+R|Only entries with a verified telephone number are eligible.
+R|The recording is optional, but each speaker must declare any interests.
+R|Unless the meter is sealed, the operator must photograph its reading.
+R|Confirmation from the host is compulsory.
+R|Bring the original permit with you.
+R|Staff are expected to return their passes after the tour.
+R|The attached checklist should be completed in ink.
+R|Members must refrain from distributing the draft.
+D|Nominations end at noon on Friday.
+D|The portal stops accepting requests at 17:00 on 8 February.
+D|All queries are due on 4 April.
+D|Send corrections within three weeks of receipt.
+D|The last date for lodging a complaint is 23 June.
+D|Renew before 10/04/2028.
+D|The hearing is scheduled for Wednesday.
+D|The archive closes at 14:30 on 6 July.
+D|Entries close on 2 March.
+D|The cut-off for transferring credits is 19 September.
+D|Bookings will be accepted through the second Monday of August.
+D|Please send your portfolio by 21 May.
+D|Return the loan kit no later than sunset tomorrow.
+D|Registration closes on 31 October.
+D|Pay the balance within 8 days.
+DR|Panel chairs must file scores by 12 August.
+DR|All stalls shall complete safety checks before 7 June.
+DR|Each applicant is required to send insurance evidence no later than Friday.
+DR|A refundable bond is compulsory and is due on 3 December.
+DR|Proof of residence is a condition of admission, and the intake ends on 9 March.
+DR|The clearance form needs to be signed and returned within two weeks.
+DR|Although the rehearsal is optional, operators must register by 6 May.
+DR|Patrons have to return the keys before 21/09/2028.
+DR|At least one steward must attend the briefing scheduled for Tuesday.
+DR|Oversized deliveries are only permitted if booked by 4 November.
+-|We published the catalogue on 10 March.
+-|The diary describes the pressure of working to a deadline.
+-|The ledger says previous applicants had to pay a fee in 2014.
+-|The deadline would be 6 July if the proposal were adopted.
+-|Visitors may bring a bottle of water.
+-|You do not need to upload a photograph.
+-|The brochure does not require signatures.
+-|Proof of age is no longer needed.
+-|Attendance at the optional lunch is encouraged.
+-|The board discussed a possible deadline in April.
+-|The expiry date shown is an example.
+-|The deadline was withdrawn after the hearing.
+-|There is no deadline for informal comments.
+-|A quotation attributed to the curator reads “Artists must challenge convention”.
+-|The gate was due to open on 9 April, according to yesterday’s report.
+-|If the plan changes, we may require an additional payment.
+-|A response before 7 May would be appreciated.
+-|The draft deadline of 25 March remains subject to approval.
+-|The warranty began on 03/09/2025.
+-|The rules used to require photos.

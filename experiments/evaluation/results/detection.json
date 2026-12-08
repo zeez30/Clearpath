@@ -1,0 +1,1546 @@
+{
+  "runAt": "2026-12-08T12:26:21.612Z",
+  "detectorSha256": "c8194f17d2644476703be7425a5d8b8e9e5ac6a9bcfc6ab221985877b9004165",
+  "datasetSha256": {
+    "statements": "fe78b2e2bf483d4bf93128a05a82d31e16f65325214c2ef0c88ff09af7cc8165",
+    "documents": "f7cbae46f4b81ef493134a124495fdf9f6ca1b85f127318a4f865d99652c9d15"
+  },
+  "documentCount": 10,
+  "statements": {
+    "perKind": [
+      {
+        "kind": "deadline",
+        "tp": 16,
+        "fp": 6,
+        "fn": 9,
+        "precision": 0.7272727272727273,
+        "recall": 0.64,
+        "f1": 0.6808510638297872,
+        "falsePositives": [
+          {
+            "text": "The diary describes the pressure of working to a deadline.",
+            "expected": [],
+            "actual": [
+              "deadline"
+            ]
+          },
+          {
+            "text": "The deadline would be 6 July if the proposal were adopted.",
+            "expected": [],
+            "actual": [
+              "deadline"
+            ]
+          },
+          {
+            "text": "The board discussed a possible deadline in April.",
+            "expected": [],
+            "actual": [
+              "deadline"
+            ]
+          },
+          {
+            "text": "The deadline was withdrawn after the hearing.",
+            "expected": [],
+            "actual": [
+              "deadline"
+            ]
+          },
+          {
+            "text": "There is no deadline for informal comments.",
+            "expected": [],
+            "actual": [
+              "deadline"
+            ]
+          },
+          {
+            "text": "The draft deadline of 25 March remains subject to approval.",
+            "expected": [],
+            "actual": [
+              "deadline"
+            ]
+          }
+        ],
+        "falseNegatives": [
+          {
+            "text": "Nominations end at noon on Friday.",
+            "expected": [
+              "deadline"
+            ],
+            "actual": []
+          },
+          {
+            "text": "The portal stops accepting requests at 17:00 on 8 February.",
+            "expected": [
+              "deadline"
+            ],
+            "actual": []
+          },
+          {
+            "text": "Renew before 10/04/2028.",
+            "expected": [
+              "deadline"
+            ],
+            "actual": []
+          },
+          {
+            "text": "The cut-off for transferring credits is 19 September.",
+            "expected": [
+              "deadline"
+            ],
+            "actual": []
+          },
+          {
+            "text": "Bookings will be accepted through the second Monday of August.",
+            "expected": [
+              "deadline"
+            ],
+            "actual": []
+          },
+          {
+            "text": "Proof of residence is a condition of admission, and the intake ends on 9 March.",
+            "expected": [
+              "deadline",
+              "requirement"
+            ],
+            "actual": []
+          },
+          {
+            "text": "The clearance form needs to be signed and returned within two weeks.",
+            "expected": [
+              "deadline",
+              "requirement"
+            ],
+            "actual": [
+              "requirement"
+            ]
+          },
+          {
+            "text": "Although the rehearsal is optional, operators must register by 6 May.",
+            "expected": [
+              "deadline",
+              "requirement"
+            ],
+            "actual": []
+          },
+          {
+            "text": "Oversized deliveries are only permitted if booked by 4 November.",
+            "expected": [
+              "deadline",
+              "requirement"
+            ],
+            "actual": []
+          }
+        ]
+      },
+      {
+        "kind": "requirement",
+        "tp": 17,
+        "fp": 4,
+        "fn": 8,
+        "precision": 0.8095238095238095,
+        "recall": 0.68,
+        "f1": 0.7391304347826086,
+        "falsePositives": [
+          {
+            "text": "The brochure does not require signatures.",
+            "expected": [],
+            "actual": [
+              "requirement"
+            ]
+          },
+          {
+            "text": "A quotation attributed to the curator reads “Artists must challenge convention”.",
+            "expected": [],
+            "actual": [
+              "requirement"
+            ]
+          },
+          {
+            "text": "If the plan changes, we may require an additional payment.",
+            "expected": [],
+            "actual": [
+              "requirement"
+            ]
+          },
+          {
+            "text": "The rules used to require photos.",
+            "expected": [],
+            "actual": [
+              "requirement"
+            ]
+          }
+        ],
+        "falseNegatives": [
+          {
+            "text": "Every visitor is obliged to wear a badge.",
+            "expected": [
+              "requirement"
+            ],
+            "actual": []
+          },
+          {
+            "text": "A countersignature is a condition of acceptance.",
+            "expected": [
+              "requirement"
+            ],
+            "actual": []
+          },
+          {
+            "text": "Keep a duplicate of the signed inventory.",
+            "expected": [
+              "requirement"
+            ],
+            "actual": []
+          },
+          {
+            "text": "Only entries with a verified telephone number are eligible.",
+            "expected": [
+              "requirement"
+            ],
+            "actual": []
+          },
+          {
+            "text": "Bring the original permit with you.",
+            "expected": [
+              "requirement"
+            ],
+            "actual": []
+          },
+          {
+            "text": "Proof of residence is a condition of admission, and the intake ends on 9 March.",
+            "expected": [
+              "deadline",
+              "requirement"
+            ],
+            "actual": []
+          },
+          {
+            "text": "Although the rehearsal is optional, operators must register by 6 May.",
+            "expected": [
+              "deadline",
+              "requirement"
+            ],
+            "actual": []
+          },
+          {
+            "text": "Oversized deliveries are only permitted if booked by 4 November.",
+            "expected": [
+              "deadline",
+              "requirement"
+            ],
+            "actual": []
+          }
+        ]
+      }
+    ],
+    "micro": {
+      "tp": 33,
+      "fp": 10,
+      "fn": 17,
+      "precision": 0.7674418604651163,
+      "recall": 0.66,
+      "f1": 0.7096774193548387
+    },
+    "rows": [
+      {
+        "text": "Every visitor is obliged to wear a badge.",
+        "expected": [
+          "requirement"
+        ],
+        "actual": []
+      },
+      {
+        "text": "A countersignature is a condition of acceptance.",
+        "expected": [
+          "requirement"
+        ],
+        "actual": []
+      },
+      {
+        "text": "Keep a duplicate of the signed inventory.",
+        "expected": [
+          "requirement"
+        ],
+        "actual": []
+      },
+      {
+        "text": "Each cabinet has to remain locked during the move.",
+        "expected": [
+          "requirement"
+        ],
+        "actual": [
+          "requirement"
+        ]
+      },
+      {
+        "text": "Permission is mandatory for filming inside the depot.",
+        "expected": [
+          "requirement"
+        ],
+        "actual": [
+          "requirement"
+        ]
+      },
+      {
+        "text": "A witness shall accompany each inspection.",
+        "expected": [
+          "requirement"
+        ],
+        "actual": [
+          "requirement"
+        ]
+      },
+      {
+        "text": "The package needs to bear the site code.",
+        "expected": [
+          "requirement"
+        ],
+        "actual": [
+          "requirement"
+        ]
+      },
+      {
+        "text": "Only entries with a verified telephone number are eligible.",
+        "expected": [
+          "requirement"
+        ],
+        "actual": []
+      },
+      {
+        "text": "The recording is optional, but each speaker must declare any interests.",
+        "expected": [
+          "requirement"
+        ],
+        "actual": [
+          "requirement"
+        ]
+      },
+      {
+        "text": "Unless the meter is sealed, the operator must photograph its reading.",
+        "expected": [
+          "requirement"
+        ],
+        "actual": [
+          "requirement"
+        ]
+      },
+      {
+        "text": "Confirmation from the host is compulsory.",
+        "expected": [
+          "requirement"
+        ],
+        "actual": [
+          "requirement"
+        ]
+      },
+      {
+        "text": "Bring the original permit with you.",
+        "expected": [
+          "requirement"
+        ],
+        "actual": []
+      },
+      {
+        "text": "Staff are expected to return their passes after the tour.",
+        "expected": [
+          "requirement"
+        ],
+        "actual": [
+          "requirement"
+        ]
+      },
+      {
+        "text": "The attached checklist should be completed in ink.",
+        "expected": [
+          "requirement"
+        ],
+        "actual": [
+          "requirement"
+        ]
+      },
+      {
+        "text": "Members must refrain from distributing the draft.",
+        "expected": [
+          "requirement"
+        ],
+        "actual": [
+          "requirement"
+        ]
+      },
+      {
+        "text": "Nominations end at noon on Friday.",
+        "expected": [
+          "deadline"
+        ],
+        "actual": []
+      },
+      {
+        "text": "The portal stops accepting requests at 17:00 on 8 February.",
+        "expected": [
+          "deadline"
+        ],
+        "actual": []
+      },
+      {
+        "text": "All queries are due on 4 April.",
+        "expected": [
+          "deadline"
+        ],
+        "actual": [
+          "deadline"
+        ]
+      },
+      {
+        "text": "Send corrections within three weeks of receipt.",
+        "expected": [
+          "deadline"
+        ],
+        "actual": [
+          "deadline"
+        ]
+      },
+      {
+        "text": "The last date for lodging a complaint is 23 June.",
+        "expected": [
+          "deadline"
+        ],
+        "actual": [
+          "deadline"
+        ]
+      },
+      {
+        "text": "Renew before 10/04/2028.",
+        "expected": [
+          "deadline"
+        ],
+        "actual": []
+      },
+      {
+        "text": "The hearing is scheduled for Wednesday.",
+        "expected": [
+          "deadline"
+        ],
+        "actual": [
+          "deadline"
+        ]
+      },
+      {
+        "text": "The archive closes at 14:30 on 6 July.",
+        "expected": [
+          "deadline"
+        ],
+        "actual": [
+          "deadline"
+        ]
+      },
+      {
+        "text": "Entries close on 2 March.",
+        "expected": [
+          "deadline"
+        ],
+        "actual": [
+          "deadline"
+        ]
+      },
+      {
+        "text": "The cut-off for transferring credits is 19 September.",
+        "expected": [
+          "deadline"
+        ],
+        "actual": []
+      },
+      {
+        "text": "Bookings will be accepted through the second Monday of August.",
+        "expected": [
+          "deadline"
+        ],
+        "actual": []
+      },
+      {
+        "text": "Please send your portfolio by 21 May.",
+        "expected": [
+          "deadline"
+        ],
+        "actual": [
+          "deadline"
+        ]
+      },
+      {
+        "text": "Return the loan kit no later than sunset tomorrow.",
+        "expected": [
+          "deadline"
+        ],
+        "actual": [
+          "deadline"
+        ]
+      },
+      {
+        "text": "Registration closes on 31 October.",
+        "expected": [
+          "deadline"
+        ],
+        "actual": [
+          "deadline"
+        ]
+      },
+      {
+        "text": "Pay the balance within 8 days.",
+        "expected": [
+          "deadline"
+        ],
+        "actual": [
+          "deadline"
+        ]
+      },
+      {
+        "text": "Panel chairs must file scores by 12 August.",
+        "expected": [
+          "deadline",
+          "requirement"
+        ],
+        "actual": [
+          "deadline",
+          "requirement"
+        ]
+      },
+      {
+        "text": "All stalls shall complete safety checks before 7 June.",
+        "expected": [
+          "deadline",
+          "requirement"
+        ],
+        "actual": [
+          "deadline",
+          "requirement"
+        ]
+      },
+      {
+        "text": "Each applicant is required to send insurance evidence no later than Friday.",
+        "expected": [
+          "deadline",
+          "requirement"
+        ],
+        "actual": [
+          "deadline",
+          "requirement"
+        ]
+      },
+      {
+        "text": "A refundable bond is compulsory and is due on 3 December.",
+        "expected": [
+          "deadline",
+          "requirement"
+        ],
+        "actual": [
+          "deadline",
+          "requirement"
+        ]
+      },
+      {
+        "text": "Proof of residence is a condition of admission, and the intake ends on 9 March.",
+        "expected": [
+          "deadline",
+          "requirement"
+        ],
+        "actual": []
+      },
+      {
+        "text": "The clearance form needs to be signed and returned within two weeks.",
+        "expected": [
+          "deadline",
+          "requirement"
+        ],
+        "actual": [
+          "requirement"
+        ]
+      },
+      {
+        "text": "Although the rehearsal is optional, operators must register by 6 May.",
+        "expected": [
+          "deadline",
+          "requirement"
+        ],
+        "actual": []
+      },
+      {
+        "text": "Patrons have to return the keys before 21/09/2028.",
+        "expected": [
+          "deadline",
+          "requirement"
+        ],
+        "actual": [
+          "deadline",
+          "requirement"
+        ]
+      },
+      {
+        "text": "At least one steward must attend the briefing scheduled for Tuesday.",
+        "expected": [
+          "deadline",
+          "requirement"
+        ],
+        "actual": [
+          "deadline",
+          "requirement"
+        ]
+      },
+      {
+        "text": "Oversized deliveries are only permitted if booked by 4 November.",
+        "expected": [
+          "deadline",
+          "requirement"
+        ],
+        "actual": []
+      },
+      {
+        "text": "We published the catalogue on 10 March.",
+        "expected": [],
+        "actual": []
+      },
+      {
+        "text": "The diary describes the pressure of working to a deadline.",
+        "expected": [],
+        "actual": [
+          "deadline"
+        ]
+      },
+      {
+        "text": "The ledger says previous applicants had to pay a fee in 2014.",
+        "expected": [],
+        "actual": []
+      },
+      {
+        "text": "The deadline would be 6 July if the proposal were adopted.",
+        "expected": [],
+        "actual": [
+          "deadline"
+        ]
+      },
+      {
+        "text": "Visitors may bring a bottle of water.",
+        "expected": [],
+        "actual": []
+      },
+      {
+        "text": "You do not need to upload a photograph.",
+        "expected": [],
+        "actual": []
+      },
+      {
+        "text": "The brochure does not require signatures.",
+        "expected": [],
+        "actual": [
+          "requirement"
+        ]
+      },
+      {
+        "text": "Proof of age is no longer needed.",
+        "expected": [],
+        "actual": []
+      },
+      {
+        "text": "Attendance at the optional lunch is encouraged.",
+        "expected": [],
+        "actual": []
+      },
+      {
+        "text": "The board discussed a possible deadline in April.",
+        "expected": [],
+        "actual": [
+          "deadline"
+        ]
+      },
+      {
+        "text": "The expiry date shown is an example.",
+        "expected": [],
+        "actual": []
+      },
+      {
+        "text": "The deadline was withdrawn after the hearing.",
+        "expected": [],
+        "actual": [
+          "deadline"
+        ]
+      },
+      {
+        "text": "There is no deadline for informal comments.",
+        "expected": [],
+        "actual": [
+          "deadline"
+        ]
+      },
+      {
+        "text": "A quotation attributed to the curator reads “Artists must challenge convention”.",
+        "expected": [],
+        "actual": [
+          "requirement"
+        ]
+      },
+      {
+        "text": "The gate was due to open on 9 April, according to yesterday’s report.",
+        "expected": [],
+        "actual": []
+      },
+      {
+        "text": "If the plan changes, we may require an additional payment.",
+        "expected": [],
+        "actual": [
+          "requirement"
+        ]
+      },
+      {
+        "text": "A response before 7 May would be appreciated.",
+        "expected": [],
+        "actual": []
+      },
+      {
+        "text": "The draft deadline of 25 March remains subject to approval.",
+        "expected": [],
+        "actual": [
+          "deadline"
+        ]
+      },
+      {
+        "text": "The warranty began on 03/09/2025.",
+        "expected": [],
+        "actual": []
+      },
+      {
+        "text": "The rules used to require photos.",
+        "expected": [],
+        "actual": [
+          "requirement"
+        ]
+      }
+    ]
+  },
+  "documentPassages": {
+    "perKind": [
+      {
+        "kind": "deadline",
+        "tp": 4,
+        "fp": 4,
+        "fn": 6,
+        "precision": 0.5,
+        "recall": 0.4,
+        "f1": 0.4444444444444444,
+        "falsePositives": [
+          {
+            "title": "Small grant round",
+            "blockId": "block-1",
+            "text": "The previous deadline was withdrawn in January.",
+            "expected": [],
+            "actual": [
+              "deadline"
+            ],
+            "matches": [
+              {
+                "id": "block-1-0-deadline",
+                "blockId": "block-1",
+                "kind": "deadline",
+                "excerpt": "The previous deadline was withdrawn in January.",
+                "reason": "Possible date or deadline wording"
+              }
+            ]
+          },
+          {
+            "title": "Archive reading room visit",
+            "blockId": "block-3",
+            "text": "The sample form contains an example deadline.",
+            "expected": [],
+            "actual": [
+              "deadline"
+            ],
+            "matches": [
+              {
+                "id": "block-3-0-deadline",
+                "blockId": "block-3",
+                "kind": "deadline",
+                "excerpt": "The sample form contains an example deadline.",
+                "reason": "Possible date or deadline wording"
+              }
+            ]
+          },
+          {
+            "title": "Exhibition collection notice",
+            "blockId": "block-4",
+            "text": "There is no deadline for sending informal suggestions.",
+            "expected": [],
+            "actual": [
+              "deadline"
+            ],
+            "matches": [
+              {
+                "id": "block-4-0-deadline",
+                "blockId": "block-4",
+                "kind": "deadline",
+                "excerpt": "There is no deadline for sending informal suggestions.",
+                "reason": "Possible date or deadline wording"
+              }
+            ]
+          },
+          {
+            "title": "Festival volunteer briefing",
+            "blockId": "block-4",
+            "text": "The deadline mentioned on the poster is provisional.",
+            "expected": [],
+            "actual": [
+              "deadline"
+            ],
+            "matches": [
+              {
+                "id": "block-4-0-deadline",
+                "blockId": "block-4",
+                "kind": "deadline",
+                "excerpt": "The deadline mentioned on the poster is provisional.",
+                "reason": "Possible date or deadline wording"
+              }
+            ]
+          }
+        ],
+        "falseNegatives": [
+          {
+            "title": "Small grant round",
+            "blockId": "block-2",
+            "text": "The new window ends at midday on 8 March.",
+            "expected": [
+              "deadline"
+            ],
+            "actual": [],
+            "matches": []
+          },
+          {
+            "title": "Ceramics studio induction",
+            "blockId": "block-3",
+            "text": "Confirm your seat within five days of receiving the invitation.",
+            "expected": [
+              "deadline"
+            ],
+            "actual": [],
+            "matches": []
+          },
+          {
+            "title": "School transport update",
+            "blockId": "block-2",
+            "text": "New stop requests are accepted until 09:00 on 27 June.",
+            "expected": [
+              "deadline"
+            ],
+            "actual": [],
+            "matches": []
+          },
+          {
+            "title": "Exhibition collection notice",
+            "blockId": "block-1",
+            "text": "Artists have to collect unsold work before 18 November.",
+            "expected": [
+              "deadline",
+              "requirement"
+            ],
+            "actual": [
+              "requirement"
+            ],
+            "matches": [
+              {
+                "id": "block-1-0-requirement",
+                "blockId": "block-1",
+                "kind": "requirement",
+                "excerpt": "Artists have to collect unsold work before 18 November.",
+                "reason": "Possible mandatory wording"
+              }
+            ]
+          },
+          {
+            "title": "Housing repair appointment",
+            "blockId": "block-1",
+            "text": "The survey visit has been booked for Thursday.",
+            "expected": [
+              "deadline"
+            ],
+            "actual": [],
+            "matches": []
+          },
+          {
+            "title": "Festival volunteer briefing",
+            "blockId": "block-1",
+            "text": "Register by 6 January.",
+            "expected": [
+              "deadline"
+            ],
+            "actual": [],
+            "matches": []
+          }
+        ]
+      },
+      {
+        "kind": "requirement",
+        "tp": 10,
+        "fp": 2,
+        "fn": 5,
+        "precision": 0.8333333333333334,
+        "recall": 0.6666666666666666,
+        "f1": 0.7407407407407407,
+        "falsePositives": [
+          {
+            "title": "River survey field note",
+            "blockId": "block-4",
+            "text": "The programme may eventually require a second survey.",
+            "expected": [],
+            "actual": [
+              "requirement"
+            ],
+            "matches": [
+              {
+                "id": "block-4-0-requirement",
+                "blockId": "block-4",
+                "kind": "requirement",
+                "excerpt": "The programme may eventually require a second survey.",
+                "reason": "Possible mandatory wording"
+              }
+            ]
+          },
+          {
+            "title": "School transport update",
+            "blockId": "block-4",
+            "text": "The service might require extra seats next term.",
+            "expected": [],
+            "actual": [
+              "requirement"
+            ],
+            "matches": [
+              {
+                "id": "block-4-0-requirement",
+                "blockId": "block-4",
+                "kind": "requirement",
+                "excerpt": "The service might require extra seats next term.",
+                "reason": "Possible mandatory wording"
+              }
+            ]
+          }
+        ],
+        "falseNegatives": [
+          {
+            "title": "River survey field note",
+            "blockId": "block-3",
+            "text": "Record the sampling location to the nearest metre.",
+            "expected": [
+              "requirement"
+            ],
+            "actual": [],
+            "matches": []
+          },
+          {
+            "title": "Small grant round",
+            "blockId": "block-3",
+            "text": "Only proposals with a named treasurer qualify.",
+            "expected": [
+              "requirement"
+            ],
+            "actual": [],
+            "matches": []
+          },
+          {
+            "title": "Ceramics studio induction",
+            "blockId": "block-1",
+            "text": "Closed shoes are a condition of studio access.",
+            "expected": [
+              "requirement"
+            ],
+            "actual": [],
+            "matches": []
+          },
+          {
+            "title": "Exhibition collection notice",
+            "blockId": "block-2",
+            "text": "Bring photo identification to the loading bay.",
+            "expected": [
+              "requirement"
+            ],
+            "actual": [],
+            "matches": []
+          },
+          {
+            "title": "Regional science fair",
+            "blockId": "block-2",
+            "text": "Exhibits without a named lead will be refused.",
+            "expected": [
+              "requirement"
+            ],
+            "actual": [],
+            "matches": []
+          }
+        ]
+      }
+    ],
+    "micro": {
+      "tp": 14,
+      "fp": 6,
+      "fn": 11,
+      "precision": 0.7,
+      "recall": 0.56,
+      "f1": 0.6222222222222222
+    },
+    "rows": [
+      {
+        "title": "Community repair evening",
+        "blockId": "block-1",
+        "text": "Table reservations close at 18:00 on 11 February.",
+        "expected": [
+          "deadline"
+        ],
+        "actual": [
+          "deadline"
+        ],
+        "matches": [
+          {
+            "id": "block-1-0-deadline",
+            "blockId": "block-1",
+            "kind": "deadline",
+            "excerpt": "Table reservations close at 18:00 on 11 February.",
+            "reason": "Possible date or deadline wording"
+          }
+        ]
+      },
+      {
+        "title": "Community repair evening",
+        "blockId": "block-2",
+        "text": "Anyone repairing a kettle must isolate the power supply.",
+        "expected": [
+          "requirement"
+        ],
+        "actual": [
+          "requirement"
+        ],
+        "matches": [
+          {
+            "id": "block-2-0-requirement",
+            "blockId": "block-2",
+            "kind": "requirement",
+            "excerpt": "Anyone repairing a kettle must isolate the power supply.",
+            "reason": "Possible mandatory wording"
+          }
+        ]
+      },
+      {
+        "title": "Community repair evening",
+        "blockId": "block-3",
+        "text": "The café will sell sandwiches.",
+        "expected": [],
+        "actual": [],
+        "matches": []
+      },
+      {
+        "title": "Community repair evening",
+        "blockId": "block-4",
+        "text": "A contribution to the tool fund is voluntary.",
+        "expected": [],
+        "actual": [],
+        "matches": []
+      },
+      {
+        "title": "River survey field note",
+        "blockId": "block-1",
+        "text": "The team sampled the southern bank on 2 July.",
+        "expected": [],
+        "actual": [],
+        "matches": []
+      },
+      {
+        "title": "River survey field note",
+        "blockId": "block-2",
+        "text": "Volunteers must send their readings by 16 July.",
+        "expected": [
+          "deadline",
+          "requirement"
+        ],
+        "actual": [
+          "deadline",
+          "requirement"
+        ],
+        "matches": [
+          {
+            "id": "block-2-0-deadline",
+            "blockId": "block-2",
+            "kind": "deadline",
+            "excerpt": "Volunteers must send their readings by 16 July.",
+            "reason": "Possible date or deadline wording"
+          },
+          {
+            "id": "block-2-0-requirement",
+            "blockId": "block-2",
+            "kind": "requirement",
+            "excerpt": "Volunteers must send their readings by 16 July.",
+            "reason": "Possible mandatory wording"
+          }
+        ]
+      },
+      {
+        "title": "River survey field note",
+        "blockId": "block-3",
+        "text": "Record the sampling location to the nearest metre.",
+        "expected": [
+          "requirement"
+        ],
+        "actual": [],
+        "matches": []
+      },
+      {
+        "title": "River survey field note",
+        "blockId": "block-4",
+        "text": "The programme may eventually require a second survey.",
+        "expected": [],
+        "actual": [
+          "requirement"
+        ],
+        "matches": [
+          {
+            "id": "block-4-0-requirement",
+            "blockId": "block-4",
+            "kind": "requirement",
+            "excerpt": "The programme may eventually require a second survey.",
+            "reason": "Possible mandatory wording"
+          }
+        ]
+      },
+      {
+        "title": "Small grant round",
+        "blockId": "block-1",
+        "text": "The previous deadline was withdrawn in January.",
+        "expected": [],
+        "actual": [
+          "deadline"
+        ],
+        "matches": [
+          {
+            "id": "block-1-0-deadline",
+            "blockId": "block-1",
+            "kind": "deadline",
+            "excerpt": "The previous deadline was withdrawn in January.",
+            "reason": "Possible date or deadline wording"
+          }
+        ]
+      },
+      {
+        "title": "Small grant round",
+        "blockId": "block-2",
+        "text": "The new window ends at midday on 8 March.",
+        "expected": [
+          "deadline"
+        ],
+        "actual": [],
+        "matches": []
+      },
+      {
+        "title": "Small grant round",
+        "blockId": "block-3",
+        "text": "Only proposals with a named treasurer qualify.",
+        "expected": [
+          "requirement"
+        ],
+        "actual": [],
+        "matches": []
+      },
+      {
+        "title": "Small grant round",
+        "blockId": "block-4",
+        "text": "Supporting letters are compulsory for joint bids.",
+        "expected": [
+          "requirement"
+        ],
+        "actual": [
+          "requirement"
+        ],
+        "matches": [
+          {
+            "id": "block-4-0-requirement",
+            "blockId": "block-4",
+            "kind": "requirement",
+            "excerpt": "Supporting letters are compulsory for joint bids.",
+            "reason": "Possible mandatory wording"
+          }
+        ]
+      },
+      {
+        "title": "Ceramics studio induction",
+        "blockId": "block-1",
+        "text": "Closed shoes are a condition of studio access.",
+        "expected": [
+          "requirement"
+        ],
+        "actual": [],
+        "matches": []
+      },
+      {
+        "title": "Ceramics studio induction",
+        "blockId": "block-2",
+        "text": "The introductory tour is optional.",
+        "expected": [],
+        "actual": [],
+        "matches": []
+      },
+      {
+        "title": "Ceramics studio induction",
+        "blockId": "block-3",
+        "text": "Confirm your seat within five days of receiving the invitation.",
+        "expected": [
+          "deadline"
+        ],
+        "actual": [],
+        "matches": []
+      },
+      {
+        "title": "Ceramics studio induction",
+        "blockId": "block-4",
+        "text": "The studio opened on 20 May.",
+        "expected": [],
+        "actual": [],
+        "matches": []
+      },
+      {
+        "title": "Archive reading room visit",
+        "blockId": "block-1",
+        "text": "Readers shall leave bags in a locker.",
+        "expected": [
+          "requirement"
+        ],
+        "actual": [
+          "requirement"
+        ],
+        "matches": [
+          {
+            "id": "block-1-0-requirement",
+            "blockId": "block-1",
+            "kind": "requirement",
+            "excerpt": "Readers shall leave bags in a locker.",
+            "reason": "Possible mandatory wording"
+          }
+        ]
+      },
+      {
+        "title": "Archive reading room visit",
+        "blockId": "block-2",
+        "text": "An access form is mandatory and due on 14 September.",
+        "expected": [
+          "deadline",
+          "requirement"
+        ],
+        "actual": [
+          "deadline",
+          "requirement"
+        ],
+        "matches": [
+          {
+            "id": "block-2-0-deadline",
+            "blockId": "block-2",
+            "kind": "deadline",
+            "excerpt": "An access form is mandatory and due on 14 September.",
+            "reason": "Possible date or deadline wording"
+          },
+          {
+            "id": "block-2-0-requirement",
+            "blockId": "block-2",
+            "kind": "requirement",
+            "excerpt": "An access form is mandatory and due on 14 September.",
+            "reason": "Possible mandatory wording"
+          }
+        ]
+      },
+      {
+        "title": "Archive reading room visit",
+        "blockId": "block-3",
+        "text": "The sample form contains an example deadline.",
+        "expected": [],
+        "actual": [
+          "deadline"
+        ],
+        "matches": [
+          {
+            "id": "block-3-0-deadline",
+            "blockId": "block-3",
+            "kind": "deadline",
+            "excerpt": "The sample form contains an example deadline.",
+            "reason": "Possible date or deadline wording"
+          }
+        ]
+      },
+      {
+        "title": "Archive reading room visit",
+        "blockId": "block-4",
+        "text": "Photographs are permitted at the curator’s discretion.",
+        "expected": [],
+        "actual": [],
+        "matches": []
+      },
+      {
+        "title": "School transport update",
+        "blockId": "block-1",
+        "text": "The previous route was due to begin on 6 June.",
+        "expected": [],
+        "actual": [],
+        "matches": []
+      },
+      {
+        "title": "School transport update",
+        "blockId": "block-2",
+        "text": "New stop requests are accepted until 09:00 on 27 June.",
+        "expected": [
+          "deadline"
+        ],
+        "actual": [],
+        "matches": []
+      },
+      {
+        "title": "School transport update",
+        "blockId": "block-3",
+        "text": "A guardian signature is essential.",
+        "expected": [
+          "requirement"
+        ],
+        "actual": [
+          "requirement"
+        ],
+        "matches": [
+          {
+            "id": "block-3-0-requirement",
+            "blockId": "block-3",
+            "kind": "requirement",
+            "excerpt": "A guardian signature is essential.",
+            "reason": "Possible mandatory wording"
+          }
+        ]
+      },
+      {
+        "title": "School transport update",
+        "blockId": "block-4",
+        "text": "The service might require extra seats next term.",
+        "expected": [],
+        "actual": [
+          "requirement"
+        ],
+        "matches": [
+          {
+            "id": "block-4-0-requirement",
+            "blockId": "block-4",
+            "kind": "requirement",
+            "excerpt": "The service might require extra seats next term.",
+            "reason": "Possible mandatory wording"
+          }
+        ]
+      },
+      {
+        "title": "Exhibition collection notice",
+        "blockId": "block-1",
+        "text": "Artists have to collect unsold work before 18 November.",
+        "expected": [
+          "deadline",
+          "requirement"
+        ],
+        "actual": [
+          "requirement"
+        ],
+        "matches": [
+          {
+            "id": "block-1-0-requirement",
+            "blockId": "block-1",
+            "kind": "requirement",
+            "excerpt": "Artists have to collect unsold work before 18 November.",
+            "reason": "Possible mandatory wording"
+          }
+        ]
+      },
+      {
+        "title": "Exhibition collection notice",
+        "blockId": "block-2",
+        "text": "Bring photo identification to the loading bay.",
+        "expected": [
+          "requirement"
+        ],
+        "actual": [],
+        "matches": []
+      },
+      {
+        "title": "Exhibition collection notice",
+        "blockId": "block-3",
+        "text": "The opening reception was held on 3 October.",
+        "expected": [],
+        "actual": [],
+        "matches": []
+      },
+      {
+        "title": "Exhibition collection notice",
+        "blockId": "block-4",
+        "text": "There is no deadline for sending informal suggestions.",
+        "expected": [],
+        "actual": [
+          "deadline"
+        ],
+        "matches": [
+          {
+            "id": "block-4-0-deadline",
+            "blockId": "block-4",
+            "kind": "deadline",
+            "excerpt": "There is no deadline for sending informal suggestions.",
+            "reason": "Possible date or deadline wording"
+          }
+        ]
+      },
+      {
+        "title": "Housing repair appointment",
+        "blockId": "block-1",
+        "text": "The survey visit has been booked for Thursday.",
+        "expected": [
+          "deadline"
+        ],
+        "actual": [],
+        "matches": []
+      },
+      {
+        "title": "Housing repair appointment",
+        "blockId": "block-2",
+        "text": "Tenants must provide access to the supply cupboard.",
+        "expected": [
+          "requirement"
+        ],
+        "actual": [
+          "requirement"
+        ],
+        "matches": [
+          {
+            "id": "block-2-0-requirement",
+            "blockId": "block-2",
+            "kind": "requirement",
+            "excerpt": "Tenants must provide access to the supply cupboard.",
+            "reason": "Possible mandatory wording"
+          }
+        ]
+      },
+      {
+        "title": "Housing repair appointment",
+        "blockId": "block-3",
+        "text": "You need not move the sofa.",
+        "expected": [],
+        "actual": [],
+        "matches": []
+      },
+      {
+        "title": "Housing repair appointment",
+        "blockId": "block-4",
+        "text": "The reminder shows when the property was last inspected.",
+        "expected": [],
+        "actual": [],
+        "matches": []
+      },
+      {
+        "title": "Festival volunteer briefing",
+        "blockId": "block-1",
+        "text": "Register by 6 January.",
+        "expected": [
+          "deadline"
+        ],
+        "actual": [],
+        "matches": []
+      },
+      {
+        "title": "Festival volunteer briefing",
+        "blockId": "block-2",
+        "text": "Every team leader needs to bring a radio.",
+        "expected": [
+          "requirement"
+        ],
+        "actual": [
+          "requirement"
+        ],
+        "matches": [
+          {
+            "id": "block-2-0-requirement",
+            "blockId": "block-2",
+            "kind": "requirement",
+            "excerpt": "Every team leader needs to bring a radio.",
+            "reason": "Possible mandatory wording"
+          }
+        ]
+      },
+      {
+        "title": "Festival volunteer briefing",
+        "blockId": "block-3",
+        "text": "A spare battery is recommended.",
+        "expected": [],
+        "actual": [],
+        "matches": []
+      },
+      {
+        "title": "Festival volunteer briefing",
+        "blockId": "block-4",
+        "text": "The deadline mentioned on the poster is provisional.",
+        "expected": [],
+        "actual": [
+          "deadline"
+        ],
+        "matches": [
+          {
+            "id": "block-4-0-deadline",
+            "blockId": "block-4",
+            "kind": "deadline",
+            "excerpt": "The deadline mentioned on the poster is provisional.",
+            "reason": "Possible date or deadline wording"
+          }
+        ]
+      },
+      {
+        "title": "Regional science fair",
+        "blockId": "block-1",
+        "text": "Teams shall submit a safety statement no later than 3 May.",
+        "expected": [
+          "deadline",
+          "requirement"
+        ],
+        "actual": [
+          "deadline",
+          "requirement"
+        ],
+        "matches": [
+          {
+            "id": "block-1-0-deadline",
+            "blockId": "block-1",
+            "kind": "deadline",
+            "excerpt": "Teams shall submit a safety statement no later than 3 May.",
+            "reason": "Possible date or deadline wording"
+          },
+          {
+            "id": "block-1-0-requirement",
+            "blockId": "block-1",
+            "kind": "requirement",
+            "excerpt": "Teams shall submit a safety statement no later than 3 May.",
+            "reason": "Possible mandatory wording"
+          }
+        ]
+      },
+      {
+        "title": "Regional science fair",
+        "blockId": "block-2",
+        "text": "Exhibits without a named lead will be refused.",
+        "expected": [
+          "requirement"
+        ],
+        "actual": [],
+        "matches": []
+      },
+      {
+        "title": "Regional science fair",
+        "blockId": "block-3",
+        "text": "The school shared a sample project on 1 March.",
+        "expected": [],
+        "actual": [],
+        "matches": []
+      },
+      {
+        "title": "Regional science fair",
+        "blockId": "block-4",
+        "text": "The online rehearsal is not required.",
+        "expected": [],
+        "actual": [],
+        "matches": []
+      }
+    ]
+  }
+}

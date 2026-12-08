@@ -1,0 +1,73 @@
+{
+  "runAt": "2026-12-08T14:19:16.210Z",
+  "node": "v24.18.0",
+  "unchangedOriginalEvaluationFiles": 52,
+  "unchangedCoreAndParserFiles": {
+    "src/core/adaptation.test.ts": "72c2531a127ce6b5eb090f3a68fbf30e9e1805e64dbcb111d9ef655be7c85d66",
+    "src/core/adaptation.ts": "a707165ba1526636a630ece464eecf284b9e50d3f1cad94a73727d686a452593",
+    "src/core/detection.test.ts": "655e3302485bdd6d0f61a2160fab67383d3c66beb861e34e231a00bf41a77d35",
+    "src/core/detection.ts": "c8194f17d2644476703be7425a5d8b8e9e5ac6a9bcfc6ab221985877b9004165",
+    "src/core/document.test.ts": "011f9b21d61a3700d10c6aa24d11edd69cacd2495e1397b3093543b64064f0af",
+    "src/core/document.ts": "00e86ec998db9f34827007afcd80a12972ddb37ff88ec34f163eca9111f4a0ac",
+    "src/core/import.test.ts": "3256f96c489625e5e545c6eb19ae8e2e862459c958b43e50a4998b82e38283cc",
+    "src/core/types.ts": "76083420d8a40813b3a5aad4fc3485c30ed25059a97f81e5b3aba64516c122ec",
+    "src/parsers/importFile.ts": "b03047e40bf6e0721bf1047d2ae4855754f09f3f9c4f6640101882dd2749a4e1"
+  },
+  "checks": [
+    {
+      "command": "npm run build",
+      "exitCode": 0,
+      "counts": {},
+      "stdout": "\n> document-aware-adaptive-reader@0.1.0 build\n> tsc --noEmit -p tsconfig.app.json && vite build\n\nvite v7.3.8 building client environment for production...\ntransforming...\n✓ 370 modules transformed.\nrendering chunks...\ncomputing gzip size...\ndist/index.html                                                   0.60 kB │ gzip:   0.36 kB\ndist/assets/open-sans-hebrew-700-normal-CZc_Q6SQ.woff             5.94 kB\ndist/assets/open-sans-hebrew-400-normal-Cowz_U6T.woff             5.96 kB\ndist/assets/open-sans-hebrew-600-normal-D7z6DfF6.woff             5.98 kB\ndist/assets/open-sans-vietnamese-700-normal-BwQSBZ9d.woff         6.48 kB\ndist/assets/open-sans-vietnamese-600-normal-CVI-Ycr6.woff         6.61 kB\ndist/assets/open-sans-vietnamese-400-normal-DCU23d-J.woff         6.62 kB\ndist/assets/open-sans-greek-700-normal-bcfTBw-h.woff              7.18 kB\ndist/assets/open-sans-greek-400-normal-yVf9KAAO.woff              7.31 kB\ndist/assets/open-sans-greek-600-normal-Xt_394w2.woff              7.34 kB\ndist/assets/open-sans-hebrew-700-normal-DnAL3HC_.woff2            7.88 kB\ndist/assets/open-sans-hebrew-400-normal-C3uFZKNA.woff2            7.96 kB\ndist/assets/open-sans-hebrew-600-normal-CQztwT7q.woff2            8.03 kB\ndist/assets/open-sans-symbols-700-normal-DNvDgxgv.woff            8.48 kB\ndist/assets/open-sans-vietnamese-700-normal-C0rmKuKj.woff2        8.55 kB\ndist/assets/open-sans-vietnamese-400-normal-Dqpvjuft.woff2        8.61 kB\ndist/assets/open-sans-vietnamese-600-normal-cWHhjaNO.woff2        8.68 kB\ndist/assets/open-sans-symbols-600-normal-BiWokiHG.woff            8.75 kB\ndist/assets/open-sans-symbols-400-normal-B5VgOMNH.woff            8.77 kB\ndist/assets/open-sans-cyrillic-700-normal-FWckWEfO.woff           8.79 kB\ndist/assets/open-sans-cyrillic-600-normal-C5LXWJm_.woff           9.04 kB\ndist/assets/open-sans-cyrillic-400-normal-XMp_Qeuo.woff           9.10 kB\ndist/assets/open-sans-greek-700-normal-YcFp24oM.woff2             9.33 kB\ndist/assets/open-sans-greek-400-normal-BKm6CSmU.woff2             9.34 kB\ndist/assets/open-sans-greek-600-normal-CkCBI2Km.woff2             9.46 kB\ndist/assets/open-sans-symbols-700-normal-DfXrtqu8.woff2          10.44 kB\ndist/assets/open-sans-symbols-400-normal-OZvd8qMe.woff2          10.63 kB\ndist/assets/open-sans-symbols-600-normal-DgwZOEXg.woff2          10.68 kB\ndist/assets/open-sans-cyrillic-700-normal-Db4W_Rwa.woff2         10.88 kB\ndist/assets/open-sans-cyrillic-600-normal-BuMhxFId.woff2         11.10 kB\ndist/assets/open-sans-cyrillic-400-normal-DvjyhnTk.woff2         11.11 kB\ndist/assets/open-sans-latin-ext-700-normal-IE4yTLg1.woff         13.55 kB\ndist/assets/open-sans-latin-ext-600-normal-YZ6Vktkr.woff         13.89 kB\ndist/assets/open-sans-latin-ext-400-normal-BfzJ9CTS.woff         14.01 kB\ndist/assets/open-sans-latin-ext-700-normal-DatbY7Hl.woff2        15.07 kB\ndist/assets/open-sans-cyrillic-ext-700-normal-hbT5P32v.woff      15.20 kB\ndist/assets/open-sans-latin-ext-600-normal-CXDaa6Q7.woff2        15.28 kB\ndist/assets/open-sans-latin-ext-400-normal-URAvo6nN.woff2        15.38 kB\ndist/assets/open-sans-cyrillic-ext-600-normal-DX5V8c14.woff      15.88 kB\ndist/assets/open-sans-cyrillic-ext-400-normal-CtkCLoLZ.woff      15.91 kB\ndist/assets/open-sans-latin-700-normal-CZCQA30i.woff             16.68 kB\ndist/assets/open-sans-latin-600-normal-C3dWW5mx.woff             17.19 kB\ndist/assets/open-sans-latin-400-normal-DKniycaP.woff             17.25 kB\ndist/assets/open-sans-cyrillic-ext-700-normal-BWp9aGB1.woff2     17.52 kB\ndist/assets/open-sans-math-700-normal-B7X9EnEK.woff              17.84 kB\ndist/assets/open-sans-cyrillic-ext-600-normal-CivhzOCV.woff2     18.01 kB\ndist/assets/open-sans-cyrillic-ext-400-normal-B28g4zcY.woff2     18.03 kB\ndist/assets/open-sans-latin-700-normal-CceUhp2e.woff2            18.20 kB\ndist/assets/open-sans-math-600-normal-CWMKYWAo.woff              18.35 kB\ndist/assets/open-sans-math-400-normal-Cs0GbA_j.woff              18.37 kB\ndist/assets/open-sans-latin-600-normal-Cp4N6AwT.woff2            18.62 kB\ndist/assets/open-sans-latin-400-normal-Bk63H6sG.woff2            18.64 kB\ndist/assets/open-sans-math-700-normal-EYnC2qGX.woff2             19.26 kB\ndist/assets/open-sans-math-600-normal-DQ8cZjrd.woff2             19.63 kB\ndist/assets/open-sans-math-400-normal-C76BUjK0.woff2             19.70 kB\ndist/assets/pdf.worker.min-CIqJB0yW.mjs                       1,271.92 kB\ndist/assets/index-Cpsad0d5.css                                   50.29 kB │ gzip:  21.26 kB\ndist/assets/pdf.worker.min-CznDVcar.js                            0.07 kB │ gzip:   0.09 kB\ndist/assets/index-C1bi59KP.js                                   248.29 kB │ gzip:  78.63 kB\ndist/assets/index-BOVSGWRu.js                                   310.76 kB │ gzip:  99.52 kB\ndist/assets/pdf-CSBJaSV9.js                                     450.84 kB │ gzip: 135.42 kB\n✓ built in 2.28s\n",
+      "stderr": ""
+    },
+    {
+      "command": "npm test",
+      "exitCode": 0,
+      "counts": {
+        "tests": 15,
+        "pass": 15,
+        "fail": 0,
+        "skipped": 0
+      },
+      "stdout": "\n> document-aware-adaptive-reader@0.1.0 test\n> node --experimental-strip-types --test src/core/*.test.ts\n\n✔ long document suggests guided mode (5.5155ms)\n✔ manual overrides take priority over preset (0.1663ms)\n✔ default preset is not mutated by changes (0.1324ms)\n✔ analysis handles empty documents (0.1326ms)\n✔ detects an explicit deadline and requirement (3.0773ms)\n✔ optional and negated requirements do not trigger (0.2427ms)\n✔ optional wording does not suppress a requirement in a separate clause (1.0702ms)\n✔ recognises application closing dates and excludes cancelled or unannounced deadlines (0.1325ms)\n✔ ordinary dates alone do not trigger a deadline (0.4396ms)\n✔ links signals to their source block (0.6867ms)\n✔ TXT parsing preserves text and heading order (1.4968ms)\n✔ empty blocks are discarded and stable ids assigned (0.6653ms)\n✔ demo document is structured and realistic (0.4777ms)\n✔ TXT fixture import preserves short section labels as headings (4.0591ms)\n✔ rejects empty or unsupported documents before parsing (0.8367ms)\nℹ tests 15\nℹ suites 0\nℹ pass 15\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 152.3981\n",
+      "stderr": ""
+    },
+    {
+      "command": "npm run test:browser",
+      "exitCode": 0,
+      "counts": {
+        "tests": 10,
+        "pass": 10,
+        "fail": 0,
+        "skipped": 0
+      },
+      "stdout": "\n> document-aware-adaptive-reader@0.1.0 test:browser\n> node --test tests/browser.test.mjs\n\n✔ TXT fixture imports in the production app without uploads (415.4153ms)\n✔ DOCX fixture imports in the production app without uploads (340.166ms)\n✔ PDF fixture imports in the production app without uploads (425.2074ms)\n✔ welcome, import and About present research, format and privacy guidance (211.0044ms)\n✔ flagged warning stays above the scrolling list and entries still focus the source (348.5199ms)\n✔ Word import keeps inline formatting text and nested items in reading order (273.1552ms)\n✔ PDF import accepts short text and rejects genuinely textless pages (446.2384ms)\n✔ invalid PDF shows an error and a later import can succeed (489.9441ms)\n✔ opening a sample or clearing the reader supersedes a pending import (299.3059ms)\n✔ keyboard outline navigation focuses the source without adding paragraph tab stops (334.6587ms)\nℹ tests 10\nℹ suites 0\nℹ pass 10\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 4167.8702\n",
+      "stderr": ""
+    },
+    {
+      "command": "npm run test:accessibility",
+      "exitCode": 0,
+      "counts": {
+        "tests": 13,
+        "pass": 13,
+        "fail": 0,
+        "skipped": 0
+      },
+      "stdout": "\n> document-aware-adaptive-reader@0.1.0 test:accessibility\n> node --test tests/accessibility.test.mjs\n\n✔ axe original state: desktop-welcome (582.4896ms)\n✔ axe original state: desktop-guided-signals (744.5043ms)\n✔ axe original state: mobile-high-contrast (702.8657ms)\n✔ reader theme with focus, signals and typography overrides: Warm paper (985.6256ms)\n✔ reader theme with focus, signals and typography overrides: White (1003.1047ms)\n✔ reader theme with focus, signals and typography overrides: Dark (987.1715ms)\n✔ reader theme with focus, signals and typography overrides: High contrast (1006.0807ms)\n✔ axe covers PDF warning and invalid import error (808.1669ms)\n✔ keyboard skip link, outline jump and settings show visible focus (293.4966ms)\n✔ icon and switch colours remain distinguishable in enabled states (224.3888ms)\n✔ forced colours preserve focus, flag markers and switch state (470.4903ms)\n✔ Chromium browser zoom and WCAG text-spacing overrides at 200% (1249.3646ms)\n✔ Chromium browser zoom and WCAG text-spacing overrides at 400% (1082.6051ms)\nℹ tests 13\nℹ suites 0\nℹ pass 13\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 10739.2914\n",
+      "stderr": ""
+    },
+    {
+      "command": "node --test experiments/evaluation/adaptation.test.mjs",
+      "exitCode": 0,
+      "counts": {
+        "tests": 12,
+        "pass": 12,
+        "fail": 0,
+        "skipped": 0
+      },
+      "stdout": "✔ standard fallback (1.1892ms)\n✔ average equal to threshold (0.1184ms)\n✔ average above threshold (0.0873ms)\n✔ one long paragraph (0.1002ms)\n✔ two long paragraphs (0.0991ms)\n✔ 600 words and one heading (0.1109ms)\n✔ 601 words and one heading (0.0861ms)\n✔ 601 words and two headings (0.0777ms)\n✔ density wins over limited headings (0.123ms)\n✔ 351 characters counts as long while 350 does not (3.8186ms)\n✔ manual false and zero override guided preset without changing later defaults (0.7289ms)\n✔ settings preserve content, profile switches discard overrides, and import and clear reset the reader (671.0753ms)\nℹ tests 12\nℹ suites 0\nℹ pass 12\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 1226.6436\n",
+      "stderr": ""
+    }
+  ]
+}

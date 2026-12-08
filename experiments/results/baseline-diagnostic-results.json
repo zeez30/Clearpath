@@ -1,0 +1,108 @@
+{
+  "description": "Adversarial diagnostic stress cases written after inspection of the rules, NOT independent validation.",
+  "runAt": "2026-12-08T12:08:49.742Z",
+  "caseCount": 26,
+  "exactMatches": 18,
+  "totals": [
+    {
+      "kind": "deadline",
+      "tp": 5,
+      "fp": 2,
+      "fn": 3,
+      "precision": 0.7142857142857143,
+      "recall": 0.625,
+      "f1": 0.6666666666666666
+    },
+    {
+      "kind": "requirement",
+      "tp": 8,
+      "fp": 0,
+      "fn": 3,
+      "precision": 1,
+      "recall": 0.7272727272727273,
+      "f1": 0.8421052631578948
+    }
+  ],
+  "failures": [
+    {
+      "id": "D01",
+      "text": "You do not need to attend the workshop, but you must submit the report.",
+      "expected": [
+        "requirement"
+      ],
+      "scenario": "mixed optional and required clauses",
+      "actual": [],
+      "correct": false
+    },
+    {
+      "id": "D02",
+      "text": "The optional seminar is not required, but the report must include the final tests.",
+      "expected": [
+        "requirement"
+      ],
+      "scenario": "negation scopes only the seminar",
+      "actual": [],
+      "correct": false
+    },
+    {
+      "id": "D03",
+      "text": "The deadline was cancelled on 21 October 2026.",
+      "expected": [],
+      "scenario": "cancelled deadline",
+      "actual": [
+        "deadline"
+      ],
+      "correct": false
+    },
+    {
+      "id": "D04",
+      "text": "No submission deadline has been announced.",
+      "expected": [],
+      "scenario": "nonexistent deadline",
+      "actual": [
+        "deadline"
+      ],
+      "correct": false
+    },
+    {
+      "id": "D05",
+      "text": "Applications close on 14 January 2027.",
+      "expected": [
+        "deadline"
+      ],
+      "scenario": "closing date without 'by'",
+      "actual": [],
+      "correct": false
+    },
+    {
+      "id": "D06",
+      "text": "The project is due 12/12/2026.",
+      "expected": [
+        "deadline"
+      ],
+      "scenario": "due plus date without 'on'",
+      "actual": [],
+      "correct": false
+    },
+    {
+      "id": "D18",
+      "text": "Submit the signed declaration with your assignment.",
+      "expected": [
+        "requirement"
+      ],
+      "scenario": "imperative instruction without modal verb",
+      "actual": [],
+      "correct": false
+    },
+    {
+      "id": "D23",
+      "text": "All applications are due 14 January 2027.",
+      "expected": [
+        "deadline"
+      ],
+      "scenario": "due date in natural order",
+      "actual": [],
+      "correct": false
+    }
+  ]
+}
