@@ -46,7 +46,15 @@ npm run test:accessibility
 npm run test:government
 ```
 
-The browser suites use the production build. [Final verification and fixture provenance](docs/FINAL-VERIFICATION.md) describe the authentic test files, the archived Scottish Government PDF needed for exact reproduction, and the limitations of the measured results. [The original evaluation](experiments/evaluation/RESULTS.md) and [research audit](experiments/research-audit/README.md) are historical records. Reproduce historical interface experiments from their original code revision.
+The browser suites use the production build. [Final evaluation instructions](docs/FINAL-EVALUATION.md) list the five original sources, document checksums and commands. The five document files are supplied separately and are absent from this repository. [Earlier verification](docs/FINAL-VERIFICATION.md) describes the release candidate before this evaluation. [The original evaluation](experiments/evaluation/RESULTS.md) and [research audit](experiments/research-audit/README.md) are historical records. Reproduce historical interface experiments from their original code revision.
+
+## Final evaluation documents
+
+- [Scottish Government short-term let licensing guidance, Part 1](https://www.gov.scot/publications/short-term-lets-licensing-scheme-part-1-guidance-hosts-operators/)
+- [PSG Due Diligence Questionnaire v29](https://psglegal.co.uk/due-diligence-questionnaire/)
+- [PSG Model Commercial Lease, Office 01 v12](https://psglegal.co.uk/leases-based-on-the-model-commercial-lease-mcl/)
+- [PSG Offer to Grant a Lease v12](https://psglegal.co.uk/offers/)
+- [PSG Completion Checklist v6](https://psglegal.co.uk/completion-checklist/)
 
 ## Limitations
 

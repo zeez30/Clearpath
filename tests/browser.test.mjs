@@ -87,7 +87,7 @@ test('welcome, import and About present research, format and privacy guidance', 
     await about.getByText(disclaimer,{exact:true}).waitFor();
     await about.getByText('Academic Demonstration',{exact:true}).waitFor();
     assert.equal(await page.getByRole('button',{name:'Open sample document'}).count(),0);
-    await page.locator('input[type=file]').setInputFiles(fileURLToPath(new URL('./fixtures/government/licensing-scheme.txt', import.meta.url)));
+    await page.locator('input[type=file]').setInputFiles(fileURLToPath(new URL('../experiments/fixtures/fictional-assessment-brief.txt', import.meta.url)));
     await about.getByRole('heading', {name:'About Clearpath'}).waitFor();
   } finally { await page.close(); }
 });
@@ -134,7 +134,7 @@ test('desktop outline and reading settings can be opened and closed independentl
   const page = await browser.newPage({viewport:{width:1280,height:800}});
   try {
     await page.goto(origin);
-    await page.locator('input[type=file]').setInputFiles(fileURLToPath(new URL('./fixtures/government/licensing-scheme.txt', import.meta.url)));
+    await page.locator('input[type=file]').setInputFiles(fileURLToPath(new URL('../experiments/fixtures/fictional-assessment-brief.txt', import.meta.url)));
     const outline = page.getByRole('button', {name:'Outline',exact:true});
     const settings = page.getByRole('button', {name:'Reading settings',exact:true});
     const reader = page.getByRole('region', {name:'Reading document'});
@@ -161,24 +161,26 @@ test('desktop outline and reading settings can be opened and closed independentl
   } finally { await page.close(); }
 });
 
-test('uploaded licensing guidance opens in dark mode and keeps other themes available', async () => {
+test('uploaded regression fixture opens in dark mode and keeps other themes available', async () => {
   const page = await browser.newPage();
   try {
     await page.goto(origin);
     const shell = page.locator('.app-shell');
     assert.equal(await shell.getAttribute('data-theme'), 'dark');
-    await page.locator('input[type=file]').setInputFiles(fileURLToPath(new URL('./fixtures/government/licensing-scheme.txt', import.meta.url)));
-    await page.getByRole('heading', {name:'licensing-scheme.txt'}).waitFor();
+    await page.locator('input[type=file]').setInputFiles(fileURLToPath(new URL('../experiments/fixtures/fictional-assessment-brief.txt', import.meta.url)));
+    await page.getByRole('heading', {name:'fictional-assessment-brief.txt'}).waitFor();
     const reader = page.getByRole('region', {name:'Reading document'});
-    await reader.getByRole('heading',{name:'Licensing scheme'}).waitFor();
+    await reader.getByRole('heading',{name:'Background'}).waitFor();
     assert.ok(await reader.evaluate(element => element.classList.contains('reader-dark')));
-    await page.getByRole('button', {name:'Apply guided'}).press('Enter');
+    await page.getByRole('button', {name:'Reading settings',exact:true}).press('Enter');
+    await page.getByRole('button', {name:'Guided',exact:true}).press('Enter');
+    await page.getByRole('button', {name:'Reading settings',exact:true}).press('Enter');
     await page.getByRole('group', {name:'Reading focus controls'}).waitFor();
     assert.equal(await shell.getAttribute('data-theme'), 'dark');
     await page.getByRole('button', {name:/^Flagged/}).press('Enter');
     await page.getByText(/may miss important information/).waitFor();
-    await page.getByRole('button', {name:/You must obtain a licence from your local council/}).press('Enter');
-    assert.match(await reader.locator('.text-block:focus').innerText(), /must obtain a licence/);
+    await page.getByRole('button', {name:/The submission deadline is 15 January 2027/}).press('Enter');
+    assert.match(await reader.locator('.text-block:focus').innerText(), /submission deadline/);
     await page.getByRole('button', {name:'Reading settings',exact:true}).press('Enter');
     const background = page.getByRole('combobox', {name:'Background'});
     for (const [label, value] of [['Warm paper','paper'],['White','white'],['High contrast','high-contrast'],['Dark','dark']]) {
@@ -263,8 +265,8 @@ test('clearing the reader supersedes a pending replacement import', async () => 
   const page = await browser.newPage();
   try {
     await page.goto(origin);
-    await page.locator('input[type=file]').setInputFiles(fileURLToPath(new URL('./fixtures/government/licensing-scheme.txt', import.meta.url)));
-    await page.getByRole('heading',{name:'licensing-scheme.txt'}).waitFor();
+    await page.locator('input[type=file]').setInputFiles(fileURLToPath(new URL('../experiments/fixtures/fictional-assessment-brief.txt', import.meta.url)));
+    await page.getByRole('heading',{name:'fictional-assessment-brief.txt'}).waitFor();
     await page.evaluate(() => {
       File.prototype.text = () => new Promise(resolve => { window.finishImport = resolve; });
     });
@@ -281,13 +283,13 @@ test('keyboard outline navigation focuses the source without adding paragraph ta
   const page = await browser.newPage();
   try {
     await page.goto(origin);
-    await page.locator('input[type=file]').setInputFiles(fileURLToPath(new URL('./fixtures/government/licensing-scheme.txt', import.meta.url)));
+    await page.locator('input[type=file]').setInputFiles(fileURLToPath(new URL('../experiments/fixtures/fictional-assessment-brief.txt', import.meta.url)));
     await page.getByRole('button', { name: 'Reading settings' }).press('Enter');
     await page.getByRole('button', { name: 'Guided', exact: true }).click();
     await page.getByRole('button', { name: 'Outline', exact: true }).press('Enter');
-    await page.getByRole('button', { name: 'Licensing scheme', exact: true }).press('Enter');
+    await page.getByRole('button', { name: 'Background', exact: true }).press('Enter');
     const reader = page.getByRole('region', { name: 'Reading document' });
-    assert.equal(await reader.getByRole('heading', { name: 'Licensing scheme' }).evaluate(el => el === document.activeElement), true);
+    assert.equal(await reader.getByRole('heading', { name: 'Background' }).evaluate(el => el === document.activeElement), true);
     assert.equal(await reader.locator('.text-block[tabindex="0"]').count(), 0);
     await page.getByRole('checkbox', { name: /Show outline/ }).uncheck();
     assert.equal(await page.getByRole('button', { name: /^Flagged/ }).getAttribute('aria-expanded'), 'true');

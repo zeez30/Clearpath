@@ -7,3 +7,7 @@ coverage/
 .env*
 !*.env.example
 .env
+Test_Documents/
+Test_Results/
+Clearpath_Final_Submission/
+/tests/fixtures/government/

@@ -1,0 +1,73 @@
+[
+  {
+    "filename": "short-term-lets-licensing-scheme-part-1-guidance-hosts-operators.pdf",
+    "title": "Short Term Lets in Scotland Licensing Scheme – Part 1 Guidance for Hosts and Operators",
+    "publisher": "Scottish Government",
+    "edition": "25 March 2026; publisher-linked PDF captured 12 December 2026",
+    "publicationUrl": "https://www.gov.scot/publications/short-term-lets-licensing-scheme-part-1-guidance-hosts-operators/",
+    "downloadUrl": "https://www.gov.scot/binaries/content/documents/govscot/publications/advice-and-guidance/2026/03/short-term-lets-licensing-scheme-part-1-guidance-hosts-operators/documents/short-term-lets-licensing-scheme-part-1-guidance-hosts-operators/short-term-lets-licensing-scheme-part-1-guidance-hosts-operators/govscot%3Adocument/short-term-lets-licensing-scheme-part-1-guidance-hosts-operators.pdf",
+    "sha256": "f93cc2796c5c60af518541f8b4632f04b748c12989894b9c50fc87e0f8a6a3c7",
+    "downloadedOn": "2026-12-12",
+    "pageCount": 54
+  },
+  {
+    "filename": "Due_Diligence_Questionnaire_v29_.docx",
+    "title": "Due Diligence Questionnaire",
+    "publisher": "Property Standardisation Group",
+    "edition": "v29",
+    "publicationUrl": "https://psglegal.co.uk/due-diligence-questionnaire/",
+    "downloadUrl": "https://docs.google.com/document/d/15QWeka3Xnj8B4VoeDnMoT1nS6lJuCqfu/export?format=docx",
+    "sha256": "b33b09b2b88033cddd7224a60390903bcc89644435eb0b9c5d39ff827a9c2358",
+    "downloadedOn": "2026-12-12",
+    "sourceWordXml": {
+      "tablesIncludingNested": 187,
+      "tableRows": 212,
+      "explicitNumberingProperties": 12
+    }
+  },
+  {
+    "filename": "Lease__based_on_Model_Commercial_Lease_Building__OFFICE_01__v12.docx",
+    "title": "Lease based on Model Commercial Lease Building (Office 01)",
+    "publisher": "Property Standardisation Group",
+    "edition": "MCL v1.9, PSG v12",
+    "publicationUrl": "https://psglegal.co.uk/leases-based-on-the-model-commercial-lease-mcl/",
+    "downloadUrl": "https://docs.google.com/document/d/1z9DbBWVMa76GV0d9NFnF_0s8XJn47sm4/export?format=docx",
+    "sha256": "3f60b5521d7f07492c8bcadb7e2e38cfe62f4b3c678a287498b4518d135910d1",
+    "downloadedOn": "2026-12-12",
+    "sourceWordXml": {
+      "tablesIncludingNested": 1,
+      "tableRows": 1,
+      "explicitNumberingProperties": 1
+    }
+  },
+  {
+    "filename": "Offer_to_Grant_a_Lease_v12.docx",
+    "title": "Offer to Grant a Lease",
+    "publisher": "Property Standardisation Group",
+    "edition": "v12",
+    "publicationUrl": "https://psglegal.co.uk/offers/",
+    "downloadUrl": "https://docs.google.com/document/d/1UOQYHtz2iOD_OjEd-uhtAj37bLKzJyso/export?format=docx",
+    "sha256": "8f5916b6769c89425b885527c8ed22a6e61cd4e18494ce5c8965bbb1fd9171de",
+    "downloadedOn": "2026-12-12",
+    "sourceWordXml": {
+      "tablesIncludingNested": 2,
+      "tableRows": 4,
+      "explicitNumberingProperties": 213
+    }
+  },
+  {
+    "filename": "Checklist_V6.DOCX",
+    "title": "Completion Checklist",
+    "publisher": "Property Standardisation Group",
+    "edition": "v6",
+    "publicationUrl": "https://psglegal.co.uk/completion-checklist/",
+    "downloadUrl": "https://docs.google.com/document/d/15yZNx0FyumPFL7oevokGaB5udjx8wY2K/export?format=docx",
+    "sha256": "683e4e3dd5f293d52c785a7b43d16ff769c6d64a6e4cebc3fcf635473bd47159",
+    "downloadedOn": "2026-12-12",
+    "sourceWordXml": {
+      "tablesIncludingNested": 2,
+      "tableRows": 43,
+      "explicitNumberingProperties": 37
+    }
+  }
+]
