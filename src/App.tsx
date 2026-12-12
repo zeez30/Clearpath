@@ -1,7 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import type { ChangeEvent, CSSProperties, DragEvent } from 'react';
 import { analyseDocument, getEffectiveSettings, suggestAdaptation } from './core/adaptation.ts';
-import { getWorkshopSample } from './sample.ts';
 import type { DocumentAnalysis, ReadingDocument, ReadingFont, ReadingProfile, ReadingSettings, ReadingTheme } from './core/types.ts';
 import { importFile } from './parsers/importFile.ts';
 
@@ -95,6 +94,13 @@ function Reader({document,analysis,settings,focusId,onFocus}: {
 
 function formatError(error:unknown):string {return error instanceof Error ? error.message : 'Something went wrong while reading the document.';}
 
+function AcademicDisclaimer() {
+  return <div className="academic-disclaimer">
+    <strong>Academic Demonstration</strong>
+    <p>Clearpath is a prototype developed as part of an MEng Software Engineering research project. It is intended for demonstration and evaluation purposes only and should not be relied upon for important decisions.</p>
+  </div>;
+}
+
 function DocumentGuidance() {
   return <div className="import-notes">
         <p id="import-guidance" className="document-guidance">Clearpath supports TXT, DOCX and text-based PDF files. Complex layouts, tables and multi-column PDFs may not display correctly. Scanned PDFs are not currently supported.</p>
@@ -153,7 +159,6 @@ export default function App() {
   const jumpTo=(id:string)=>{setFocusId(id);jumpToBlock(id);};
   const headings=activeDoc?.blocks.filter(block=>block.kind==='heading') ?? [];
   const showError = error && <div role="alert" className="error-banner"><strong>Couldn't open the document.</strong><p>{error}</p></div>;
-  const openSample = () => openDocument(getWorkshopSample());
   const togglePanel = (next: 'outline' | 'signals') => setPanel(current => current === next ? null : next);
   return <div className="app-shell" data-theme={activeDoc ? settings.theme : 'dark'}>
     <a className="skip-link" href="#main-content">Skip to reader</a>
@@ -167,6 +172,7 @@ export default function App() {
           <h3 id="about-clearpath">About Clearpath</h3>
           <p>Clearpath is an MEng Software Engineering research project. It explores how a reading interface can use rules based on a document's structure to suggest settings you can adjust, such as text size and spacing.</p>
           <p>Participant studies have yet to establish its accessibility or usability benefits. Clearpath is still under development and may contain errors. Always check the original document.</p>
+          <AcademicDisclaimer/>
         </section>
       {activeDoc && <DocumentGuidance/>}
     </div>
@@ -175,9 +181,8 @@ export default function App() {
         <h1 ref={headingRef} tabIndex={-1}>Open a document</h1>
         {showError}
         <FilePicker onFile={openFile} busy={busy}/>
-        <button className="text-button sample-action" type="button" onClick={openSample}>Open sample document</button>
+        <AcademicDisclaimer/>
         <DocumentGuidance/>
-        <p className="welcome-footnote">Clearpath is a research prototype designed to explore accessible reading interfaces. It has not been clinically evaluated or proven to improve reading performance for people with dyslexia.</p>
       </section> : <>
         <div className="document-toolbar">
           <div className="document-heading">
@@ -186,7 +191,6 @@ export default function App() {
           </div>
           <div className="toolbar-actions">
             <FilePicker onFile={openFile} busy={busy} compact/>
-            <button type="button" className="text-button" onClick={openSample}>Open sample document</button>
             <button type="button" className="text-button" onClick={closeDocument}>Clear</button>
           </div>
         </div>

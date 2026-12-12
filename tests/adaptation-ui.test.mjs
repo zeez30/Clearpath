@@ -1,3 +1,4 @@
+import { fileURLToPath } from 'node:url';
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import { chromium } from 'playwright';
@@ -9,7 +10,7 @@ test('redesigned toolbar preserves text, override precedence and session resets'
     browser = await chromium.launch();
     const page = await browser.newPage();
     await page.goto('http://127.0.0.1:' + server.httpServer.address().port);
-    await page.getByRole('button',{name:'Open sample document'}).click();
+    await page.locator('input[type=file]').setInputFiles(fileURLToPath(new URL('./fixtures/government/licensing-scheme.txt', import.meta.url)));
     await page.getByRole('button',{name:'Reading settings',exact:true}).press('Enter');
     const content = page.locator('.reader-content');
     const before = await content.locator('.text-block').allTextContents();
@@ -31,7 +32,7 @@ test('redesigned toolbar preserves text, override precedence and session resets'
     await page.getByRole('button',{name:'Clear',exact:true}).click();
     assert.equal(await content.count(),0);
     assert.equal(await page.getByRole('region',{name:'Reading settings'}).count(),0);
-    await page.getByRole('button',{name:'Open sample document'}).press('Enter');
+    await page.locator('input[type=file]').setInputFiles(fileURLToPath(new URL('./fixtures/government/licensing-scheme.txt', import.meta.url)));
     await page.getByRole('button',{name:'Reading settings',exact:true}).press('Enter');
     assert.equal(await mode.getByRole('button',{name:'Standard'}).getAttribute('aria-pressed'),'true');
     assert.equal(await focus.isChecked(),false);

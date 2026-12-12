@@ -72,7 +72,7 @@ test('welcome, import and About present research, format and privacy guidance', 
   const page = await browser.newPage();
   try {
     await page.goto(origin);
-    await page.getByRole('region', {name:'Reading workspace'}).getByText(/has not been clinically evaluated/).waitFor();
+    await page.getByRole('region', {name:'Reading workspace'}).getByText(/intended for demonstration and evaluation purposes only/).waitFor();
     assert.equal(await page.getByRole('complementary', {name:'Document navigation'}).count(), 0);
     const welcome = page.getByRole('region', {name:'Reading workspace'});
     await welcome.getByRole('heading', {name:'Open a document'}).waitFor();
@@ -82,9 +82,12 @@ test('welcome, import and About present research, format and privacy guidance', 
     await welcome.getByText(/process documents in your browser without uploading/).waitFor();
     await page.getByRole('button', {name:'About Clearpath'}).press('Enter');
     const about = page.getByRole('region', {name:'About Clearpath'});
-    await about.getByText(/MEng Software Engineering research project/).waitFor();
-    await about.getByText(/Participant studies have yet to establish/).waitFor();
-    await page.getByRole('button', {name:'Open sample document'}).press('Enter');
+    const disclaimer = 'Clearpath is a prototype developed as part of an MEng Software Engineering research project. It is intended for demonstration and evaluation purposes only and should not be relied upon for important decisions.';
+    await welcome.getByText(disclaimer,{exact:true}).waitFor();
+    await about.getByText(disclaimer,{exact:true}).waitFor();
+    await about.getByText('Academic Demonstration',{exact:true}).waitFor();
+    assert.equal(await page.getByRole('button',{name:'Open sample document'}).count(),0);
+    await page.locator('input[type=file]').setInputFiles(fileURLToPath(new URL('./fixtures/government/licensing-scheme.txt', import.meta.url)));
     await about.getByRole('heading', {name:'About Clearpath'}).waitFor();
   } finally { await page.close(); }
 });
@@ -131,7 +134,7 @@ test('desktop outline and reading settings can be opened and closed independentl
   const page = await browser.newPage({viewport:{width:1280,height:800}});
   try {
     await page.goto(origin);
-    await page.getByRole('button', {name:'Open sample document'}).press('Enter');
+    await page.locator('input[type=file]').setInputFiles(fileURLToPath(new URL('./fixtures/government/licensing-scheme.txt', import.meta.url)));
     const outline = page.getByRole('button', {name:'Outline',exact:true});
     const settings = page.getByRole('button', {name:'Reading settings',exact:true});
     const reader = page.getByRole('region', {name:'Reading document'});
@@ -158,26 +161,24 @@ test('desktop outline and reading settings can be opened and closed independentl
   } finally { await page.close(); }
 });
 
-test('the fictional workshop sample opens in dark mode and keeps other themes available', async () => {
+test('uploaded licensing guidance opens in dark mode and keeps other themes available', async () => {
   const page = await browser.newPage();
   try {
     await page.goto(origin);
     const shell = page.locator('.app-shell');
     assert.equal(await shell.getAttribute('data-theme'), 'dark');
-    await page.getByRole('button', {name:'Open sample document'}).press('Enter');
-    await page.getByRole('heading', {name:'Community Arts Workshop Information Pack'}).waitFor();
+    await page.locator('input[type=file]').setInputFiles(fileURLToPath(new URL('./fixtures/government/licensing-scheme.txt', import.meta.url)));
+    await page.getByRole('heading', {name:'licensing-scheme.txt'}).waitFor();
     const reader = page.getByRole('region', {name:'Reading document'});
-    await reader.getByText(/^This is a fictional sample/).waitFor();
-    assert.equal(await reader.locator('h2').count(), 6);
-    assert.equal(await reader.locator('.list-text').count(), 12);
+    await reader.getByRole('heading',{name:'Licensing scheme'}).waitFor();
     assert.ok(await reader.evaluate(element => element.classList.contains('reader-dark')));
     await page.getByRole('button', {name:'Apply guided'}).press('Enter');
     await page.getByRole('group', {name:'Reading focus controls'}).waitFor();
     assert.equal(await shell.getAttribute('data-theme'), 'dark');
     await page.getByRole('button', {name:/^Flagged/}).press('Enter');
     await page.getByText(/may miss important information/).waitFor();
-    await page.getByRole('button', {name:/The registration deadline is 17 May 2027/}).press('Enter');
-    assert.match(await reader.locator('.text-block:focus').innerText(), /registration deadline/);
+    await page.getByRole('button', {name:/You must obtain a licence from your local council/}).press('Enter');
+    assert.match(await reader.locator('.text-block:focus').innerText(), /must obtain a licence/);
     await page.getByRole('button', {name:'Reading settings',exact:true}).press('Enter');
     const background = page.getByRole('combobox', {name:'Background'});
     for (const [label, value] of [['Warm paper','paper'],['White','white'],['High contrast','high-contrast'],['Dark','dark']]) {
@@ -258,41 +259,35 @@ test('invalid PDF shows an error and a later import can succeed', async () => {
   }
 });
 
-test('opening a sample or clearing the reader supersedes a pending import', async () => {
+test('clearing the reader supersedes a pending replacement import', async () => {
   const page = await browser.newPage();
   try {
     await page.goto(origin);
+    await page.locator('input[type=file]').setInputFiles(fileURLToPath(new URL('./fixtures/government/licensing-scheme.txt', import.meta.url)));
+    await page.getByRole('heading',{name:'licensing-scheme.txt'}).waitFor();
     await page.evaluate(() => {
       File.prototype.text = () => new Promise(resolve => { window.finishImport = resolve; });
     });
-    const input = page.locator('input[type=file]');
-    const sample = page.getByRole('button', { name: 'Open sample document' });
-    for (const action of [sample, page.getByRole('button', { name: 'Clear', exact: true })]) {
-      await input.setInputFiles(fixture('fictional-assessment-brief.txt'));
-      await page.getByRole('button', { name: 'Reading document...' }).waitFor();
-      await action.click();
-      await page.evaluate(() => window.finishImport('Stale document text.'));
-      await page.getByRole('button', { name: action === sample ? 'Open another' : 'Choose document' }).waitFor();
-      const expected = action === sample ? 'Community Arts Workshop Information Pack' : 'Open a document';
-      await page.getByRole('heading', { name: expected }).waitFor();
-      assert.equal(await page.getByText('Stale document text.').count(), 0);
-    }
-  } finally {
-    await page.close();
-  }
+    await page.locator('input[type=file]').setInputFiles(fixture('fictional-assessment-brief.txt'));
+    await page.waitForFunction(() => typeof window.finishImport === 'function');
+    await page.getByRole('button',{name:'Clear',exact:true}).click();
+    await page.evaluate(() => window.finishImport('Stale document text.'));
+    await page.getByRole('heading',{name:'Open a document'}).waitFor();
+    assert.equal(await page.getByText('Stale document text.').count(),0);
+  } finally { await page.close(); }
 });
 
 test('keyboard outline navigation focuses the source without adding paragraph tab stops', async () => {
   const page = await browser.newPage();
   try {
     await page.goto(origin);
-    await page.getByRole('button', { name: 'Open sample document' }).click();
+    await page.locator('input[type=file]').setInputFiles(fileURLToPath(new URL('./fixtures/government/licensing-scheme.txt', import.meta.url)));
     await page.getByRole('button', { name: 'Reading settings' }).press('Enter');
     await page.getByRole('button', { name: 'Guided', exact: true }).click();
     await page.getByRole('button', { name: 'Outline', exact: true }).press('Enter');
-    await page.getByRole('button', { name: 'About the workshop', exact: true }).press('Enter');
+    await page.getByRole('button', { name: 'Licensing scheme', exact: true }).press('Enter');
     const reader = page.getByRole('region', { name: 'Reading document' });
-    assert.equal(await reader.getByRole('heading', { name: 'About the workshop' }).evaluate(el => el === document.activeElement), true);
+    assert.equal(await reader.getByRole('heading', { name: 'Licensing scheme' }).evaluate(el => el === document.activeElement), true);
     assert.equal(await reader.locator('.text-block[tabindex="0"]').count(), 0);
     await page.getByRole('checkbox', { name: /Show outline/ }).uncheck();
     assert.equal(await page.getByRole('button', { name: /^Flagged/ }).getAttribute('aria-expanded'), 'true');

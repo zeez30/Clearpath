@@ -1,147 +1,55 @@
-# Clearpath - Document-aware adaptive reader
+# Clearpath
 
-A privacy-first **React + TypeScript** research prototype inspired by AdaptForge. The purpose is to investigate how document structure and user-selected needs can drive runtime interface adaptation for people who find dense digital text difficult to read or navigate, including some people with dyslexia.
+Clearpath is a browser-based React and TypeScript reader developed for an MEng Software Engineering research project. It investigates whether document characteristics such as paragraph length and structure can drive predictable, rule-based reading interface recommendations. The separate information detector flags possible deadlines and requirements using wording rules.
 
-This is a **software engineering research prototype**, not an evidence-based dyslexia treatment or a guarantee that every important requirement will be found.
+**Live website**
 
-## What the first version does
+[clearpath-alpha-two.vercel.app](https://clearpath-alpha-two.vercel.app/)
 
-- Opens **TXT**, **DOCX**, and **text-based PDF** files directly in the browser (no server-side upload).
-- Extracts paragraphs, lists and any identifiable headings into a common document structure.
-- Offers four font options (Arial, Verdana, Open Sans and Tahoma), font size, line/letter spacing, line width and light/dark/high-contrast backgrounds.
-- Supports paragraph focus, keyboard-friendly navigation, and clickable document headings.
-- Flags **possible** dates/deadlines and mandatory language using transparent, replaceable text rules. Each flag points back to its original passage.
-- Analyses paragraph length and heading structure to suggest a reading preset. The reader can accept, ignore or override the preset.
-- Keeps the file contents and preferences **in React/browser memory only**. Refreshing or clearing removes them. No accounts, document database, localStorage or intentionally initiated file uploads.
-- Includes a fictional demo brief so the app can be explored without importing personal information.
+## Academic Demonstration
 
-### Important limitations
+Clearpath is a prototype developed as part of an MEng Software Engineering research project. It is intended for demonstration and evaluation purposes only and should not be relied upon for important decisions.
 
-- PDF text extraction is imperfect, especially for tables, complex layouts, footnotes and multiple columns. **Scanned PDFs are not supported.**
-- Complex Word formatting is not reproduced. The application prioritises readable text and structural elements, not pixel-exact document layout.
-- Detection rules are simple heuristics, not semantic understanding. **A missing flag never means a document contains no important information.**
-- The suggested presets are design hypotheses. They have not been tested with people with dyslexia.
-- Speech synthesis is intentionally excluded from this version, because some browser speech voices may use online services. It can be evaluated later with an explicit privacy policy.
+## Use Clearpath
+
+1. Open the live website and choose or drop a TXT, DOCX or text-based PDF up to 12 MB. PDFs are limited to 100 pages.
+2. Review the suggested mode when one appears and choose **Apply** to accept it. You can also open **Reading settings** and choose **Standard** or **Guided**. Select **High contrast** manually in the same panel.
+3. Adjust the font, text size, line and letter spacing, reading width or background. Overrides take precedence while the current preset is selected. Changing presets or selecting **Reset** clears the overrides.
+4. Open **Outline** to navigate extracted headings. Open **Flagged** to review possible requirements or deadlines and jump to their source passages. Check the original document before acting.
+5. Choose **Clear** to end the session or **Open another** to replace the current document.
+
+Files are processed in the browser. The app has no accounts and does not upload documents or persist a reading session. Reloading clears the current session.
 
 ## Run locally
 
-Requires Node.js 22.13 or newer and npm. The initial `npm ci` downloads dependencies; **the documents you open after the app starts are not sent to the dependency registry**.
+Use Node.js 24 LTS and npm. The technical verification used Node.js 24.18.0. Use the checked-in lockfile for reproducible dependencies.
 
-```bash
+```sh
 npm ci
 npm run dev
-```
-
-Open the local address shown in your terminal, usually `http://127.0.0.1:5173`.
-
-For a production bundle:
-
-```bash
 npm run build
 npm run preview
 ```
 
-> Do not deploy the Vite development server publicly. The project is intended for local evaluation first. Deployment requires reviewing security headers and the privacy statement.
+Vercel builds the Vite application and serves its `dist` directory. Feature-branch previews and the approved production release must be checked against the evaluated Git commit.
 
-## Test and evaluate
+## Testing
 
-Run the core tests and synthetic evaluation scripts with Node.js:
-
-```bash
-npm test
-npm run evaluate
-node --experimental-strip-types experiments/evaluate.ts --challenge
-npm run diagnose
-npm run bench
-```
-
-- `npm test` checks paragraph parsing, TXT fixture import, rejected files, source references, negation, rule selection and manual preference precedence.
-- `npm run evaluate` scores a **49-statement development corpus**.
-- `--challenge` scores a **22-statement challenge corpus**. This set was used while refining the rules, so it is **NOT an independent holdout estimate** and should not be reported as generalisation accuracy.
-- `npm run diagnose` runs a **post-review** 26-case stress set; it found known failures and is **not independent validation**.
-- `npm run bench` times in-memory analysis across synthetic documents. These times exclude actual Word/PDF parsing and browser rendering.
-- Reports are written to `experiments/results/` as JSON.
-
-See `docs/EVALUATION_PLAN.md` for a plan to build a truly unseen, manually labelled external validation set before making generalisable accuracy claims.
-
-Run the Chromium regression suite against the production bundle:
-
-```bash
+```sh
 npx playwright install chromium
+npm run typecheck
 npm run build
+npm test
 npm run test:browser
+npm run test:adaptation
+npm run test:accessibility
+npm run test:government
 ```
 
-The suite covers TXT, DOCX and text-based PDF imports, observed network and storage activity, import failures, pending import replacement and keyboard navigation. It uses fictional fixtures.
+The browser suites use the production build. [Final verification and fixture provenance](docs/FINAL-VERIFICATION.md) describe the authentic test files, the archived Scottish Government PDF needed for exact reproduction, and the limitations of the measured results. [The original evaluation](experiments/evaluation/RESULTS.md) and [research audit](experiments/research-audit/README.md) are historical records. Reproduce historical interface experiments from their original code revision.
 
-## Architecture
+## Limitations
 
-```text
-Local file (TXT / DOCX / text-based PDF)
-               |
-               v
-     Client-side file parsers
-               |
-               v
-  DocumentBlock[] (text, kind, page)
-               |
-       +-------+-------+
-       |               |
-       v               v
-Document analysis  Signal detection
-       |               |
-       v               v
- Adaptation rule   Flagged excerpt
-       engine          + source ID
-       |               |
-       +-------+-------+
-               |
-               v
-     React reading interface
-   (user overrides take priority)
-```
-
-- `src/core/document.ts`: normalisation, TXT parsing, demo data.
-- `src/core/detection.ts`: date/deadline and requirement heuristics.
-- `src/core/adaptation.ts`: document statistics, preset rules, preference precedence.
-- `src/parsers/importFile.ts`: browser-only file import, Mammoth DOCX conversion, PDF.js extraction.
-- `src/App.tsx`: UI state, document navigation, reading settings and focus.
-- `src/styles.css`: responsive reader layout and accessibility states.
-- `experiments/`: labelled synthetic statements, repeatable evaluation and benchmarks.
-
-## Privacy and security design
-
-All opened files are handled in memory on the device. Source text is rendered using React text children rather than raw HTML. Word conversion generates intermediate HTML, but only its text and structure are read; that HTML is **never inserted into the app's live DOM**. PDF.js uses a bundled worker. No accounts, analytics, cookies or persistence APIs are implemented.
-
-These are architectural design choices, **not a security audit**. Production deployment should verify runtime requests, downloaded dependencies, content-security policy, import limits and browser behaviour. Test network requests using browser DevTools. A local development server naturally sends app assets over localhost; this is different from uploading document contents.
-
-## Research connection
-
-AdaptForge models user context and applies adaptation rules to Flutter application source at design time. Clearpath deliberately investigates a different architecture: document-aware runtime presentation in React. The focus is **technical feasibility, correctness, maintainability and extensibility**. Improving reading comprehension, reducing missed requirements or offering diagnostic benefits **cannot be claimed without controlled human-participant research**.
-
-Useful starting references:
-
-- Wickramathilaka et al. (2025), *Adaptive and Accessible User Interfaces for Seniors Through Model-Driven Engineering*. https://doi.org/10.1007/s10515-025-00547-z
-- Zorzi et al. (2012), *Extra-large letter spacing improves reading in dyslexia*. https://doi.org/10.1073/pnas.1205566109
-- Schneps et al. (2013), *Shorter lines facilitate reading in those who struggle*. https://doi.org/10.1371/journal.pone.0071161
-- W3C, *WCAG 2.2: Text Spacing*. https://www.w3.org/WAI/WCAG22/Understanding/text-spacing.html
-
-## Remaining work before an assessed release
-
-1. Extend browser coverage beyond Chromium and test with assistive technology.
-2. Evaluate the tool with an **independent** corpus containing realistic documents and ambiguous language. Record false positives and false negatives.
-3. Extend fixture coverage to complex document layouts and verify extraction against source documents.
-4. Measure **end-to-end** import time in the browser, not just the rule engine.
-5. Run a broader accessibility audit, including contrast and control sizes.
-6. Complete the maintainability/extensibility experiment and write your findings honestly; see `docs/EVALUATION_PLAN.md`.
-7. Check the university's submission/extension situation. The assessment brief originally listed 30 November 2026.
-
-This source tree deliberately excludes `node_modules` and build output. Install from npm on your own computer.
-
-## Engineering evaluation
-
-See the [reproduction guide](experiments/evaluation/README.md) and [measured results](experiments/evaluation/RESULTS.md) for the frozen technical evaluation, fixtures and raw results.
-
-## Code audit and research evaluation (8 December 2026)
-
-See `docs/TECHNICAL_AUDIT.md` for reproducible findings, including the TXT-heading regression fix and detector failure modes. See `docs/EXPERIMENT_PROTOCOL.md` for the frozen test plan, comparison methodology, and the evidence still required for the assessed publication-style paper.
+- DOCX and PDF extraction can lose formatting, merge table content or change reading order. Scanned PDFs require OCR, which Clearpath does not provide.
+- Heading and signal detection use heuristics. Headings can be missed, dates may be historical, and a flag still needs interpretation in context. A successful import establishes only that the tested reader could display extracted text.
+- The project has no reader participant validation. The tests do not establish improved reading, usability for all users or accessibility conformance.

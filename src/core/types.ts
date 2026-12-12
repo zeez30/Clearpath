@@ -1,5 +1,5 @@
 export type BlockKind = 'heading' | 'paragraph' | 'list';
-export type DocumentFormat = 'txt' | 'docx' | 'pdf' | 'demo';
+export type DocumentFormat = 'txt' | 'docx' | 'pdf';
 export type DocumentBlock = {
   id: string;
   kind: BlockKind;

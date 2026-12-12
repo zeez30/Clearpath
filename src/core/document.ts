@@ -62,9 +62,3 @@ export function fromPlainText(name: string, text: string, format: DocumentFormat
   flush();
   return createDocument(name, format, blocks);
 }
-
-export const DEMO_TEXT = `RESEARCH PROJECT ASSESSMENT BRIEF\n\nOverview\nStudents will develop a software engineering project that applies a current research topic. The project should demonstrate analysis, design, implementation and testing. This sample is fictional and provided only for demonstrating the reader.\n\nSubmission requirements\nAll students must submit a technical report and source code by 30 November 2026. The report must include a discussion of maintainability and extensibility. A project reflection is also required.\n\nOptional activities\nThe optional revision workshop is not required. Students may attend for additional feedback.\n\nEvaluation criteria\nYour report must explain your test methodology. You should discuss the limitations of your approach.\n\nHelpful information\nThe library is open during normal university hours. This is general information rather than a submission requirement.\n\nFurther guidance\nPlease review your work before submission. No changes are needed after the report is approved.`;
-
-export function getDemoDocument(): ReadingDocument {
-  return fromPlainText('Sample assessment brief (fictional)', DEMO_TEXT, 'demo');
-}

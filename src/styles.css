@@ -75,7 +75,7 @@ p { margin: 0; }
   border-bottom: 1px solid var(--line);
 }
 .about-note h3 { margin: 0 0 .4rem; font-size: 1rem; }
-.about-note p, .document-guidance, .welcome-footnote { color: var(--muted-ink); font-size: .875rem; line-height: 1.6; }
+.about-note p, .document-guidance, .academic-disclaimer { color: var(--muted-ink); font-size: .875rem; line-height: 1.6; }
 .about-note p + p, .document-guidance + .document-guidance { margin-top: .5rem; }
 
 .welcome { max-width: 39rem; margin: clamp(2rem, 8vh, 5rem) auto; padding: 0 1rem 2rem; }
@@ -87,9 +87,9 @@ p { margin: 0; }
 }
 .upload-zone span { color: var(--muted-ink); font-size: .875rem; }
 .upload-zone.dragging, .compact-import.dragging .button { background: var(--active-surface); }
-.sample-action { display: block; margin: .75rem auto 1.25rem; }
 .import-notes { padding-top: .85rem; border-top: 1px solid var(--line); }
-.welcome-footnote { margin-top: .8rem; }
+.academic-disclaimer { margin: 1rem 0; }
+.academic-disclaimer strong { display: block; margin-bottom: .25rem; color: var(--ink); }
 .project-information .import-notes { margin-top: .75rem; }
 
 .button, .text-button {

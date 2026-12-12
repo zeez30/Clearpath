@@ -1,3 +1,4 @@
+import { fileURLToPath } from 'node:url';
 import assert from 'node:assert/strict';
 import { createRequire } from 'node:module';
 import { mkdtempSync, rmSync, writeFileSync } from 'node:fs';
@@ -53,7 +54,7 @@ async function openSettings(page) {
 
 async function sample(page) {
   await page.goto(origin);
-  await page.getByRole('button',{name:'Open sample document'}).click();
+  await page.locator('input[type=file]').setInputFiles(fileURLToPath(new URL('./fixtures/government/licensing-scheme.txt', import.meta.url)));
   await page.locator('.reader-content').waitFor();
 }
 
@@ -181,10 +182,10 @@ test('keyboard skip link, outline jump and settings show visible focus', async (
     await focused(page.getByRole('link',{name:'Skip to reader'}));
     await page.keyboard.press('Enter');
     assert.equal(await page.evaluate(() => document.activeElement.id),'main-content');
-    await page.getByRole('button',{name:'Open sample document'}).press('Enter');
+    await page.locator('input[type=file]').setInputFiles(fileURLToPath(new URL('./fixtures/government/licensing-scheme.txt', import.meta.url)));
     await page.getByRole('button',{name:'Outline',exact:true}).press('Enter');
-    await page.getByRole('button',{name:'About the workshop',exact:true}).press('Enter');
-    await focused(page.getByRole('region',{name:'Reading document'}).getByRole('heading',{name:'About the workshop'}));
+    await page.getByRole('button',{name:'Licensing scheme',exact:true}).press('Enter');
+    await focused(page.getByRole('region',{name:'Reading document'}).getByRole('heading',{name:'Licensing scheme'}));
     const filter = page.getByRole('button',{name:/^Outline/});
     await filter.focus();
     await page.keyboard.press('Tab');
@@ -213,7 +214,7 @@ test('icon and switch colours remain distinguishable in enabled states', async (
     },{foreground,background,pseudo});
     const ratios = {};
     ratios['primary upload action'] = contrast(...await check('.welcome .button.primary','color','backgroundColor',null));
-    await page.getByRole('button',{name:'Open sample document'}).press('Enter');
+    await page.locator('input[type=file]').setInputFiles(fileURLToPath(new URL('./fixtures/government/licensing-scheme.txt', import.meta.url)));
     await openSettings(page);
     const setting = page.getByRole('checkbox',{name:/Paragraph focus/});
     for (const checked of [false,true]) {
@@ -245,10 +246,9 @@ test('default dark chrome has readable text, visible control boundaries and focu
     const ratios = {
       uploadText: await measure(page.getByRole('button',{name:'Choose document'}),'color'),
       uploadBorder: await measure(page.getByRole('button',{name:'Choose document'}),'borderTopColor','.upload-zone'),
-      sampleAction: await measure(page.getByRole('button',{name:'Open sample document'}),'color'),
       formatNotice: await measure(page.getByText(/Scanned PDFs are not currently supported/),'color')
     };
-    await page.getByRole('button',{name:'Open sample document'}).press('Enter');
+    await page.locator('input[type=file]').setInputFiles(fileURLToPath(new URL('./fixtures/government/licensing-scheme.txt', import.meta.url)));
     const flags = page.getByRole('button',{name:/^Flagged/});
     await flags.press('Enter');
     await focused(flags);
@@ -321,7 +321,7 @@ for (const zoom of [2,4]) {
       },{url:origin,zoom});
       assert.ok(Math.abs(actual - zoom) < .001);
       await page.waitForFunction(dpr => Math.abs(devicePixelRatio - dpr) < .05,before.dpr*zoom);
-      await page.getByRole('button',{name:'Open sample document'}).click();
+      await page.locator('input[type=file]').setInputFiles(fileURLToPath(new URL('./fixtures/government/licensing-scheme.txt', import.meta.url)));
       await page.addStyleTag({content:`
         * { line-height: 1.5 !important; letter-spacing: .12em !important; word-spacing: .16em !important; }
         p { margin-bottom: 2em !important; }
@@ -329,8 +329,8 @@ for (const zoom of [2,4]) {
       await openSettings(page);
       await page.getByRole('button',{name:'Guided',exact:true}).click();
       await page.getByRole('button',{name:'Outline',exact:true}).press('Enter');
-      await page.getByRole('button',{name:'About the workshop',exact:true}).press('Enter');
-      await focused(page.getByRole('region',{name:'Reading document'}).getByRole('heading',{name:'About the workshop'}));
+      await page.getByRole('button',{name:'Licensing scheme',exact:true}).press('Enter');
+      await focused(page.getByRole('region',{name:'Reading document'}).getByRole('heading',{name:'Licensing scheme'}));
       const sizes = await page.evaluate(() => {
         const heading = document.querySelector('.reader-content h2');
         const style = getComputedStyle(heading);
