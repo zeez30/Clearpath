@@ -20,6 +20,8 @@ Clearpath is a prototype developed as part of an MEng Software Engineering resea
 
 Files are processed in the browser. The app has no accounts and does not upload documents or persist a reading session. Reloading clears the current session.
 
+The public website now uses cookieless Vercel Web Analytics for aggregate page visits only. No document contents, filenames, reading settings or custom interaction events are sent. Analytics is limited to the production site hostname; reported page URLs are reduced to the site root. This is a post-evaluation deployment change and does not change the historical evaluated revision. [Vercel Analytics privacy](https://vercel.com/docs/analytics/privacy-policy).
+
 ## Run locally
 
 Use Node.js 24 LTS and npm. The technical verification used Node.js 24.18.0. Use the checked-in lockfile for reproducible dependencies.

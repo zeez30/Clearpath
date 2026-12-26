@@ -105,6 +105,7 @@ function DocumentGuidance() {
   return <div className="import-notes">
         <p id="import-guidance" className="document-guidance">Clearpath supports TXT, DOCX and text-based PDF files. Complex layouts, tables and multi-column PDFs may not display correctly. Scanned PDFs are not currently supported.</p>
         <p className="document-guidance">Clearpath is designed to process documents in your browser without uploading their contents to an application server or saving them to an account.</p>
+        <p className="document-guidance">The public website uses Vercel Web Analytics to count visits without analytics cookies. It does not send document contents, filenames, reading settings or interactions. <a href="https://vercel.com/docs/analytics/privacy-policy" rel="noreferrer">About Vercel Analytics privacy</a>.</p>
   </div>;
 }
 
