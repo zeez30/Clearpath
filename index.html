@@ -8,10 +8,16 @@
     <title>Clearpath | Document-aware Reader</title>
     <script>
       // Count only the public site's page visits; keep document activity out of analytics.
-      if (window.location.hostname === 'clearpath-alpha-two.vercel.app') {
+      function visitsOptedOut() {
+        if (navigator.doNotTrack === '1' || navigator.globalPrivacyControl === true ||
+            document.documentElement.dataset.visitAnalytics === 'off') return true;
+        try { return localStorage.getItem('clearpath-analytics-disabled') === 'yes'; }
+        catch { return false; }
+      }
+      if (window.location.hostname === 'clearpath-alpha-two.vercel.app' && !visitsOptedOut()) {
         window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
         window.va('beforeSend', function (event) {
-          if (event.type !== 'pageview') return null;
+          if (event.type !== 'pageview' || visitsOptedOut()) return null;
           return { ...event, url: window.location.origin + '/' };
         });
         const analytics = document.createElement('script');

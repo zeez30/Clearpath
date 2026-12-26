@@ -102,10 +102,20 @@ function AcademicDisclaimer() {
 }
 
 function DocumentGuidance() {
+  const [analyticsDisabled,setAnalyticsDisabled] = useState(()=>{
+    if(document.documentElement.dataset.visitAnalytics === 'off') return true;
+    try{ return localStorage.getItem('clearpath-analytics-disabled') === 'yes'; }catch{ return false; }
+  });
+  const stopAnalytics=()=>{
+    document.documentElement.dataset.visitAnalytics='off';
+    try{ localStorage.setItem('clearpath-analytics-disabled','yes'); }catch{ /* Current page still opted out. */ }
+    setAnalyticsDisabled(true);
+  };
   return <div className="import-notes">
         <p id="import-guidance" className="document-guidance">Clearpath supports TXT, DOCX and text-based PDF files. Complex layouts, tables and multi-column PDFs may not display correctly. Scanned PDFs are not currently supported.</p>
         <p className="document-guidance">Clearpath is designed to process documents in your browser without uploading their contents to an application server or saving them to an account.</p>
-        <p className="document-guidance">The public website uses Vercel Web Analytics to count visits without analytics cookies. It does not send document contents, filenames, reading settings or interactions. <a href="https://vercel.com/docs/analytics/privacy-policy" rel="noreferrer">About Vercel Analytics privacy</a>.</p>
+        <p className="document-guidance">The public website uses Vercel Web Analytics for anonymous aggregate visit statistics without analytics cookies. It does not send document contents, filenames, reading settings or interactions. Browser privacy signals are respected. <a href="https://vercel.com/docs/analytics/privacy-policy" rel="noreferrer">About Vercel Analytics privacy</a>.</p>
+        <p className="document-guidance"><button className="text-button" type="button" disabled={analyticsDisabled} onClick={stopAnalytics}>{analyticsDisabled?'Visit analytics disabled':'Disable visit analytics'}</button> {analyticsDisabled && <span role="status">Your browser preference is saved if browser storage is available.</span>}</p>
   </div>;
 }
 
